@@ -370,7 +370,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Besides temporarily dividing Vietnam, what did the July 1954 Geneva Accords decide for the other two territories of French Indochina?",
         options: [
-          "They granted full independence to both Laos and Cambodia and ended French colonial rule",
+          "They confirmed full independence for both Laos and Cambodia and ended French colonial rule",
           "They placed Laos under Chinese military control while leaving Cambodia as a French colony",
           "They merged Laos and Cambodia directly into Ngo Dinh Diem's new Republic of South Vietnam",
           "They turned both Laos and Cambodia into British protectorates linked to Singapore and Malaya",
@@ -381,7 +381,7 @@ export const mcqPapers: Paper[] = [
           "France's defeat at Dien Bien Phu ended its colonial empire across the entire region, not just Vietnam.",
         ],
         explanation:
-          "The July 1954 Geneva Accords ended French rule and granted full independence to **Laos and Cambodia**, while temporarily splitting Vietnam at the 17th parallel. A frequent student trap is focusing only on Vietnam and assuming Laos and Cambodia stayed under French or South Vietnamese control.",
+          "The July 1954 Geneva Accords ended French rule and confirmed the full independence of **Laos and Cambodia** (first granted by France in late 1953), while temporarily splitting Vietnam at the 17th parallel. A frequent student trap is focusing only on Vietnam and assuming Laos and Cambodia stayed under French or South Vietnamese control.",
       },
       {
         id: "causes-of-vietnam-war-m1-q19",
@@ -514,7 +514,7 @@ export const mcqPapers: Paper[] = [
           "Recall the globally televised June 1963 self-immolation protest in Saigon.",
         ],
         explanation:
-          "When Diem's regime banned Buddhist flags on Vesak, fired on protesters and raided pagodas, monk Thich Quang Duc burned himself alive in Saigon — destroying what remained of Diem's credibility in Washington.",
+          "When Diem's regime banned Buddhist flags on Vesak, fired on protesters in Hue, monk Thich Quang Duc burned himself alive in Saigon (June 1963); the August pagoda raids then destroyed what remained of Diem's credibility in Washington.",
       },
       {
         id: "causes-of-vietnam-war-m2-q05",
@@ -678,7 +678,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Despite helicopters, armoured vehicles and a 10-to-1 advantage, South Vietnamese (ARVN) commanders hesitated while Viet Cong fighters stood their ground.",
+          "Despite helicopters, armoured vehicles and roughly a 4-to-1 advantage, South Vietnamese (ARVN) commanders hesitated while Viet Cong fighters stood their ground.",
           "It revealed how poorly motivated Saigon's army was under Diem's corrupt leadership.",
         ],
         explanation:
@@ -1368,7 +1368,7 @@ export const mcqPapers: Paper[] = [
           "Banning these flags angered the 70–80% Buddhist majority and triggered the 1963 Buddhist Crisis.",
         ],
         explanation:
-          "Diem's Catholic elite banned Buddhist flags during **Vesak** celebrations in 1963 and raided pagodas, triggering the Buddhist Crisis and monk Thich Quang Duc's fatal protest. Students sometimes misremember the crisis as a protest over cancelled elections rather than religious persecution.",
+          "Diem's Catholic elite banned Buddhist flags during **Vesak** celebrations in 1963 and fired on protesters in Hue, triggering the Buddhist Crisis and monk Thich Quang Duc's fatal protest (followed by pagoda raids in August). Students sometimes misremember the crisis as a protest over cancelled elections rather than religious persecution.",
       },
       {
         id: "causes-of-vietnam-war-m4-q05",
@@ -1418,7 +1418,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "indochina-decolonisation",
         question:
-          "Why did French military commanders build a fortified airbase in the remote valley of **Dien Bien Phu** in 1954?",
+          "Why did French military commanders build a fortified airbase in the remote valley of **Dien Bien Phu** in late 1953?",
         options: [
           "They hoped to lure Viet Minh guerrillas into an open battle where French firepower would win",
           "They planned to guard South Vietnam's largest deep-water naval harbour along the Mekong Delta",
@@ -2197,7 +2197,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Think of the two western neighbours of Vietnam that gained independence from France in 1954.",
+          "Think of the two western neighbours of Vietnam whose independence from France was confirmed at Geneva in 1954.",
           "Together with Vietnam, these two nations had once formed French Indochina.",
         ],
         explanation:
@@ -2314,7 +2314,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "diem-viet-cong-escalation",
         question:
-          "Why did President Eisenhower later admit in his memoirs that Ho Chi Minh would probably have won around **80%** of a 1956 nationwide Vietnamese vote?",
+          "Why did President Eisenhower later admit in his memoirs that Ho Chi Minh would probably have won around **80%** of a nationwide Vietnamese vote held at the time of the fighting against France?",
         options: [
           "Because the Geneva Accords forbade South Vietnamese citizens from casting ballots in 1956",
           "Because Ho Chi Minh held vast nationwide prestige as the nationalist victor over French rule",
@@ -2419,7 +2419,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "gulf-of-tonkin-comparison",
         question:
-          "How did the captain of **USS *Maddox*** react shortly after the stormy night reports of a second attack on 4 August 1964?",
+          "How did the US naval commander aboard **USS *Maddox*** react shortly after the stormy night reports of a second attack on 4 August 1964?",
         options: [
           "He confirmed destroying six North Vietnamese battleships in clear calm seas off Saigon",
           "He radioed doubts about whether an enemy attack had occurred, yet Washington pressed ahead",
@@ -2432,7 +2432,7 @@ export const mcqPapers: Paper[] = [
           "Contrast cautious field reports with LBJ's swift push for a Congressional Resolution three days later.",
         ],
         explanation:
-          "Soon after the stormy 4 August night, **USS *Maddox*'s own captain radioed doubts** about whether any enemy torpedo boats had actually attacked — yet Washington still presented the reports as unprovoked aggression to win the 7 August Resolution. A common misconception is thinking doubts only emerged decades later rather than on the very next day.",
+          "Soon after the stormy 4 August night, **the US commander aboard USS *Maddox*, Captain John Herrick, radioed doubts** about whether any enemy torpedo boats had actually attacked — yet Washington still presented the reports as unprovoked aggression to win the 7 August Resolution. A common misconception is thinking doubts only emerged decades later rather than on the very next day.",
       },
       {
         id: "causes-of-vietnam-war-m6-q15",

@@ -329,7 +329,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Protesters used Telegram, AirDrop, and crowd-sourced maps to organise decentralised marches and dodge riot police in real time, yet governments fought back with internet blackouts, facial recognition, and digital surveillance. Students often fall into the trap of thinking encryption makes modern protesters immune to state countermeasures.",
+          "Arab Spring protesters used Facebook and Twitter, and Hong Kong protesters used Telegram, AirDrop, and crowd-sourced maps, to organise decentralised marches and dodge riot police in real time, yet governments fought back with internet blackouts, facial recognition, and digital surveillance. Students often fall into the trap of thinking encryption makes modern protesters immune to state countermeasures.",
         hints: [
           "Pair the digital advantage (real-time evasion using encrypted apps) with its mirror-image state countermeasure.",
           "Remember the 'State Response' row in the Strengths vs Limits table.",
@@ -725,7 +725,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Contextual Own Knowledge reveals Irwin badly underestimated Indian determination: after Gandhi reached Dandi on 6 April 1930, mass civil disobedience swept British India, bringing over 60,000 arrests and global press outrage. A common trap is mixing up 1945 Labour Prime Minister Clement Attlee with 1930 events or accepting a confidential official's prediction as automatically accurate.",
+          "Contextual Own Knowledge reveals Irwin badly underestimated Indian determination: after Gandhi broke the salt law at Dandi on 6 April 1930, mass civil disobedience swept British India, bringing over 60,000 arrests and global press outrage. A common trap is mixing up 1945 Labour Prime Minister Clement Attlee with 1930 events or accepting a confidential official's prediction as automatically accurate.",
         hints: [
           "Test Irwin's optimistic claim about fading excitement against what actually followed Dandi in April 1930.",
           "Remember the scale of arrests and press reaction cited in the Section 3 worked example.",

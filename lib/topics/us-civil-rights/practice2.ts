@@ -603,10 +603,10 @@ export const morePapers: Paper[] = [
         hints: [
           "Recall every group protected in employment under Title VII and the new agency (EEOC) created to enforce workplace fairness.",
           "Explain how federal school-funding powers finally broke a decade of post-*Brown* stalling (<2% integrated by 1964).",
-          "Connect the 54-day Senate filibuster to what the 1964 Act failed to ban—and cite Selma's <2% voter registration rate.",
+          "Connect the 60-working-day Senate filibuster to what the 1964 Act failed to ban—and cite Selma's <2% voter registration rate.",
         ],
         modelAnswer:
-          "Beyond outlawing segregation in public accommodations like hotels, cinemas, and parks, Title VII of the 1964 Civil Rights Act banned employment discrimination on the basis of race, colour, religion, sex, or national origin and created the EEOC, transforming American workplace law for everyone. Equally crucial, the Act empowered the federal government to cut funding from segregated school districts and sue defiant boards—giving *Brown v. Board* real financial teeth after ten years in which fewer than 2% of Deep South Black children attended integrated schools. Passed after LBJ broke a 54-day Southern Senate filibuster, the statute dismantled written *de jure* segregation in public spaces. Nevertheless, it did not abolish rigged Southern literacy tests or local registrar obstruction, leaving fewer than 2% of Black adults registered to vote in Dallas County (Selma) and making the 1965 Voting Rights Act essential.",
+          "Beyond outlawing segregation in public accommodations like hotels, cinemas, and parks, Title VII of the 1964 Civil Rights Act banned employment discrimination on the basis of race, colour, religion, sex, or national origin and created the EEOC, transforming American workplace law for everyone. Equally crucial, the Act empowered the federal government to cut funding from segregated school districts and sue defiant boards—giving *Brown v. Board* real financial teeth after ten years in which fewer than 2% of Deep South Black children attended integrated schools. Passed after LBJ broke a 60-working-day Southern Senate filibuster, the statute dismantled written *de jure* segregation in public spaces. Nevertheless, it did not abolish rigged Southern literacy tests or local registrar obstruction, leaving fewer than 2% of Black adults registered to vote in Dallas County (Selma) and making the 1965 Voting Rights Act essential.",
         markScheme: [
           {
             point:
@@ -620,8 +620,8 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Places the statute in political/legal context: ended *de jure* segregation in public accommodations after LBJ broke the 54-day Southern Senate filibuster",
-            keywords: ["de jure", "public accommodations", "filibuster", "54-day", "hotels", "lbj"],
+              "Places the statute in political/legal context: ended *de jure* segregation in public accommodations after LBJ broke the 60-working-day Southern Senate filibuster",
+            keywords: ["de jure", "public accommodations", "filibuster", "60-working-day", "hotels", "lbj"],
           },
           {
             point:
@@ -726,17 +726,17 @@ export const morePapers: Paper[] = [
         question:
           "'President Lyndon B. Johnson deserves more credit than grassroots civil rights activists for the landmark federal legislation of 1964–65.' How far do you agree?",
         hints: [
-          "Build a detailed case FOR LBJ (former Texan Senate Majority Leader, harnessing post-JFK grief, breaking the 54-day Southern filibuster, echoing 'We shall overcome' after Selma despite risking the South).",
+          "Build a detailed case FOR LBJ (former Texan Senate Majority Leader, harnessing post-JFK grief, breaking the 60-working-day Southern filibuster, echoing 'We shall overcome' after Selma despite risking the South).",
           "Build a detailed case FOR grassroots activists (Birmingham's Children's Crusade, 250,000 at Washington, Freedom Summer sacrifices, ~600 marchers on Bloody Sunday).",
           "Link top-down and bottom-up forces ('Make me do it'), cite concrete outcomes (de jure segregation ended; Mississippi jumping 6.7%→59.8%), and reach a balanced verdict.",
         ],
         modelAnswer:
-          "There is a strong case for President Lyndon B. Johnson's decisive role: as a former Texan Senate Majority Leader, he harnessed national grief after JFK's assassination and used unmatched Senate bargaining to break a 54-day Southern filibuster and sign the Civil Rights Act on 2 July 1964. In 1965, he stood before Congress adopting the movement's own anthem—'We shall overcome'—and drove the Voting Rights Act (with federal registrars and preclearance) into law despite warning privately that Democrats had 'lost the South for a generation'. However, grassroots activists created the unstoppable moral emergencies that made those laws politically possible: SCLC marchers and schoolchildren faced fire hoses in Birmingham, 250,000 demonstrators filled Washington, SNCC workers risked death during Mississippi's Freedom Summer, and John Lewis led ~600 marchers onto Selma's Edmund Pettus Bridge on Bloody Sunday. Without bottom-up disruption forcing evening-news outrage, Southern Dixiecrats in Congress would have buried civil rights reform just as they stalled JFK's bill in 1963—summed up in LBJ's alleged plea to King, 'Make me do it.' Only this alliance dismantled *de jure* Jim Crow signs and lifted Mississippi Black voter registration from 6.7% to 59.8% by 1967. Overall, I only partly agree: LBJ was the indispensable legislative architect who turned demands into enforceable statutes, but grassroots activists deserve at least equal—if not primary—credit for risking their lives to create the crisis that forced Congress to act.",
+          "There is a strong case for President Lyndon B. Johnson's decisive role: as a former Texan Senate Majority Leader, he harnessed national grief after JFK's assassination and used unmatched Senate bargaining to break a 60-working-day Southern filibuster and sign the Civil Rights Act on 2 July 1964. In 1965, he stood before Congress adopting the movement's own anthem—'We shall overcome'—and drove the Voting Rights Act (with federal registrars and preclearance) into law despite having warned privately in 1964 that Democrats had 'lost the South for a generation'. However, grassroots activists created the unstoppable moral emergencies that made those laws politically possible: SCLC marchers and schoolchildren faced fire hoses in Birmingham, 250,000 demonstrators filled Washington, SNCC workers risked death during Mississippi's Freedom Summer, and John Lewis led ~600 marchers onto Selma's Edmund Pettus Bridge on Bloody Sunday. Without bottom-up disruption forcing evening-news outrage, Southern Dixiecrats in Congress would have buried civil rights reform just as they stalled JFK's bill in 1963—summed up in LBJ's alleged plea to King, 'Make me do it.' Only this alliance dismantled *de jure* Jim Crow signs and lifted Mississippi Black voter registration from 6.7% to 59.8% by 1967. Overall, I only partly agree: LBJ was the indispensable legislative architect who turned demands into enforceable statutes, but grassroots activists deserve at least equal—if not primary—credit for risking their lives to create the crisis that forced Congress to act.",
         markScheme: [
           {
             point:
-              "Evidences LBJ's 1964 mastery: former Senate Majority Leader using post-JFK grief and Senate bargaining to break the 54-day Southern filibuster",
-            keywords: ["majority leader", "filibuster", "54-day", "bargaining", "grief", "2 july 1964"],
+              "Evidences LBJ's 1964 mastery: former Senate Majority Leader using post-JFK grief and Senate bargaining to break the 60-working-day Southern filibuster",
+            keywords: ["majority leader", "filibuster", "60-working-day", "bargaining", "grief", "2 july 1964"],
           },
           {
             point:

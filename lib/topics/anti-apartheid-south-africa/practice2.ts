@@ -18,7 +18,7 @@ export const morePapers: Paper[] = [
           "Link structural territorial, labour, and political exclusion to a pillar law such as Group Areas (1950), Pass Laws (1952), or Bantustans (1959).",
         ],
         modelAnswer:
-          "Everyday segregation of public spaces—including beaches, buses, benches, hospitals, and toilets—was enforced under the 1953 Reservation of Separate Amenities Act to maintain daily racial hierarchy. By contrast, structural territorial, economic, and political exclusion reshaped where Black citizens could live, work, and vote through laws such as the 1950 Group Areas Act (uprooting over 3.5 million people) and the 1959 Bantu Self-Government Act (assigning ~70%+ Black citizens to ten Bantustans on 13% of the land).",
+          "Everyday segregation of public spaces—including beaches, buses, benches, hospitals, and toilets—was enforced under the 1953 Reservation of Separate Amenities Act to maintain daily racial hierarchy. By contrast, structural territorial, economic, and political exclusion reshaped where Black citizens could live, work, and vote through laws such as the 1950 Group Areas Act (uprooting hundreds of thousands of people) and the 1959 Bantu Self-Government Act (assigning ~70%+ Black citizens to ten Bantustans on 13% of the land).",
         markScheme: [
           {
             point:
@@ -510,7 +510,7 @@ export const morePapers: Paper[] = [
           "Step 3: Name the major New York bank that refused to roll over loans and trace what happened to the Rand and white South African business leaders.",
         ],
         modelAnswer:
-          "First, relentless UDF boycotts, COSATU worker strikes, and televised State of Emergency brutality convinced foreign lenders that minority rule made South Africa politically unstable and financially dangerous. Second, diplomats and markets had expected major concessions in Botha's August 1985 address, yet his defiant refusal to reform or free Mandela destroyed remaining investor confidence. Third, Chase Manhattan Bank immediately refused to roll over South African loans—followed rapidly by other foreign banks and corporate disinvestment by Barclays, IBM, and General Motors—crashing the Rand, triggering a debt freeze, and prompting white South African business executives to fly secretly to Lusaka to urge negotiated reform with the ANC.",
+          "First, relentless UDF boycotts, COSATU worker strikes, and televised State of Emergency brutality convinced foreign lenders that minority rule made South Africa politically unstable and financially dangerous. Second, diplomats and markets had expected major concessions in Botha's August 1985 address, yet his defiant refusal to reform or free Mandela destroyed remaining investor confidence. Third, Chase Manhattan Bank's late-July refusal to roll over South African loans was followed rapidly by other foreign banks and corporate disinvestment by Barclays, IBM, and General Motors—crashing the Rand, triggering a debt freeze, and prompting white South African business executives to fly to Lusaka to urge negotiated reform with the ANC.",
         markScheme: [
           {
             point:
@@ -659,10 +659,10 @@ export const morePapers: Paper[] = [
           "Explain why **political freedom in April 1994** did not automatically erase **economic inequality** in post-apartheid South Africa, linking modern wealth divides directly to TWO historical apartheid policies.",
         hints: [
           "Contrast what changed in April 1994 ('one person, one vote' and a progressive democratic constitution) with what remained unequal (land, housing, wealth).",
-          "Trace those wealth divides back to two specific statutes—such as Group Areas removals (3.5 million), Bantustans (13% vs 87% land), or Bantu Education (10× funding gap)—and note the TRC's limits.",
+          "Trace those wealth divides back to two specific statutes—such as Group Areas removals (part of 3.5 million forced removals), Bantustans (13% vs 87% land), or Bantu Education (10× funding gap)—and note the TRC's limits.",
         ],
         modelAnswer:
-          "South Africa's first 'one person, one vote' election on 27 April 1994 and its progressive democratic constitution ended legal white minority rule, yet overturning statutes could not rapidly undo generations of stolen wealth. First, territorial engineering—forcing over 3.5 million Black, Coloured, and Indian citizens from urban property like Sophiatown and District Six under the 1950 Group Areas Act, while confining over 70% of the population to 13% poor Bantustan land—left cities, gold mines, and best farmland overwhelmingly in white hands. Second, the 1953 Bantu Education Act spent roughly ten times more per white pupil than per Black pupil to restrict Black youth to unskilled manual labour, creating deep generational skill and income disparities. Because neither the 1994 constitution nor Archbishop Tutu's Truth and Reconciliation Commission redistributed historical land and wealth, South Africa—much like the post-1968 United States—achieved constitutional equality while remaining one of the world's most economically unequal nations.",
+          "South Africa's first 'one person, one vote' election on 27 April 1994 and its progressive democratic constitution ended legal white minority rule, yet overturning statutes could not rapidly undo generations of stolen wealth. First, territorial engineering—forcing hundreds of thousands of Black, Coloured, and Indian citizens from urban property like Sophiatown and District Six under the 1950 Group Areas Act (part of some 3.5 million forced removals overall), while confining over 70% of the population to 13% poor Bantustan land—left cities, gold mines, and best farmland overwhelmingly in white hands. Second, the 1953 Bantu Education Act spent roughly ten times more per white pupil than per Black pupil to restrict Black youth to unskilled manual labour, creating deep generational skill and income disparities. Because neither the 1994 constitution nor Archbishop Tutu's Truth and Reconciliation Commission redistributed historical land and wealth, South Africa—much like the post-1968 United States—achieved constitutional equality while remaining one of the world's most economically unequal nations.",
         markScheme: [
           {
             point:
@@ -671,7 +671,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Links wealth/land inequality to a first apartheid policy with concrete evidence (Group Areas 3.5 million removals from Sophiatown/District Six OR 13% Bantustans vs 87% rich land/mines).",
+              "Links wealth/land inequality to a first apartheid policy with concrete evidence (Group Areas removals from Sophiatown/District Six, part of 3.5 million forced removals overall OR 13% Bantustans vs 87% rich land/mines).",
             keywords: ["3.5 million", "group areas", "13%", "bantustan", "sophiatown", "district six", "farmland"],
           },
           {

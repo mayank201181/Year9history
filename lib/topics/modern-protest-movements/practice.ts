@@ -809,7 +809,7 @@ export const practice: TopicPractice = {
         "Nuanced historical evaluation distinguishes constitutional breakthroughs (sovereignty in 1947; ending Jim Crow laws in 1964–65) from tragic or unfinished consequences (communal Partition violence in 1947; continuing northern urban poverty and wealth gaps in the US).",
       hints: [
         "Recall what happened in August 1947 alongside Indian independence.",
-        "Recall why Malcolm X and northern urban activists argued the 1964–65 laws were not yet enough.",
+        "Recall why northern urban activists argued the 1964–65 laws were not yet enough.",
       ],
     },
     {

@@ -667,7 +667,7 @@ export const practice: TopicPractice = {
             "Often known by his three-letter initials (LBJ), he succeeded JFK in November 1963.",
           ],
           solution: [
-            "President **Lyndon B. Johnson (LBJ)** passed the Gulf of Tonkin Resolution and launched full US combat operations in 1965.",
+            "President **Lyndon B. Johnson (LBJ)** secured the Gulf of Tonkin Resolution from Congress and launched full US combat operations in 1965.",
           ],
         },
         {
@@ -791,7 +791,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "gulf-of-tonkin-comparison",
           question:
-            "What key **structural difference** explains why WWI erupted across six major powers in five weeks whereas US combat in Vietnam developed slowly?",
+            "What key **structural difference** explains why WWI erupted across Europe's Great Powers in five weeks whereas US combat in Vietnam developed slowly?",
           options: [
             "Europe in 1914 was wired by rival alliance treaties and rigid rail mobilisation plans",
             "In 1964 the United States had no aeroplanes, radios or aircraft carriers in Asia",
@@ -1014,7 +1014,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "gulf-of-tonkin-comparison",
       question:
-        "Declassified White House tapes reveal that even in early 1965 President Lyndon B. Johnson privately doubted Vietnam was 'worth fighting for', yet escalated anyway. What best explains this paradox?",
+        "Declassified White House tapes reveal that President Lyndon B. Johnson privately doubted from 1964 onwards that Vietnam was 'worth fighting for', yet escalated anyway. What best explains this paradox?",
       options: [
         "LBJ had signed a secret pact with France promising to conquer Hanoi before 1966",
         "LBJ feared losing Cold War credibility abroad and facing political ruin at home if Saigon fell",

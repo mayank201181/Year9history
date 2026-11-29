@@ -224,7 +224,7 @@ export const practice: TopicPractice = {
           traps: [
             { spec: { type: "number", value: 1954 }, feedback: "1954 was *Brown v. Board*, which overturned *Plessy* in public education." },
           ],
-          hints: ["It happened four years before the start of the 20th century."],
+          hints: ["It happened four years before 1900."],
           solution: ["*Plessy v. Ferguson* was decided in **1896**, legally entrenching Jim Crow segregation for 58 years."],
         },
         {
@@ -772,7 +772,7 @@ export const practice: TopicPractice = {
             "For overlap, think about dignity, global awareness, or economic justice for poor Black families.",
           ],
           modelAnswer:
-            "First, Martin Luther King Jr. pursued racial integration through interracial coalitions and federal legislation, whereas Malcolm X during his Nation of Islam years rejected integration and called for Black self-reliance and separation. Second, King insisted on strict Christian non-violent direct action even under attack, whereas Malcolm X advocated active self-defence 'by any means necessary' against racist violence. However, both leaders shared a fierce commitment to restoring Black dignity and confronting deep economic poverty—a concern MLK highlighted in his 1968 Poor People's Campaign while Malcolm X moved toward multiracial solidarity after his 1964 Hajj.",
+            "First, Martin Luther King Jr. pursued racial integration through interracial coalitions and federal legislation, whereas Malcolm X during his Nation of Islam years rejected integration and called for Black self-reliance and separation. Second, King insisted on strict Christian non-violent direct action even under attack, whereas Malcolm X advocated active self-defence against racist violence (a stance he later summed up in 1964 as 'by any means necessary'). However, both leaders shared a fierce commitment to restoring Black dignity and confronting deep economic poverty—a concern MLK highlighted in his 1968 Poor People's Campaign while Malcolm X moved toward multiracial solidarity after his 1964 Hajj.",
           markScheme: [
             {
               point: "Contrasts goals/alliances: MLK sought integration and interracial coalitions vs Malcolm X's focus on Black independence/separatism (in NOI).",
@@ -807,7 +807,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 1,
           hints: [
-            "Hoover famously called the Free Breakfast programme 'the greatest threat to internal security'.",
+            "A 1969 FBI memo called the Free Breakfast programme 'potentially the greatest threat to efforts by authorities to neutralize the BPP'.",
             "Think about how winning community loyalty made the Panthers politically stronger.",
           ],
           explanation:
@@ -854,7 +854,7 @@ export const practice: TopicPractice = {
             "Cite concrete economic/social limits (Watts/Detroit riots, Kerner Commission, de facto housing & wealth gaps), then reach a balanced conclusion.",
           ],
           modelAnswer:
-            "In legal and political terms, the movement was a historic triumph: Brown v. Board (1954), the Civil Rights Act (1964), the Voting Rights Act (1965), and the Fair Housing Act (1968) dismantled de jure Jim Crow and raised Southern Black voter registration dramatically—for example from 6.7% to 59.8% in Mississippi. However, in economic and social life, equality remained unfinished: urban uprisings in Watts (1965) and Detroit (1967), poverty rates roughly triple the white rate, and the 1968 Kerner Commission warning of 'two societies, separate and unequal' proved de facto segregation persisted. Therefore, the statement is only partly true: the movement won monumental constitutional and voting freedoms, but economic justice remained an ongoing struggle.",
+            "In legal and political terms, the movement was a historic triumph: Brown v. Board (1954), the Civil Rights Act (1964), the Voting Rights Act (1965), and the Fair Housing Act (1968) dismantled de jure Jim Crow and raised Southern Black voter registration dramatically—for example from 6.7% to 59.8% in Mississippi. However, in economic and social life, equality remained unfinished: urban uprisings in Watts (1965) and Detroit (1967), poverty rates roughly triple the white rate, and the 1968 Kerner Commission warning of 'two societies, one black, one white—separate and unequal' proved de facto segregation persisted. Therefore, the statement is only partly true: the movement won monumental constitutional and voting freedoms, but economic justice remained an ongoing struggle.",
           markScheme: [
             {
               point: "Evidences major legal/constitutional achievements (1964 Civil Rights Act, 1965 Voting Rights Act, 1968 Fair Housing Act, end of de jure Jim Crow).",

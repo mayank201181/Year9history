@@ -223,11 +223,11 @@ export const mcqPapers: Paper[] = [
           "He opposed building public flats or factories anywhere in Singapore",
           "Singapore had just lost a five-year military invasion by colonial France",
           "He regretted that Singapore would have to start paying British naval pensions",
-          "He believed a tiny, resource-poor island without a hinterland or army faced grave survival risks",
+          "He believed a tiny, resource-poor island without a hinterland or a sizeable army faced grave survival risks",
         ],
         answerIndex: 3,
         explanation:
-          "Lee Kuan Yew had fought hard for Merger because he doubted Singapore could survive cut off from Malaysia's economy, facing Konfrontasi, high unemployment, and no standing army.",
+          "Lee Kuan Yew had fought hard for Merger because he doubted Singapore could survive cut off from Malaysia's economy, facing Konfrontasi, high unemployment, and only two infantry battalions for defence.",
         hints: [
           "Compare Singapore's unplanned 1965 exit with movements that sought separation for decades.",
           "List the immediate economic and defence vulnerabilities Singapore faced on 9 August 1965.",
@@ -247,7 +247,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "British naval and air bases employed tens of thousands of Singaporeans, generated around one-fifth of GDP, and shielded the island during Konfrontasi—so their sudden withdrawal forced urgent MNC industrialisation and National Service.",
+          "British naval and air bases employed tens of thousands of Singaporeans, generated around one-fifth of GDP, and shielded the island during Konfrontasi—so their accelerated withdrawal forced urgent MNC industrialisation and a rapid build-up of the National Service-based armed forces (NS itself had begun in 1967).",
         hints: [
           "Think of BOTH the economic impact (GDP/jobs) and the defence impact of British bases leaving.",
           "Roughly what share of Singapore's economy depended on British military spending?",
@@ -861,7 +861,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Facing British military withdrawal with only two small battalions, NS built a citizen defence force ('Total Defence') while bringing young men from diverse ethnic and class backgrounds together in shared service.",
+          "With only two small battalions and an eventual British military withdrawal expected, NS built a citizen defence force while bringing young men from diverse ethnic and class backgrounds together in shared service.",
         hints: [
           "NS served TWO goals simultaneously: one military/security goal and one nation-building social goal.",
           "Connect 1967 NS with British 'East of Suez' troop withdrawal and post-1964 multiracial unity.",
@@ -1121,7 +1121,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Introduced in 1967 for young male citizens and permanent residents, National Service not only forged a citizen defence force ('Total Defence') ahead of British withdrawal, but also mixed youths across racial and socioeconomic lines in shared barracks to build common national identity. Students often fall into the trap of describing NS solely as military training while missing its social nation-building role.",
+          "Introduced in 1967 for young male citizens and permanent residents, National Service not only forged a citizen defence force ahead of British withdrawal, but also mixed youths across racial and socioeconomic lines in shared barracks to build common national identity. Students often fall into the trap of describing NS solely as military training while missing its social nation-building role.",
         hints: [
           "Think about who trains, eats, and serves side by side during compulsory two-year service.",
           "Remember that NS tackled BOTH defence vulnerability and post-1964 communal divisions.",
@@ -1572,7 +1572,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Losing Malaysia's hinterland in 1965 and facing the loss of roughly 20% of GDP and defence protection from Britain's 1968 withdrawal forced urgent action across every front: courting global MNCs via EDB/Jurong, building citizen defence through NS (1967), and unlocking CPF (1968) to cement social stability through HDB home ownership. A common trap is overlooking Britain's 1968 withdrawal shock when explaining why Singapore moved so rapidly.",
+          "Losing Malaysia's hinterland in 1965 and facing the loss of roughly 20% of GDP and defence protection from Britain's 1968 withdrawal forced urgent action across every front: courting global MNCs via EDB/Jurong, building citizen defence through NS (introduced in 1967 after Separation and expanded after 1968), and unlocking CPF (1968) to cement social stability through HDB home ownership. A common trap is overlooking Britain's 1968 withdrawal shock when explaining why Singapore moved so rapidly.",
         hints: [
           "Connect the economic blow (~20% of GDP) and defence gap from 1965–1968 directly to late-1960s policies.",
           "Look for the option combining industrialisation, defence, and housing stability.",
@@ -1666,7 +1666,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Singapore imports freshwater across the Causeway from Johor under the 1961–62 water agreements, while reducing long-term reliance on imported water through local catchment, NEWater, and desalination. A frequent geographical trap is naming Borneo states like Sabah or Sarawak, which lie across the South China Sea.",
+          "Singapore imports freshwater across the Causeway from Johor under the 1962 Water Agreement (the 1961 agreement expired in 2011), while reducing long-term reliance on imported water through local catchment, NEWater, and desalination. A frequent geographical trap is naming Borneo states like Sabah or Sarawak, which lie across the South China Sea.",
         hints: ["It sits directly across the Johor Strait immediately north of Singapore."],
       },
       {

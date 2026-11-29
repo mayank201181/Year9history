@@ -255,7 +255,7 @@ export const mcqPapers: Paper[] = [
           "Connect Serbia's expansion to Vienna's fear of nationalist unrest inside Bosnia.",
         ],
         explanation:
-          "After the Balkan Wars pushed back the Ottoman Empire, Serbia roughly doubled its territory and population, convincing Vienna that an ambitious Serbia had to be crushed before it inspired a Habsburg breakup.",
+          "After the Balkan Wars pushed back the Ottoman Empire, Serbia nearly doubled its territory and increased its population by about half, convincing Vienna that an ambitious Serbia had to be crushed before it inspired a Habsburg breakup.",
       },
       {
         id: "causes-of-ww1-m1-q13",
@@ -814,7 +814,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "sarajevo-july-crisis",
         question:
-          "How did **King Albert I of Belgium** respond when Germany demanded free passage for its armies across Belgian territory on 3 August 1914?",
+          "How did **King Albert I of Belgium** respond when Germany demanded free passage for its armies across Belgian territory on the evening of 2 August 1914?",
         options: [
           "He accepted German passage in exchange for a share of French territory in Alsace-Lorraine",
           "He refused German passage to defend Belgian neutrality, forcing Germany to invade on 4 August",
@@ -1733,7 +1733,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "militarism-territory",
         question:
-          "What was the name of the regional coalition led by Serbia during the **1912–1913 Balkan Wars** that pushed Ottoman rule out of nearly all of Europe?",
+          "What was the name of the regional coalition of Serbia, Bulgaria, Greece and Montenegro during the **1912–1913 Balkan Wars** that pushed Ottoman rule out of nearly all of Europe?",
         options: [
           "The Dual Alliance",
           "The Triple Entente",
@@ -1745,7 +1745,7 @@ export const mcqPapers: Paper[] = [
           "It was a short-lived alliance of South-East European states named directly after their region.",
         ],
         explanation:
-          "Serbia led the Balkan League in 1912–1913 to expel the Ottoman Empire from almost all its European territories, doubling Serbia's size and alarming Vienna. Students sometimes confuse the Balkan League with the Great Power blocs like the Dual Alliance or Triple Entente.",
+          "Serbia joined Bulgaria, Greece and Montenegro in the Balkan League in 1912 to expel the Ottoman Empire from almost all its European territories, doubling Serbia's size and alarming Vienna. Students sometimes confuse the Balkan League with the Great Power blocs like the Dual Alliance or Triple Entente.",
       },
       {
         id: "causes-of-ww1-m5-q03",
@@ -1890,7 +1890,7 @@ export const mcqPapers: Paper[] = [
           "Keep both Balkan events distinct from the Moroccan Crises in North Africa.",
         ],
         explanation:
-          "In 1908 Austria-Hungary annexed Bosnia-Herzegovina (infuriating Serbia and humiliating Russia), whereas in 1912–13 Serbia led the Balkan League to push the Ottoman Empire out of nearly all of Europe, doubling Serbia's size. Mixing up these two Balkan crises is one of the guide's highlighted exam mistakes.",
+          "In 1908 Austria-Hungary annexed Bosnia-Herzegovina (infuriating Serbia and humiliating Russia), whereas in 1912–13 Serbia and its Balkan League allies pushed the Ottoman Empire out of nearly all of Europe, doubling Serbia's size. Mixing up these two Balkan crises is one of the guide's highlighted exam mistakes.",
       },
       {
         id: "causes-of-ww1-m5-q10",
@@ -1982,7 +1982,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "sarajevo-july-crisis",
         question:
-          "Why did Germany formally demand **'free passage'** through Belgium on 3 August 1914 before sending troops across the Belgian frontier?",
+          "Why did Germany formally demand **'free passage'** through Belgium on 2 August 1914 before sending troops across the Belgian frontier?",
         options: [
           "Germany wanted Belgium to supply battleships for an amphibious assault on London",
           "Germany legally owned Belgian railways under the 1882 Triple Alliance treaty",
@@ -2108,7 +2108,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "sarajevo-july-crisis",
         question:
-          "What direct real-world lesson did Cold War superpowers draw from the **1914 July Crisis** when they established direct **diplomatic hotlines** (such as Washington–Moscow in 1963)?",
+          "Which lesson from the **1914 July Crisis** is reflected in the Cold War superpowers' decision to establish direct **diplomatic hotlines** (such as Washington–Moscow in 1963)?",
         options: [
           "That alliances should never be written down in formal treaties between friendly nations",
           "That battleships like HMS Dreadnought were far more dangerous than nuclear missiles",
@@ -2121,7 +2121,7 @@ export const mcqPapers: Paper[] = [
           "Why did later 20th-century leaders want instant leader-to-leader communication during a crisis?",
         ],
         explanation:
-          "Historians noted how slow telegrams, diplomatic ambiguity and misread military signals accelerated the July Crisis past control; Cold War leaders therefore built direct hotlines (1963) so rivals could talk instantly during flashpoints. Reducing the lesson to banning treaties or blaming Belgium misses the core crisis-management insight.",
+          "Historians noted how slow telegrams, diplomatic ambiguity and misread military signals accelerated the July Crisis past control; after slow communications nearly spiralled out of control in the 1962 Cuban Missile Crisis (when President Kennedy had 1914 in mind, having read Barbara Tuchman's *The Guns of August*), Cold War leaders built a direct hotline (1963) so rivals could talk instantly during flashpoints. Reducing the lesson to banning treaties or blaming Belgium misses the core crisis-management insight.",
       },
     ],
   },
@@ -2221,7 +2221,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "'Peaceful, yet disarmed' — refusing to spend money on armies before August 1914",
           "'Deliberate, yet unified' — jointly planning a world war from 1882 onward",
-          "'Watchful, yet blind' — alert to rivals' moves but blind to the catastrophe their gambles created",
+          "'Watchful but unseeing' — alert to rivals' moves but blind to the catastrophe their gambles created",
           "'Neutral, yet isolated' — ignoring alliances throughout the entire five-week July Crisis",
         ],
         answerIndex: 2,
@@ -2230,7 +2230,7 @@ export const mcqPapers: Paper[] = [
           "Look for the exact paradox contrasting vigilance with blindness.",
         ],
         explanation:
-          "Clark described Europe's 1914 leaders as 'watchful, yet blind' (or 'unseeing'): hyper-alert to short-term threats and alliance anxieties, yet unable to grasp the global catastrophe their reckless gambles were triggering. Taking 'sleepwalkers' literally as passive or uninterested in diplomacy misses Clark's real argument.",
+          "Clark described Europe's 1914 leaders as sleepwalkers, 'watchful but unseeing': hyper-alert to short-term threats and alliance anxieties, yet unable to grasp the global catastrophe their reckless gambles were triggering. Taking 'sleepwalkers' literally as passive or uninterested in diplomacy misses Clark's real argument.",
       },
       {
         id: "causes-of-ww1-m6-q06",

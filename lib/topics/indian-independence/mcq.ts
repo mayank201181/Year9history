@@ -306,7 +306,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "It convinced him to abandon non-violence completely and join armed guerrilla groups",
           "It persuaded him to support the Rowlatt Acts temporarily to restore order in Punjab",
-          "It transformed him from a loyal reformer seeking dominion status into a leader seeking full freedom",
+          "It transformed him from a loyal co-operator with the Empire into the leader of mass non-cooperation against it",
           "It led him to retire permanently from Indian politics and return to legal practice in London",
         ],
         answerIndex: 2,
@@ -716,7 +716,7 @@ export const mcqPapers: Paper[] = [
           "He famously sneered at Gandhi striding up the steps of the Viceroy's palace 'to parley on equal terms'.",
         ],
         explanation:
-          "As a committed defender of empire, Churchill understood that negotiating with a jailed nationalist on equal terms shattered the aura of British supremacy—which is precisely why Gandhi's symbolic strategy succeeded.",
+          "As a committed defender of empire, Churchill understood that negotiating on equal terms with a nationalist only just released from jail shattered the aura of British supremacy—which is precisely why Gandhi's symbolic strategy succeeded.",
       },
       {
         id: "indian-independence-m2-q15",
@@ -2223,7 +2223,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "gandhi-satyagraha-salt-march",
         question:
-          "Which independence-era symbol of self-reliance and *khadi* production is reflected in the central wheel emblem (Ashoka Chakra) on India's national flag?",
+          "Which symbol of self-reliance and *khadi* production sat at the centre of the pre-independence Congress flag until the Ashoka Chakra wheel replaced it on India's 1947 national flag?",
         options: [
           "Brigadier-General Dyer's artillery wheel",
           "The British colonial salt tax stamp",
@@ -2235,7 +2235,7 @@ export const mcqPapers: Paper[] = [
           "Recall the Real World connection in the guide linking handmade *khadi* to India's modern national flag.",
         ],
         explanation:
-          "Gandhi's promotion of handmade *khadi* and the *charkha* spinning wheel became woven into Indian civic identity, reflected in the Ashoka Chakra wheel at the centre of India's national flag. Students sometimes overlook how protest symbols shaped post-1947 national identity.",
+          "Gandhi's promotion of handmade *khadi* and the *charkha* spinning wheel became woven into Indian civic identity; the *charkha* sat at the centre of the pre-1947 Congress tricolour until the Ashoka Chakra (the Buddhist Dharma wheel from Emperor Ashoka's lion capital at Sarnath) replaced it on India's national flag in July 1947. Students sometimes overlook how protest symbols shaped post-1947 national identity.",
       },
       {
         id: "indian-independence-m6-q07",

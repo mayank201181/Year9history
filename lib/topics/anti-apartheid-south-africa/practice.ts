@@ -374,11 +374,11 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 1,
           hints: [
-            "Even though all 156 defendants were eventually acquitted in 1961, think about what five years in court did to their daily activism.",
+            "Even though not one defendant was convicted (the last were acquitted in 1961), think about what five years in court did to their daily activism.",
             "Remember the Freedom Charter had just galvanised multiracial opposition in 1955.",
           ],
           explanation:
-            "Although the courts eventually acquitted all 156 defendants in 1961, dragging Mandela, Sisulu, Luthuli, and others through five years of proceedings drained leadership energy and funds.",
+            "Although no defendant was convicted (charges against most were dropped and the last were acquitted in 1961), dragging Mandela, Sisulu, Luthuli, and others through five years of proceedings drained leadership energy and funds.",
         },
         {
           id: "anti-apartheid-south-africa-p1-q11",
@@ -409,7 +409,7 @@ export const practice: TopicPractice = {
             "Long-term significance: Mandela's courtroom speech, escaping the death penalty, Robben Island solidarity, and global awareness.",
           ],
           modelAnswer:
-            "In the short term, the Rivonia Trial was a devastating blow: arresting senior MK leaders at Liliesleaf Farm and sentencing Nelson Mandela, Walter Sisulu, and six comrades to life imprisonment on Robben Island effectively crushed organised internal ANC/MK activity for the rest of the 1960s. However, in the long term, the trial strengthened the movement's moral cause: Mandela's courtroom speech ('I am Prepared to Die') articulated a compelling non-racial vision reported worldwide, global pressure prevented executions, and Mandela became an enduring international symbol while Oliver Tambo rebuilt the ANC in exile.",
+            "In the short term, the Rivonia Trial was a devastating blow: arresting senior MK leaders at Liliesleaf Farm and sentencing Nelson Mandela, Walter Sisulu, and six comrades to life imprisonment (most served on Robben Island) effectively crushed organised internal ANC/MK activity for the rest of the 1960s. However, in the long term, the trial strengthened the movement's moral cause: Mandela's courtroom speech ('I am Prepared to Die') articulated a compelling non-racial vision reported worldwide, global pressure prevented executions, and Mandela became an enduring international symbol while Oliver Tambo rebuilt the ANC in exile.",
           markScheme: [
             {
               point: "Explains the severe short-term setback (imprisonment of key ANC/MK leadership on Robben Island, smashing internal organisation in the late 1960s).",
@@ -617,7 +617,7 @@ export const practice: TopicPractice = {
           kind: "mcq",
           difficulty: "core",
           guideRef: "end-of-apartheid-1994",
-          question: "Why did white South African business leaders secretly fly to Lusaka to meet the banned ANC in the mid-1980s?",
+          question: "Why did white South African business leaders fly to Lusaka to meet the banned ANC in the mid-1980s?",
           options: [
             "They sought ANC help to expand the Pass Laws across mines",
             "They saw sanctions and strikes making apartheid bad for business",
@@ -905,7 +905,7 @@ export const practice: TopicPractice = {
       marks: 4,
       question: "Using NOP (Nature, Origin, Purpose) and contextual knowledge, evaluate how useful Nelson Mandela's 1964 Rivonia Trial speech (*'I am Prepared to Die'*) is to a historian investigating why the ANC turned to sabotage.",
       hints: [
-        "Identify Nature & Origin (a four-hour statement from the dock in Pretoria Supreme Court, April 1964, facing the death penalty).",
+        "Identify Nature & Origin (a three-hour statement from the dock in Pretoria Supreme Court, April 1964, facing the death penalty).",
         "Explain Purpose (defending MK's turn to sabotage to South Africans and international press while articulating a non-racial democratic ideal).",
         "Weigh its high usefulness against a thoughtful limitation (e.g. crafted strategically for a global courtroom audience, omits rival PAC or later 1980s viewpoints).",
       ],
@@ -949,7 +949,7 @@ export const practice: TopicPractice = {
         "Instead, Botha wagged his finger angrily and refused to bow to world pressure.",
       ],
       explanation:
-        "Investors expected major reforms in Botha's 1985 **Rubicon Speech**; when he stubbornly refused to bend, **Chase Manhattan Bank** and global lenders lost all confidence, triggering a sudden debt crisis and Rand crash.",
+        "Investors expected major reforms in Botha's 1985 **Rubicon Speech**; when he stubbornly refused to bend, global lenders followed **Chase Manhattan Bank** (which had decided in late July to stop rolling over loans) and lost all confidence, triggering a sudden debt crisis and Rand crash.",
     },
     {
       id: "anti-apartheid-south-africa-ch-q06",

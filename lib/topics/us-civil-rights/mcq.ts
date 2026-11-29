@@ -570,7 +570,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "malcolm-x-black-power",
         question: "How did Malcolm X's early message with the Nation of Islam differ most sharply from Martin Luther King Jr.'s strategy?",
         options: [
-          "He rejected integration and urged self-defence 'by any means necessary'",
+          "He rejected integration and urged Black separatism and armed self-defence",
           "He campaigned exclusively for federal court lawsuits in Kansas",
           "He urged Black Americans to vote faithfully for Southern governors",
           "He promoted interracial lunch-counter sit-ins across small towns",
@@ -578,10 +578,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Contrast MLK's Christian non-violence and integration with Malcolm X's view of Black pride and self-protection.",
-          "Recall his famous phrase regarding defending oneself against racist violence.",
+          "Recall his insistence on the right to defend oneself against racist violence.",
         ],
         explanation:
-          "As Nation of Islam spokesperson, **Malcolm X** argued that strict non-violence left Black people defenceless and urged pride, economic self-reliance, and self-defence **'by any means necessary'** rather than integration.",
+          "As Nation of Islam spokesperson, **Malcolm X** argued that strict non-violence left Black people defenceless and urged pride, economic self-reliance, and self-defence (later summed up in his 1964 phrase **'by any means necessary'**) rather than integration.",
       },
       {
         id: "us-civil-rights-m2-q10",
@@ -965,7 +965,7 @@ export const mcqPapers: Paper[] = [
           "How did he frame the bill after JFK's murder in November 1963?",
         ],
         explanation:
-          "As a former Senate Majority Leader, **LBJ** framed the bill as a memorial to JFK and used unmatched legislative bargaining to assemble the bipartisan two-thirds vote needed to break a 54-day Southern filibuster.",
+          "As a former Senate Majority Leader, **LBJ** framed the bill as a memorial to JFK and used unmatched legislative bargaining to assemble the bipartisan two-thirds vote needed to break a 60-working-day Southern filibuster.",
       },
       {
         id: "us-civil-rights-m3-q09",
@@ -985,7 +985,7 @@ export const mcqPapers: Paper[] = [
           "Why does an official government admission carry strong historical weight?",
         ],
         explanation:
-          "Appointed by President Johnson himself, the **Kerner Commission (1968)** carried official authority when it concluded white racism and urban poverty were splitting America into 'two societies—separate and unequal.'",
+          "Appointed by President Johnson himself, the **Kerner Commission (1968)** carried official authority when it concluded white racism and urban poverty were splitting America into 'two societies, one black, one white—separate and unequal.'",
       },
       {
         id: "us-civil-rights-m3-q10",
@@ -995,7 +995,7 @@ export const mcqPapers: Paper[] = [
         question: "How did Freedom Summer (1964) in Mississippi expose the extreme danger faced by grassroots voting-rights activists?",
         options: [
           "Mississippi closed every university campus throughout the summer",
-          "Three civil rights workers were murdered by the KKK near Neshoba",
+          "Three civil rights workers were murdered by the KKK in Neshoba County",
           "Federal marshals arrested SNCC volunteers for holding peaceful rallies",
           "Black churches refused to host any voter-registration workshops",
         ],
@@ -1172,7 +1172,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "mlk-legislation-1964-1965",
-        question: "Why did President Lyndon B. Johnson privately warn after signing the 1964 and 1965 Acts that the Democratic Party had 'lost the South for a generation'?",
+        question: "Why did President Lyndon B. Johnson privately warn after signing the 1964 Civil Rights Act that the Democratic Party had 'lost the South for a generation'?",
         options: [
           "He expected Southern states to abolish all congressional elections",
           "He feared Black Southern voters would boycott presidential ballots",
@@ -1261,15 +1261,15 @@ export const mcqPapers: Paper[] = [
           "They required every voter to prove ownership of inherited farmland",
           "They barred citizens under age fifty from voting in state primaries",
           "They paid white voters a federal bonus for completing ballot exams",
-          "They exempted men whose grandfathers voted before emancipation",
+          "They exempted men whose grandfathers could vote before 1867",
         ],
         answerIndex: 3,
         hints: [
-          "Ask yourself who could legally vote in the US South before 1865—and whose descendants could not.",
+          "Ask yourself who could legally vote in the US South before 1867—and whose descendants could not.",
           "Notice how this rule shielded white voters from failing impossible literacy tests.",
         ],
         explanation:
-          "**Grandfather clauses** excused men from poll taxes or rigged literacy tests if their grandfathers had been eligible to vote before emancipation—protecting white men while disqualifying Black citizens whose grandfathers had been enslaved. A common trap is assuming the clause imposed an age limit of fifty or required owning farmland.",
+          "**Grandfather clauses** excused men from poll taxes or rigged literacy tests if their grandfathers had been eligible to vote before 1867 (when Black men were still barred from voting)—protecting white men while disqualifying Black citizens whose grandfathers had been enslaved. A common trap is assuming the clause imposed an age limit of fifty or required owning farmland.",
       },
       {
         id: "us-civil-rights-m4-q04",
@@ -1387,7 +1387,7 @@ export const mcqPapers: Paper[] = [
           "Economic pressure forced Woolworth's to act within half a year—long before the 1964 Civil Rights Act.",
         ],
         explanation:
-          "Facing months of lost lunch-counter sales and national bad publicity across 55+ cities, **Woolworth's desegregated its Greensboro counter in July 1960**—just five months after the sit-ins began. A classic trap is choosing **July 1964** (the Civil Rights Act) or **December 1956** (the end of Montgomery's bus boycott).",
+          "Facing months of lost lunch-counter sales and national bad publicity across 55+ cities, **Woolworth's desegregated its Greensboro counter in July 1960**—less than six months after the sit-ins began. A classic trap is choosing **July 1964** (the Civil Rights Act) or **December 1956** (the end of Montgomery's bus boycott).",
       },
       {
         id: "us-civil-rights-m4-q10",
@@ -1433,7 +1433,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "mlk-legislation-1964-1965",
-        question: "What parliamentary tactic did Southern 'Dixiecrat' senators use for 54 days in spring 1964 to try to block the Civil Rights Bill?",
+        question: "What parliamentary tactic did Southern 'Dixiecrat' senators use for 60 working days in spring 1964 to try to block the Civil Rights Bill?",
         options: [
           "Calling a nationwide referendum to repeal the 15th Amendment",
           "Impeaching Chief Justice Earl Warren for opposing segregation",
@@ -1443,10 +1443,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Think of the Senate procedure where opponents keep talking indefinitely to delay a final vote.",
-          "LBJ needed unmatched Senate bargaining to break this 54-day obstruction.",
+          "LBJ needed unmatched Senate bargaining to break this marathon obstruction.",
         ],
         explanation:
-          "Southern Dixiecrats mounted a **54-day Senate filibuster**—delivering endless speeches to prevent a vote—until President Johnson's legislative bargaining assembled the bipartisan two-thirds majority needed to close debate and pass the **1964 Civil Rights Act**. A common trap is confusing a legislative filibuster with a national referendum or judicial impeachment.",
+          "Southern Dixiecrats mounted a **60-working-day Senate filibuster**—delivering endless speeches to prevent a vote—until President Johnson's legislative bargaining assembled the bipartisan two-thirds majority needed to close debate and pass the **1964 Civil Rights Act**. A common trap is confusing a legislative filibuster with a national referendum or judicial impeachment.",
       },
       {
         id: "us-civil-rights-m4-q13",
@@ -1828,7 +1828,7 @@ export const mcqPapers: Paper[] = [
           "SCLC and SNCC planned a multi-day highway march linking Dallas County to the state capitol.",
         ],
         explanation:
-          "SCLC and SNCC organised a **54-mile march** from Selma to Montgomery to demand voting rights after Dallas County blocked over 98% of Black adults from registering. A common trap is confusing the 54-mile Selma route with the **54-day Senate filibuster**—both happened to involve the number 54, yet refer to different events!",
+          "SCLC and SNCC organised a **54-mile march** from Selma to Montgomery to demand voting rights after Dallas County blocked over 98% of Black adults from registering. A common trap is overestimating the distance: the marchers covered the 54 miles along US Highway 80 in five days (21–25 March 1965).",
       },
       {
         id: "us-civil-rights-m5-q12",
@@ -1868,7 +1868,7 @@ export const mcqPapers: Paper[] = [
           "Notice that the figure matches the approximate crowd size of the 1963 March on Washington.",
         ],
         explanation:
-          "Within months of President Johnson signing the **Voting Rights Act (6 August 1965)**, **over 250,000 new Black voters** had registered across the South—showing how fast federal registrars broke decades of obstruction. A tempting distractor underestimates the surge (15,000) or exaggerates it to 4 million within four months.",
+          "Within months of President Johnson signing the **Voting Rights Act (6 August 1965)**, **over 250,000 new Black voters** had registered across the South—showing how fast federal registrars broke decades of obstruction. A tempting distractor underestimates the surge (15,000) or exaggerates it to 4 million within five months.",
       },
       {
         id: "us-civil-rights-m5-q14",
@@ -1943,7 +1943,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Remember the economic limits listed in the 1968 progress assessment table.",
+          "Think about how far Black family incomes still lagged behind white incomes in the late 1960s.",
           "Legal rights dismantled Jim Crow signs without quickly closing entrenched wealth and wage gaps.",
         ],
         explanation:
@@ -2128,7 +2128,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Check the Known Misconceptions section: what organisation was Rosa Parks secretary of, and who printed leaflets overnight?",
+          "Think about which organisation Rosa Parks served as secretary, and who printed boycott leaflets overnight.",
         ],
         explanation:
           "Calling Rosa Parks merely 'tired' hides the historical truth: she was a **trained NAACP secretary** and committed activist whose arrest triggered a planned mobilisation led overnight by Jo Ann Robinson's **Women's Political Council** and the MIA. Falling for the 'tired seamstress' myth is one of the most common misconceptions in US Civil Rights history.",
@@ -2345,11 +2345,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Check the Known Misconceptions table on Malcolm X: distinguish *self-defence* from unprovoked aggression.",
+          "Distinguish *self-defence* from unprovoked aggression.",
           "Remember what changed after his April 1964 pilgrimage to Mecca.",
         ],
         explanation:
-          "Malcolm X championed **self-defence ('by any means necessary')** against racist violence—not unprovoked attacks—and after his **1964 Hajj to Mecca**, broke with the Nation of Islam and welcomed **multiracial alliances** against racism. Reducing him to a static caricature of violence is a frequent Year 9 exam error.",
+          "Malcolm X championed **self-defence ('by any means necessary')** against racist violence—not unprovoked attacks—and, after breaking with the Nation of Islam (March 1964) and making his **Hajj to Mecca** (April 1964), welcomed **multiracial alliances** against racism. Reducing him to a static caricature of violence is a frequent Year 9 exam error.",
       },
       {
         id: "us-civil-rights-m6-q18",
@@ -2386,7 +2386,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Connect urban uprisings (Watts 1965, Detroit 1967) and militant headlines with moderate white voter anxiety.",
-          "Remember the term 'white backlash' and the 'Southern Strategy' in the 1968 progress table.",
+          "Remember the terms 'white backlash' and 'Southern Strategy'.",
         ],
         explanation:
           "Alarmed by televised urban riots, militant slogans, and battles over school busing, many white voters backed **Richard Nixon's 1968 'law and order' campaign**—showing how **white backlash** slowed federal momentum for economic and housing equality. A common trap claims the 1964 Act was repealed rather than noting a shift in political priorities.",

@@ -785,7 +785,7 @@ export const practice: TopicPractice = {
             display: "Sleepwalkers",
           },
           hints: [
-            "He wrote that European statesmen were 'watchful, yet unseeing', walking blindly into disaster like people moving in their sleep.",
+            "He wrote that European statesmen were 'watchful but unseeing', walking blindly into disaster like people moving in their sleep.",
             "It is a single compound plural noun starting with 'S'.",
           ],
           solution: [

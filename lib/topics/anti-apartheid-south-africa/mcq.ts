@@ -52,7 +52,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Integrated housing estates were built across central Johannesburg",
           "Black landowners gained equal freehold property deeds in Cape Town",
-          "Over 3.5 million non-white residents were forcibly uprooted",
+          "Hundreds of thousands of non-white residents were forcibly uprooted",
           "White residents were relocated to rural farming homelands",
         ],
         answerIndex: 2,
@@ -60,7 +60,7 @@ export const mcqPapers: Paper[] = [
           "Sophiatown (1955) and District Six (1966) were bulldozed after being declared whites-only zones.",
         ],
         explanation:
-          "Under the **Group Areas Act (1950)**, the apartheid state designated prime urban neighbourhoods as whites-only and forcibly evicted over **3.5 million** Black, Coloured, and Indian residents.",
+          "Under the **Group Areas Act (1950)**, the apartheid state designated prime urban neighbourhoods as whites-only and forcibly evicted roughly **860,000** Black, Coloured, and Indian residents (part of some 3.5 million forced removals overall, including Bantustan resettlement).",
       },
       {
         id: "anti-apartheid-south-africa-m1-q04",
@@ -560,7 +560,7 @@ export const mcqPapers: Paper[] = [
           "Other Western banks quickly followed Chase Manhattan, causing the Rand to plunge.",
         ],
         explanation:
-          "Following Botha's defiant 1985 'Rubicon' speech and State of Emergency, **Chase Manhattan Bank** refused to renew loans—triggering a debt freeze, collapsing the Rand, and convincing white business leaders apartheid was financially unsustainable.",
+          "After Botha's July 1985 State of Emergency, **Chase Manhattan Bank** refused to renew loans, and other banks followed after his defiant August 'Rubicon' speech—triggering a debt freeze, collapsing the Rand, and convincing white business leaders apartheid was financially unsustainable.",
       },
       {
         id: "anti-apartheid-south-africa-m2-q09",
@@ -744,7 +744,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "end-of-apartheid-1994",
-        question: "Which foundational apartheid statutes did South Africa's parliament repeal in 1991 while multiparty CODESA negotiations began?",
+        question: "Which foundational apartheid statutes did South Africa's parliament repeal in 1991 as the country moved towards multiparty CODESA negotiations?",
         options: [
           "The Population Registration Act, the Group Areas Act, and the Land Acts",
           "The US Comprehensive Anti-Apartheid Act and the Gleneagles Agreement",
@@ -883,7 +883,7 @@ export const mcqPapers: Paper[] = [
           "Remember what happened in South Africa right after Sharpeville (April 1960).",
         ],
         explanation:
-          "In the US, non-violence could compel federal courts and presidents to overrule Southern states. In South Africa, the national apartheid state had no higher domestic court, shot protesters at Sharpeville, and **banned** the ANC and PAC.",
+          "In the US, non-violence could compel federal courts and presidents to overrule Southern states. In South Africa, no South African court could overrule parliament's apartheid laws, the state shot protesters at Sharpeville, and **banned** the ANC and PAC.",
       },
       {
         id: "anti-apartheid-south-africa-m3-q05",
@@ -1115,7 +1115,7 @@ export const mcqPapers: Paper[] = [
           "South African judges were required to follow US Supreme Court rulings",
           "Black South Africans formed a tiny minority unable to organise marches",
           "British colonial officials vetoed every lawsuit filed in Johannesburg",
-          "Apartheid was national parliamentary law with no higher domestic court",
+          "Apartheid was national parliamentary law that no domestic court could overrule",
         ],
         answerIndex: 3,
         hints: [
@@ -1366,7 +1366,7 @@ export const mcqPapers: Paper[] = [
           "Check the dates of the Mixed Marriages (1949), Population Registration (1950), and Bantu Education (1953) Acts.",
         ],
         explanation:
-          "Racial segregation already existed under **British colonial rule before 1948**, and the National Party began codifying statutory apartheid immediately after winning power in **May 1948**—long before the 1959 Bantustan Act. Confusing 1959 grand apartheid with the start of segregation overlooks a full decade of earlier statutes.",
+          "Racial segregation already existed before 1948, under **British colonial rule and then Union governments** (e.g. the 1913 Natives Land Act), and the National Party began codifying statutory apartheid immediately after winning power in **May 1948**—long before the 1959 Bantustan Act. Confusing 1959 grand apartheid with the start of segregation overlooks a full decade of earlier statutes.",
       },
       {
         id: "anti-apartheid-south-africa-m4-q09",
@@ -1403,7 +1403,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Compare the economic value of the 87% territory with the fragmented, impoverished 13% homelands.",
-          "Check the population share (~18% white vs ~70%+ Black) in the 1960 diagram.",
+          "Check the population share (~18% white vs ~70%+ Black) in 1960.",
         ],
         explanation:
           "Reserving **87% of South Africa's land** ensured the white minority (~18%) kept permanent political and economic ownership of the **major cities, gold mines, and best farms**, leaving impoverished, fragmented rural territories for ~70%+ Black citizens. A frequent error is flipping the 87% and 13% figures.",
@@ -1435,7 +1435,7 @@ export const mcqPapers: Paper[] = [
         question: "What famous rallying chant did roughly 20,000 women of all races sing during their 9 August 1956 march to Pretoria's Union Buildings?",
         options: [
           "'South Africa belongs to all who live in it, black and white'",
-          "'The most potent weapon is the mind of the oppressed'",
+          "'The most potent weapon in the hands of the oppressor is the mind of the oppressed'",
           "'You strike a woman, you strike a rock'",
           "'I am prepared to die for a democratic society'",
         ],
@@ -1476,7 +1476,7 @@ export const mcqPapers: Paper[] = [
           "All 156 defendants were sentenced to life imprisonment on Robben Island",
           "Eight defendants were executed immediately in Pretoria's Supreme Court",
           "Half were deported to Britain while the rest joined the National Party",
-          "All 156 defendants were eventually acquitted after five years in court",
+          "No defendant was convicted; the last accused were acquitted in 1961",
         ],
         answerIndex: 3,
         hints: [
@@ -1484,7 +1484,7 @@ export const mcqPapers: Paper[] = [
           "Even though the prosecution failed to convict them, five years in court still disrupted their activism.",
         ],
         explanation:
-          "In the marathon **Treason Trial (1956–61)**, **all 156 defendants were eventually acquitted**—though five years of proceedings drained leadership energy and funds. Students routinely confuse the 1956–61 Treason Trial acquittals with the **1964 Rivonia Trial** life sentences.",
+          "In the marathon **Treason Trial (1956–61)**, **no defendant was convicted**: charges against most were dropped along the way and the remaining accused were acquitted in March 1961—though five years of proceedings drained leadership energy and funds. Students routinely confuse the 1956–61 Treason Trial acquittals with the **1964 Rivonia Trial** life sentences.",
       },
       {
         id: "anti-apartheid-south-africa-m4-q15",
@@ -2383,7 +2383,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Match each initial to the four converging pressures shown in the 1989–95 transition diagram.",
+          "Match each initial to the four converging pressures behind the February 1990 decision.",
           "Notice how structural pressures combined with pragmatic human agency.",
         ],
         explanation:
@@ -2407,7 +2407,7 @@ export const mcqPapers: Paper[] = [
           "Consider the long-term legacy of 13% Bantustans, 3.5 million forced removals, and 10× education funding gaps.",
         ],
         explanation:
-          "While **political apartheid ended in April 1994** under a progressive democratic constitution, centuries of dispossession—3.5 million **Group Areas** removals, **13% Bantustans**, and **Bantu Education**—created deep wealth, land, and housing divides that take generations to reverse. Confusing legal equality with instant economic equality misses apartheid's deepest modern legacy.",
+          "While **political apartheid ended in April 1994** under a progressive democratic constitution, centuries of dispossession—3.5 million **forced removals** (Group Areas and Bantustan resettlement), **13% Bantustans**, and **Bantu Education**—created deep wealth, land, and housing divides that take generations to reverse. Confusing legal equality with instant economic equality misses apartheid's deepest modern legacy.",
       },
     ],
   },

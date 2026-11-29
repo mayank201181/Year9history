@@ -202,7 +202,7 @@ export const morePapers: Paper[] = [
           "State the political outcome in Washington and Saigon on 2 November 1963.",
         ],
         modelAnswer:
-          "Although roughly 70–80% of South Vietnamese were Buddhists, Saigon was dominated by Diem's small Catholic elite (~10%). Tensions exploded when officials banned Buddhist flags during Vesak celebrations, fired on peaceful demonstrators and raided pagodas. In June 1963, monk Thich Quang Duc burned himself alive on a Saigon street; Malcolm Browne's dramatic photograph aired across world television, horrifying the US public and convincing President Kennedy that Diem had lost all moral legitimacy. Consequently, Washington quietly backed South Vietnamese generals who overthrew and assassinated Diem on 2 November 1963.",
+          "Although roughly 70–80% of South Vietnamese were Buddhists, Saigon was dominated by Diem's small Catholic elite (~10%). Tensions exploded when officials banned Buddhist flags during Vesak celebrations, fired on peaceful demonstrators in Hue. In June 1963, monk Thich Quang Duc burned himself alive on a Saigon street; Malcolm Browne's dramatic photograph aired across world television, horrifying the US public; Nhu's August 1963 raids on pagodas then convinced President Kennedy that Diem had lost all moral legitimacy. Consequently, Washington quietly backed South Vietnamese generals who overthrew and assassinated Diem on 2 November 1963.",
         markScheme: [
           {
             point: "Stark religious imbalance: small Catholic elite (~10%) ruling a 70–80% Buddhist majority",
@@ -365,7 +365,7 @@ export const morePapers: Paper[] = [
           "For 4 August, name the second destroyer involved and explain what stormy weather and later NSA records revealed.",
         ],
         modelAnswer:
-          "On 2 August, North Vietnamese torpedo boats attacked the US destroyer USS *Maddox* while it was gathering intelligence near North Vietnam's coast, leaving one bullet hole and zero American casualties. Two nights later during a storm, radar and sonar operators on USS *Maddox* and USS *Turner Joy* reported a second torpedo attack, yet the ship's captain soon radioed doubts and declassified NSA records later confirmed that second incident almost certainly never occurred.",
+          "On 2 August, North Vietnamese torpedo boats attacked the US destroyer USS *Maddox* while it was gathering intelligence near North Vietnam's coast, leaving one bullet hole and zero American casualties. Two nights later during a storm, radar and sonar operators on USS *Maddox* and USS *Turner Joy* reported a second torpedo attack, yet the US commander aboard, Captain John Herrick, soon radioed doubts and declassified NSA records later confirmed that second incident almost certainly never occurred.",
         markScheme: [
           {
             point: "2 August: North Vietnamese torpedo boats fired on intelligence-gathering destroyer USS Maddox (one bullet hole, zero US deaths)",

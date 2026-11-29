@@ -257,7 +257,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "roots-nazi-ideology",
           question:
-            "Name the Nazi Minister of Public Enlightenment and Propaganda who controlled newspapers, radio, cinema, and schools from 1933.",
+            "Name the Nazi Minister of Public Enlightenment and Propaganda who controlled newspapers, radio, cinema, and the arts from 1933.",
           answer: {
             type: "text",
             accept: ["Joseph Goebbels", "Goebbels", "Dr Joseph Goebbels"],
@@ -386,7 +386,7 @@ export const practice: TopicPractice = {
             "Its short code combines the letter T with a single digit.",
           ],
           solution: [
-            "Aktion T4 murdered over 250,000 people with disabilities and pioneered gas-chamber killing techniques and personnel later transferred to extermination camps in Poland.",
+            "Aktion T4 and the wider 'euthanasia' killings murdered over 250,000 people with disabilities; T4 pioneered gas-chamber killing techniques and personnel later transferred to extermination camps in Poland.",
           ],
         },
         {
@@ -1012,7 +1012,7 @@ export const practice: TopicPractice = {
         "Explain what Wannsee *actually* did (coordinated civilian ministries and SS logistics for continent-wide deportations).",
       ],
       modelAnswer:
-        "This claim is historically inaccurate because systematic killing was already well underway before January 1942. From 1939, Aktion T4 murdered over 250,000 disabled people using gas chambers, while tens of thousands starved inside sealed Polish ghettos like Warsaw. Following the June 1941 invasion of the USSR, Einsatzgruppen squads shot hundreds of thousands of Jews—including 33,771 at Babi Yar in September 1941—and Chełmno began gassing victims in December 1941. Rather than inventing genocide, Reinhard Heydrich's meeting coordinated 15 SS and civilian bureaucrats to organise railways and deportations across all of Europe.",
+        "This claim is historically inaccurate because systematic killing was already well underway before January 1942. From 1939, Aktion T4 and related 'euthanasia' killings murdered over 250,000 disabled people, many in gas chambers, while tens of thousands starved inside sealed Polish ghettos like Warsaw. Following the June 1941 invasion of the USSR, Einsatzgruppen squads shot hundreds of thousands of Jews—including 33,771 at Babi Yar in September 1941—and Chełmno began gassing victims in December 1941. Rather than inventing genocide, Reinhard Heydrich's meeting coordinated 15 SS and civilian bureaucrats to organise railways and deportations across all of Europe.",
       markScheme: [
         {
           point: "Clear judgement rejecting the claim that Wannsee *started* mass killing",

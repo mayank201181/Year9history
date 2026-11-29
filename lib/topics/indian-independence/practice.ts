@@ -425,7 +425,7 @@ export const practice: TopicPractice = {
             "Gandhi averaged roughly 10 miles per day across 240 miles.",
           ],
           solution: [
-            "From 12 March to 6 April 1930, the Dandi Salt March lasted **24 days**.",
+            "Setting out on 12 March and reaching Dandi on 5 April 1930, the Dandi Salt March lasted **24 days**.",
           ],
         },
         {
@@ -678,11 +678,11 @@ export const practice: TopicPractice = {
             },
           ],
           hints: [
-            "It took place in February, one year after WWII ended and one year before Independence.",
+            "It took place in February, the February after WWII ended, about 18 months before Independence.",
             "It happened shortly after the 1945–46 Red Fort INA trials sparked mass strikes.",
           ],
           solution: [
-            "Over 20,000 Indian sailors mutinied in February **1946**, accelerating Britain's decision to send the Cabinet Mission and exit India.",
+            "Over 20,000 Indian sailors mutinied in February **1946**, deepening British fears and hastening Britain's exit from India.",
           ],
         },
         {

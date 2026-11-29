@@ -74,7 +74,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "roots-nazi-ideology",
         question:
-          "Why did Joseph Goebbels's Propaganda Ministry rewrite school textbooks and fund antisemitic newspapers such as *Der Stürmer*?",
+          "Why did the Nazi regime rewrite school textbooks and promote antisemitic newspapers such as *Der Stürmer*?",
         options: [
           "To encourage open classroom debates about competing European political philosophies",
           "To prepare German citizens for multi-party parliamentary elections after 1933",
@@ -87,7 +87,7 @@ export const mcqPapers: Paper[] = [
           "Think about the role of schools and youth organisations in building long-term conformity.",
         ],
         explanation:
-          "Goebbels's ministry saturated schools, press, radio, and film with antisemitic stereotypes to dehumanise Jews and normalise discrimination from childhood. The Nazi dictatorship abolished open debate and banned opposition parties rather than encouraging political pluralism.",
+          "The Nazi regime—through Goebbels's Propaganda Ministry, the Education Ministry, and Julius Streicher's *Der Stürmer*—saturated schools, press, radio, and film with antisemitic stereotypes to dehumanise Jews and normalise discrimination from childhood. The Nazi dictatorship abolished open debate and banned opposition parties rather than encouraging political pluralism.",
       },
       {
         id: "the-holocaust-m1-q05",
@@ -357,10 +357,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Think about how reaching children as well as adults strengthens long-term dictatorship.",
-          "Goebbels's Ministry controlled all cinema, radio, press, and school publishing.",
+          "Goebbels's Ministry controlled all cinema, radio, and press, while the Education Ministry rewrote school curricula.",
         ],
         explanation:
-          "By flooding cinema (*Der ewige Jude*), radio, schools, and children's books with dehumanising stereotypes, Goebbels's ministry aimed to condition every generation so exclusion seemed normal. Students sometimes assume German film studios stayed independent, when in reality the Propaganda Ministry controlled all media.",
+          "By flooding cinema (*Der ewige Jude*), radio, schools, and children's books with dehumanising stereotypes, the Nazi regime aimed to condition every generation so exclusion seemed normal. Students sometimes assume German film studios stayed independent, when in reality the Propaganda Ministry controlled all media.",
       },
       {
         id: "the-holocaust-m1-q18",
@@ -491,7 +491,7 @@ export const mcqPapers: Paper[] = [
           "Personnel who ran T4 killing facilities were later transferred to Operation Reinhard camps in Poland.",
         ],
         explanation:
-          "Under Aktion T4, Nazi authorities murdered over 250,000 people with physical and mental disabilities, pioneering fixed gas chambers and crematoria. Experienced T4 staff were later posted to extermination camps such as Treblinka, Bełżec, and Sobibór.",
+          "Through Aktion T4 (about 70,000 victims by August 1941) and the wider 'euthanasia' killings that followed, Nazi authorities murdered over 250,000 people with physical and mental disabilities, pioneering fixed gas chambers and crematoria. Experienced T4 staff were later posted to extermination camps such as Treblinka, Bełżec, and Sobibór.",
       },
       {
         id: "the-holocaust-m2-q04",
@@ -1600,7 +1600,7 @@ export const mcqPapers: Paper[] = [
           "Which two forms of systematic Nazi mass murder were already taking place *before* the Wannsee Conference convened on 20 January 1942?",
         options: [
           "Allied war-crimes tribunals and post-war evacuations across southern Germany",
-          "Gas-chamber murders under *Aktion T4* and Chełmno alongside *Einsatzgruppen* mass shootings",
+          "Gassings under *Aktion T4* and at Chełmno alongside *Einsatzgruppen* mass shootings",
           "Mandatory military conscription of ghettos and naval blockades along the Baltic Sea",
           "Death marches out of Auschwitz and the liberation of western German camps",
         ],
@@ -1610,7 +1610,7 @@ export const mcqPapers: Paper[] = [
           "Use this timeline to refute the myth that Wannsee *started* mass murder.",
         ],
         explanation:
-          "Before Wannsee met in January 1942, Nazi perpetrators had already used carbon-monoxide gas chambers in *Aktion T4* (from 1939) and Chełmno (December 1941) as well as *Einsatzgruppen* mass shootings across the occupied USSR (from June 1941). Thinking death marches occurred before Wannsee reverses the 1941–1945 timeline.",
+          "Before Wannsee met in January 1942, Nazi perpetrators had already used carbon-monoxide gas chambers in *Aktion T4* (from 1939) and gas vans at Chełmno (December 1941) as well as *Einsatzgruppen* mass shootings across the occupied USSR (from June 1941). Thinking death marches occurred before Wannsee reverses the 1941–1945 timeline.",
       },
       {
         id: "the-holocaust-m4-q17",
@@ -1770,7 +1770,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "ghettos-final-solution",
         question:
-          "Approximately how many people with physical and mental disabilities were murdered under the Nazi *Aktion T4* programme begun in 1939?",
+          "Approximately how many people with physical and mental disabilities were murdered under *Aktion T4* and the wider Nazi 'euthanasia' killings begun in 1939?",
         options: [
           "Around 10,000 people, limited to a single Berlin clinic in 1939",
           "Over 250,000 people across Germany and Nazi-occupied territories",
@@ -1783,7 +1783,7 @@ export const mcqPapers: Paper[] = [
           "Do not confuse this total with the ~30,000 Jewish men arrested during *Kristallnacht* or the ~10,000 *Kindertransport* children.",
         ],
         explanation:
-          "Under *Aktion T4*, Nazi perpetrators murdered over 250,000 people with physical and mental disabilities in Germany and occupied lands, pioneering carbon-monoxide gas chambers and crematoria later adapted in extermination camps. Confusing 250,000 with 30,000 mixes up *Aktion T4* with *Kristallnacht* arrests.",
+          "Through *Aktion T4* and the wider 'euthanasia' killings that continued after it, Nazi perpetrators murdered over 250,000 people with physical and mental disabilities in Germany and occupied lands, pioneering carbon-monoxide gas chambers and crematoria later adapted in extermination camps. Confusing 250,000 with 30,000 mixes up *Aktion T4* with *Kristallnacht* arrests.",
       },
       {
         id: "the-holocaust-m5-q05",
@@ -2116,7 +2116,7 @@ export const mcqPapers: Paper[] = [
           "Think about how techniques, personnel, and scale escalated across those three stages.",
         ],
         explanation:
-          "From 1939, *Aktion T4* murdered over 250,000 disabled people and pioneered gas chambers; from June 1941, Operation Barbarossa unleashed *Einsatzgruppen* mass shootings across the occupied USSR; and in January 1942, Wannsee coordinated SS and civilian ministries for Europe-wide deportations to death camps. Reversing the order so Wannsee appears first is one of the most common chronological errors.",
+          "From 1939, *Aktion T4* pioneered gas chambers in 'euthanasia' killings that murdered over 250,000 disabled people; from June 1941, Operation Barbarossa unleashed *Einsatzgruppen* mass shootings across the occupied USSR; and in January 1942, Wannsee coordinated SS and civilian ministries for Europe-wide deportations to death camps. Reversing the order so Wannsee appears first is one of the most common chronological errors.",
       },
     ],
   },
