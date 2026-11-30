@@ -254,7 +254,7 @@ export const guide: TopicGuide = {
         "**Why F.W. de Klerk Acted in February 1990**\n" +
         "1. **Economic Crisis**: Sanctions, disinvestment, the 1985 debt freeze, and costly military wars in Angola and Namibia pushed South Africa toward stagnation; major South African business leaders secretly met the ANC in exile urging reform.\n" +
         "2. **Internal Ungovernability**: UDF boycotts, COSATU strikes, and rising youth militancy proved the white minority (~13% by 1990) could never permanently pacify the Black majority by force.\n" +
-        "3. **End of the Cold War (1989)**: With the **Berlin Wall falling in November 1989** and the Soviet Union collapsing, de Klerk saw a narrow window: the ANC had lost its Soviet arms supplier, meaning the National Party could negotiate from a stronger position—while Western allies no longer needed apartheid South Africa as an 'anti-communist' Cold War shield.\n\n" +
+        "3. **End of the Cold War (1989)**: With the **Berlin Wall falling in November 1989** and the Soviet bloc collapsing, de Klerk saw a narrow window: the ANC had lost its Soviet arms supplier, meaning the National Party could negotiate from a stronger position—while Western allies no longer needed apartheid South Africa as an 'anti-communist' Cold War shield.\n\n" +
         "**From Release to Democracy (1990–1994)**\n" +
         "- **2 February 1990**: De Klerk unbanned the **ANC, PAC, and South African Communist Party (SACP)** and ended key restrictions.\n" +
         "- **11 February 1990**: **Nelson Mandela walked free** from Victor Verster Prison after **27 years**, rallying crowds in Cape Town while insisting negotiations—not vengeance—would build a non-racial democracy.\n" +

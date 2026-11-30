@@ -116,7 +116,7 @@ export const guide: TopicGuide = {
 ### The Five Ingredients of Protest Success
 1. **Clear, Focused Goals:** Concrete targets are easier to win than sweeping global transformations. Repealing the British Salt Tax, ending bus segregation in Montgomery, or abolishing South Africa's Pass Laws gave protesters visible milestones—whereas decarbonising the entire world economy involves hundreds of rival governments and industries.
 2. **Moral Discipline & Public Sympathy:** Non-violent direct action (*satyagraha* in India; sit-ins and Selma marches in the US; early Defiance Campaigns in South Africa) creates a stark contrast when authorities reply with batons, police dogs, or gunfire. Media—newspapers in 1930, television in 1963–65, smartphones today—amplifies that moral shock.
-3. **Economic & Political Leverage:** Governments rarely concede on conscience alone. Boycotting British textiles (*khadi*) hurt Lancashire mills; Black riders made up around 70% of Montgomery bus fares; international banking sanctions, sports boycotts, and township strikes pushed South Africa's economy into crisis by the late 1980s.
+3. **Economic & Political Leverage:** Governments rarely concede on conscience alone. Boycotting British textiles (*khadi*) hurt Lancashire mills; Black riders made up around 75% of Montgomery bus fares; international banking sanctions, sports boycotts, and township strikes pushed South Africa's economy into crisis by the late 1980s.
 4. **Resilient Organisation & Leadership:** Iconic figures (Gandhi, Martin Luther King Jr., Nelson Mandela) inspired crowds, yet behind them stood deep institutions—the Indian National Congress, NAACP lawyers, Black churches, SNCC students, the ANC, UDF, and COSATU trade unions. When apartheid banned peaceful parties after Sharpeville (1960), South African resistance survived through underground networks, armed sabotage (*Umkhonto we Sizwe*), youth uprisings (Soweto 1976), and civic coalitions.
 5. **Favourable Timing & External Context:** External shocks often tip the balance. World War II bankrupted Britain and brought Clement Attlee's Labour government to power in 1945; Cold War competition embarrassed the United States when Soviet media broadcast Birmingham police dogs; the fall of the Berlin Wall in 1989 ended South Africa's claim to be a vital anti-communist ally, pushing F.W. de Klerk to negotiate in 1990.
 
@@ -167,12 +167,12 @@ export const guide: TopicGuide = {
           problem:
             "Why did economic pressure work faster in the 1955–56 Montgomery Bus Boycott than in South Africa's Anti-Apartheid struggle?",
           steps: [
-            "Compare the scale of the target: Montgomery targeted a single city's bus company where Black commuters paid roughly 70% of fares, creating an immediate local revenue crisis.",
+            "Compare the scale of the target: Montgomery targeted a single city's bus company where Black commuters paid roughly 75% of fares, creating an immediate local revenue crisis.",
             "Compare the political framework: US federal courts (Browder v. Gayle, 1956) could overrule Alabama segregation laws, whereas South Africa's white minority parliament controlled both the courts and security forces.",
             "Compare timing of leverage: South Africa only faced crippling global financial sanctions and bank loan refusals in the mid-1980s, decades after apartheid began in 1948.",
           ],
           answer:
-            "Montgomery protesters immediately withdrew ~70% of a single bus company's income and had a US Supreme Court able to overturn local laws, whereas apartheid controlled an entire national state and required decades of internal resistance plus 1980s global sanctions to crack.",
+            "Montgomery protesters immediately withdrew ~75% of a single bus company's income and had a US Supreme Court able to overturn local laws, whereas apartheid controlled an entire national state and required decades of internal resistance plus 1980s global sanctions to crack.",
           yourTurn: {
             question:
               "Which major international event in 1989 removed Western governments' Cold War fear of an ANC-aligned South Africa, helping push President F.W. de Klerk to negotiate?",

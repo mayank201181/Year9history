@@ -502,7 +502,7 @@ export const mcqPapers: Paper[] = [
           "Who were the *Einsatzgruppen*, and when did their mass shootings of European Jews escalate dramatically?",
         options: [
           "German railway clerks who organised passenger timetables across occupied France in 1940",
-          "Local Polish firefighters assigned to guard ghetto walls after the Warsaw Uprising in 1943",
+          "Local Polish firefighters assigned to guard ghetto walls after the Warsaw Ghetto Uprising in 1943",
           "Naval officers enforcing submarine blockades in the Atlantic Ocean from late 1939",
           "SS mobile killing squads that followed the German army into the Soviet Union in June 1941",
         ],
@@ -1331,7 +1331,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "WWI defeat (1918), the Treaty of Versailles, 1923 hyperinflation, and the 1929 Great Depression",
           "The 1935 Nuremberg Laws, 1938 Évian Conference, 1939 Poland invasion, and 1941 Barbarossa",
-          "The defeat at Stalingrad, the 1943 Warsaw uprising, Allied bombing, and the 1945 liberation",
+          "The defeat at Stalingrad, the 1943 Warsaw Ghetto Uprising, Allied bombing, and the 1945 liberation",
           "The 1948 UN Genocide Convention, post-war reparations, Cold War division, and Berlin blockades",
         ],
         answerIndex: 0,
@@ -1348,7 +1348,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "roots-nazi-ideology",
         question:
-          "Why is the fact that thousands of German Jews had fought loyally for Germany in the First World War important when assessing Nazi ideology?",
+          "Why is the fact that about 100,000 German Jews had fought loyally for Germany in the First World War important when assessing Nazi ideology?",
         options: [
           "It shows the Nazi regime exempted all Jewish WWI veterans from every racial decree",
           "It explains why German Jews formed a separate military alliance outside Germany in 1918",
@@ -1361,7 +1361,7 @@ export const mcqPapers: Paper[] = [
           "Recall how Nazi biological racism treated assimilated citizens and war veterans.",
         ],
         explanation:
-          "Thousands of German Jews served loyally in the First World War, directly disproving the false 'stab-in-the-back' myth and demonstrating that Nazi racial antisemitism ultimately offered no protection for patriotism or assimilation. Believing Jewish WWI veterans stayed permanently exempt from persecution is a frequent misconception.",
+          "About 100,000 German Jews served loyally in the First World War, directly disproving the false 'stab-in-the-back' myth and demonstrating that Nazi racial antisemitism ultimately offered no protection for patriotism or assimilation. Believing Jewish WWI veterans stayed permanently exempt from persecution is a frequent misconception.",
       },
       {
         id: "the-holocaust-m4-q05",

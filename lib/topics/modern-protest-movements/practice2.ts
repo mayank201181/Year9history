@@ -257,17 +257,17 @@ export const morePapers: Paper[] = [
         question:
           "Explain why ending apartheid in South Africa (1948–94) took far longer and demanded a wider range of tactics than desegregating city buses in Montgomery (1955–56).",
         hints: [
-          "Compare the scale of the target: one Alabama bus firm (70% Black fares) versus an entire sovereign national state.",
+          "Compare the scale of the target: one Alabama bus firm (75% Black fares) versus an entire sovereign national state.",
           "Compare legal routes: could South African activists appeal to a higher federal court like US activists did in *Browder v. Gayle* (1956)?",
           "Explain how South African tactics diversified after peaceful parties were banned in 1960, and why global financial pressure arrived only in the 1980s.",
         ],
         modelAnswer:
-          "Montgomery activists targeted a single city transport firm where Black riders supplied roughly 70% of fares, inflicting immediate financial pain across 381 days, whereas apartheid controlled an entire sovereign state and national economy. Crucially, US campaigners could appeal above Alabama to the federal Supreme Court—winning Browder v. Gayle in 1956—whereas South Africa's white minority parliament controlled the national courts, police, and army. Once Pretoria banned peaceful parties after the 1960 Sharpeville Massacre, anti-apartheid resistance had to adapt across underground networks, Umkhonto we Sizwe sabotage, the 1976 Soweto youth uprising, and UDF/COSATU civic strikes. Only when crippling 1980s global banking sanctions and the 1989 Cold War thaw converged did Pretoria finally negotiate.",
+          "Montgomery activists targeted a single city transport firm where Black riders supplied roughly 75% of fares, inflicting immediate financial pain across 381 days, whereas apartheid controlled an entire sovereign state and national economy. Crucially, US campaigners could appeal above Alabama to the federal Supreme Court—winning Browder v. Gayle in 1956—whereas South Africa's white minority parliament controlled the national courts, police, and army. Once Pretoria banned peaceful parties after the 1960 Sharpeville Massacre, anti-apartheid resistance had to adapt across underground networks, Umkhonto we Sizwe sabotage, the 1976 Soweto youth uprising, and UDF/COSATU civic strikes. Only when crippling 1980s global banking sanctions and the 1989 Cold War thaw converged did Pretoria finally negotiate.",
         markScheme: [
           {
             point:
-              "Contrasts scale of target: single city bus company (~70% fares, 381 days) versus an entire sovereign state and economy.",
-            keywords: ["70%", "381", "single", "sovereign", "bus", "fares"],
+              "Contrasts scale of target: single city bus company (~75% fares, 381 days) versus an entire sovereign state and economy.",
+            keywords: ["75%", "70%", "381", "single", "sovereign", "bus", "fares"],
           },
           {
             point:
@@ -347,7 +347,7 @@ export const morePapers: Paper[] = [
           "Compare thematically against TWO 20th-century campaigns (India, US Civil Rights, or Anti-Apartheid) on goals, organisation, economic leverage, and legal breakthroughs—then reach a balanced overall judgement.",
         ],
         modelAnswer:
-          "In terms of speed, reach, and low-cost mobilisation, Fridays for Future appears vastly more powerful than earlier movements: Greta Thunberg's August 2018 solo protest outside the Swedish Parliament scaled within thirteen months to over 4 million marchers across more than 150 countries in September 2019, putting youth delegations directly inside UN COP climate summits without a political party. However, global carbon emissions kept rising because digital activism faces slacktivism, fleeting attention cycles, leaderless bargaining limits, and entrenched fossil-fuel reliance across nearly 200 competing sovereign nations. By comparison, 20th-century movements built slower yet deeper offline muscle around focused targets and binding legal leverage. In India, the Indian National Congress paired the 1930 Salt March and khadi cloth boycott hitting Lancashire mills with post-WWII British exhaustion under Clement Attlee (1945) to win 1947 sovereignty—though marred by Partition. Similarly, US Civil Rights paired 381 days of Montgomery bus fare boycotts (~70% revenue), NAACP/SCLC/SNCC networks, and televised Selma/Birmingham shock with Cold War pressure to secure the 1964–65 federal laws (while leaving economic inequality). Overall, I largely disagree with the statement: digital movements are superior at instant global awareness, yet 20th-century movements proved more effective at converting sustained offline organisation and economic leverage into binding constitutional change.",
+          "In terms of speed, reach, and low-cost mobilisation, Fridays for Future appears vastly more powerful than earlier movements: Greta Thunberg's August 2018 solo protest outside the Swedish Parliament scaled within thirteen months to over 4 million marchers across more than 150 countries in September 2019, putting youth delegations directly inside UN COP climate summits without a political party. However, global carbon emissions kept rising because digital activism faces slacktivism, fleeting attention cycles, leaderless bargaining limits, and entrenched fossil-fuel reliance across nearly 200 competing sovereign nations. By comparison, 20th-century movements built slower yet deeper offline muscle around focused targets and binding legal leverage. In India, the Indian National Congress paired the 1930 Salt March and khadi cloth boycott hitting Lancashire mills with post-WWII British exhaustion under Clement Attlee (1945) to win 1947 sovereignty—though marred by Partition. Similarly, US Civil Rights paired 381 days of Montgomery bus fare boycotts (~75% revenue), NAACP/SCLC/SNCC networks, and televised Selma/Birmingham shock with Cold War pressure to secure the 1964–65 federal laws (while leaving economic inequality). Overall, I largely disagree with the statement: digital movements are superior at instant global awareness, yet 20th-century movements proved more effective at converting sustained offline organisation and economic leverage into binding constitutional change.",
         markScheme: [
           {
             point:
@@ -366,7 +366,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Specific comparative evidence from a SECOND 20th-century movement (e.g. US Civil Rights: Montgomery 381 days/70%, NAACP/SCLC/SNCC, 1964–65 laws; OR South Africa: ANC/UDF/COSATU, sanctions, 1989 -> 1994).",
+              "Specific comparative evidence from a SECOND 20th-century movement (e.g. US Civil Rights: Montgomery 381 days/75%, NAACP/SCLC/SNCC, 1964–65 laws; OR South Africa: ANC/UDF/COSATU, sanctions, 1989 -> 1994).",
             keywords: ["montgomery", "381", "naacp", "1964", "anc", "udf", "sanctions", "1994"],
           },
           {

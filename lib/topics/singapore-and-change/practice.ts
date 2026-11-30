@@ -411,9 +411,9 @@ export const practice: TopicPractice = {
           marks: 4,
           question: "Why did Singapore's 1963 Merger with Malaysia collapse into Separation on 9 August 1965? Explain at least TWO distinct categories of causes.",
           modelAnswer:
-            "Merger collapsed through interacting economic, political, and communal fractures. Economically, Kuala Lumpur delayed establishing the promised Common Market while seeking to raise Singapore's federal tax contribution from 40% to 60% and close the Bank of China branch. Politically, the PAP's multiracial 'Malaysian Malaysia' campaign and entry into the 1964 federal election clashed directly with the Alliance Party's race-based Bumiputera privileges. These bitter rivalries inflamed the deadly July and September 1964 racial riots (36 killed), convincing Prime Minister Tunku Abdul Rahman that separation was the only way to avoid wider communal bloodshed.",
+            "Merger collapsed through interacting economic, political, and communal fractures. Economically, Kuala Lumpur delayed establishing the promised Common Market while seeking to raise Singapore's federal revenue contribution from 40% to 60% and close the Bank of China branch. Politically, the PAP's multiracial 'Malaysian Malaysia' campaign and entry into the 1964 federal election clashed directly with the Alliance Party's race-based Bumiputera privileges. These bitter rivalries inflamed the deadly July and September 1964 racial riots (36 killed), convincing Prime Minister Tunku Abdul Rahman that separation was the only way to avoid wider communal bloodshed.",
           markScheme: [
-            { point: "Economic causes: delayed Common Market, federal tax hike (40%→60%), or Bank of China dispute.", keywords: ["common market", "40%", "60%", "tax", "revenue", "bank of china"] },
+            { point: "Economic causes: delayed Common Market, federal revenue demand (40%→60%), or Bank of China dispute.", keywords: ["common market", "40%", "60%", "tax", "revenue", "bank of china"] },
             { point: "Political/ideological clash: PAP's 'Malaysian Malaysia' / 1964 federal election vs Alliance race-based Bumiputera politics.", keywords: ["malaysian malaysia", "bumiputera", "privileges", "race-based", "alliance", "umno", "1964 election"] },
             { point: "Communal trigger: July/September 1964 racial riots (36 killed) shattering trust.", keywords: ["1964", "riots", "racial", "communal", "36", "july"] },
             { point: "Links directly to Tunku Abdul Rahman's decision for separation to prevent wider bloodshed.", keywords: ["tunku", "bloodshed", "violence", "distrust", "avoid"] },
@@ -421,7 +421,7 @@ export const practice: TopicPractice = {
           commonError: "Describing only political personality clashes while omitting economic disputes and the 1964 racial riots.",
           hints: [
             "Organise clearly into Economic, Political/Ideological, and Communal causes.",
-            "Include specific details: Common Market, 40% to 60% tax share, 'Malaysian Malaysia', 1964 riots.",
+            "Include specific details: Common Market, 40% to 60% revenue share, 'Malaysian Malaysia', 1964 riots.",
             "Explain why Tunku Abdul Rahman ultimately concluded separation was necessary.",
           ],
         },
@@ -836,7 +836,7 @@ export const practice: TopicPractice = {
       markScheme: [
         { point: "Analyses Origin & Tone/Content (Lee Kuan Yew speaking live on 9 Aug 1965; emotional 'moment of anguish' reveals genuine shock/unplanned exit).", keywords: ["anguish", "live", "unscripted", "shock", "anxiety", "unplanned", "emotion"] },
         { point: "Tests with Own Knowledge confirming why he was anxious (loss of Common Market, no army, no resources, Konfrontasi).", keywords: ["common market", "army", "resources", "konfrontasi", "hinterland", "own knowledge"] },
-        { point: "Evaluates Nature & Purpose limits (public broadcast aiming to reassure citizens/manage diplomacy → omits full disputes like 60% tax / Malaysian Malaysia / 1964 riots).", keywords: ["public", "broadcast", "purpose", "reassure", "omit", "malaysian malaysia", "1964", "60%"] },
+        { point: "Evaluates Nature & Purpose limits (public broadcast aiming to reassure citizens/manage diplomacy → omits full disputes like the 60% revenue demand / Malaysian Malaysia / 1964 riots).", keywords: ["public", "broadcast", "purpose", "reassure", "omit", "malaysian malaysia", "1964", "60%"] },
         { point: "Balanced utility judgement recommending cross-referencing with Malaysian/Tunku perspectives.", keywords: ["useful for", "cross-referenc", "tunku", "malaysian", "both", "however"] },
       ],
       commonError: "Saying the speech is 'biased and useless' because Lee Kuan Yew cried, or accepting it without noting what a public broadcast omits.",

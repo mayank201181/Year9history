@@ -160,7 +160,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "merger-and-independence-1965",
         question: "Which economic dispute severely strained relations between Singapore and Kuala Lumpur during Merger (1963–1965)?",
         options: [
-          "Delaying the Common Market and raising Singapore's federal tax share from 40% to 60%",
+          "Delaying the Common Market and pressing for 60%, not 40%, of Singapore's revenue",
           "Forcing Kuala Lumpur to fund Singapore's Changi Airport runway construction",
           "Banning all international merchant ships from entering the Strait of Malacca",
           "Cancelling Singapore's HDB Ethnic Integration Policy quotas in 1964",
@@ -169,7 +169,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Kuala Lumpur dragged its feet on setting up the promised Common Market, sought to lift Singapore's revenue contribution from 40% to 60%, and ordered Singapore's Bank of China branch closed.",
         hints: [
-          "Focus on the tariff-free market promise and federal tax contributions.",
+          "Focus on the tariff-free market promise and Singapore's revenue contribution to the federal government.",
           "Changi Airport (1981) and EIP (1989) happened decades later.",
         ],
       },
@@ -1307,7 +1307,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Raising bus fares for workers commuting to Jurong Industrial Estate",
           "A colonial court custody ruling over a Dutch girl raised by a Malay Muslim family",
-          "Closing Singapore's Bank of China branch and raising federal revenue taxes to 60%",
+          "Closing Singapore's Bank of China branch and demanding 60% of Singapore's revenue",
           "Introducing ethnic block quotas across colonial Singapore Improvement Trust flats",
         ],
         answerIndex: 1,
@@ -1546,7 +1546,7 @@ export const mcqPapers: Paper[] = [
         question: "How did economic disputes and political clashes reinforce each other to produce the 1965 Separation?",
         options: [
           "Economic prosperity during Merger ended political tensions until Britain suddenly intervened",
-          "Common Market delays and tax rows inflamed PAP–Alliance rivalry, feeding heated speeches and 1964 riots",
+          "Common Market delays and revenue rows inflamed PAP–Alliance rivalry, feeding heated speeches and 1964 riots",
           "Both governments resolved the Common Market smoothly before disagreeing only over Changi Airport",
           "Political harmony kept Merger united until Singapore voluntarily resigned to join Indonesia",
         ],

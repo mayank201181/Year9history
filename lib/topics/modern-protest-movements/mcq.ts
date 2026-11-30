@@ -128,12 +128,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Delivering a televised speech at the Lincoln Memorial",
           "Drafting a shared manifesto of ideals at Kliptown",
-          "Withholding around 70% of bus fares in Montgomery",
+          "Withholding around 75% of bus fares in Montgomery",
           "Marching silently past a war memorial in London",
         ],
         answerIndex: 2,
         explanation:
-          "Black commuters provided roughly 70% of Montgomery's bus revenues, so their 381-day boycott hit the city transport company's finances directly. Speeches, manifestos, and marches build moral pressure rather than direct revenue loss.",
+          "Black commuters provided roughly 75% of Montgomery's bus revenues, so their 381-day boycott hit the city transport company's finances directly. Speeches, manifestos, and marches build moral pressure rather than direct revenue loss.",
         hints: ["Look for the tactic that directly hurt an opponent's revenue or trade."],
       },
       {
@@ -250,7 +250,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Throughout the Cold War, apartheid leaders portrayed the banned ANC as Soviet-backed to keep Western governments reluctant to impose full sanctions. Once communism collapsed in 1989, Western pressure surged and de Klerk unbanned the ANC in 1990.",
+          "Throughout the Cold War, apartheid leaders portrayed the banned ANC as Soviet-backed to keep Western governments reluctant to impose full sanctions. Once communism collapsed in Eastern Europe in 1989, Western pressure surged and de Klerk unbanned the ANC in 1990.",
         hints: [
           "Why had leaders like Reagan and Thatcher earlier hesitated to back total sanctions on South Africa?",
           "What diplomatic excuse vanished when the Berlin Wall fell in 1989?",
@@ -785,7 +785,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Utility is never judged against a vague generic standard—it must always answer 'Useful FOR what?' For an enquiry into economic impact (such as the ~70% fare loss crippling Montgomery's bus company), a source describing only Rosa Parks's arrest has narrow utility on finances. Students frequently lose marks by forgetting to tie their evaluation to the exact enquiry question.",
+          "Utility is never judged against a vague generic standard—it must always answer 'Useful FOR what?' For an enquiry into economic impact (such as the ~75% fare loss crippling Montgomery's bus company), a source describing only Rosa Parks's arrest has narrow utility on finances. Students frequently lose marks by forgetting to tie their evaluation to the exact enquiry question.",
         hints: [
           "Re-read the exact wording of the enquiry question: what specific aspect of the boycott is it investigating?",
           "Recall the exam mistake about judging a source against a vague standard instead of the exact enquiry.",
@@ -1905,7 +1905,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "While ordinary Black commuters supplied 381 days of economic leverage by withdrawing ~70% of bus fares, institutional NAACP lawyers fought *Browder v. Gayle* (1956) through federal courts to secure binding constitutional desegregation. Crediting only the street boycott—or only the courtroom lawyers—misses how economic leverage and resilient organisation reinforced each other.",
+          "While ordinary Black commuters supplied 381 days of economic leverage by withdrawing ~75% of bus fares, institutional NAACP lawyers fought *Browder v. Gayle* (1956) through federal courts to secure binding constitutional desegregation. Crediting only the street boycott—or only the courtroom lawyers—misses how economic leverage and resilient organisation reinforced each other.",
         hints: [
           "Match the 381-day commuter boycott (economic leverage) with the organisation that argued *Browder v. Gayle* in court.",
           "Recall how Section 2 explains why Montgomery moved faster than South Africa.",
@@ -1985,7 +1985,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Montgomery withdrew ~70% of one city bus company's fares under a US Supreme Court able to enforce desegregation, whereas decarbonising global industry involves huge entrenched fossil-fuel reliance across nearly 200 sovereign nations with competing economic interests and no single binding global court. Overlooking the difference in target scale and institutional enforcement is a major analytical trap.",
+          "Montgomery withdrew ~75% of one city bus company's fares under a US Supreme Court able to enforce desegregation, whereas decarbonising global industry involves huge entrenched fossil-fuel reliance across nearly 200 sovereign nations with competing economic interests and no single binding global court. Overlooking the difference in target scale and institutional enforcement is a major analytical trap.",
         hints: [
           "Compare the scale of economic leverage and legal enforcement in one US city versus the global energy economy.",
           "Check the final row ('Modern Climate Strikes') of Section 2's comparison table.",
@@ -2338,7 +2338,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "source-provenance-nop",
-        question: "Two sources cover the 1955–56 Montgomery Bus Boycott: Source 1 is a bus company revenue ledger showing a ~70% fare plunge; Source 2 is a 1995 oral-history interview with a retired carpool driver. Why is using BOTH stronger than using either alone?",
+        question: "Two sources cover the 1955–56 Montgomery Bus Boycott: Source 1 is a bus company revenue ledger showing a ~75% fare plunge; Source 2 is a 1995 oral-history interview with a retired carpool driver. Why is using BOTH stronger than using either alone?",
         options: [
           "Because oral histories from 1995 replace the need to verify financial figures",
           "Because company ledgers automatically prove every driver's private emotions",
@@ -2347,7 +2347,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Cross-referencing contrasting types of sources offsets each one's blind spots: the contemporary bus ledger gives hard quantitative proof of ~70% economic leverage yet omits human sacrifice, while the 1995 oral interview captures grassroots carpool endurance yet requires caution for fading memory over 40 years. Claiming two sources eliminate provenance limits altogether is an overstatement trap.",
+          "Cross-referencing contrasting types of sources offsets each one's blind spots: the contemporary bus ledger gives hard quantitative proof of ~75% economic leverage yet omits human sacrifice, while the 1995 oral interview captures grassroots carpool endurance yet requires caution for fading memory over 40 years. Claiming two sources eliminate provenance limits altogether is an overstatement trap.",
         hints: [
           "Ask what quantitative numbers can prove versus what human lived-experience testimony can prove.",
           "Notice how each source fills a gap left by the other's Nature.",

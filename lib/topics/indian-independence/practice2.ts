@@ -653,12 +653,12 @@ export const morePapers: Paper[] = [
           "Briefly draw together how this shows independence was both globally inspiring and regionally painful.",
         ],
         modelAnswer:
-          "First, Mahatma Gandhi's *Satyagraha* directly inspired the US Civil Rights Movement: Martin Luther King Jr. visited India in 1959 and modelled non-violent boycotts, Greensboro sit-ins, and the Selma marches on Gandhian civil disobedience. Second, winning freedom for the British Empire's largest colony in 1947 sparked a global wave of Asian and African decolonisation, inspiring Kwame Nkrumah in Ghana (1957) and the early ANC defiance campaigns against apartheid in South Africa. However, inside South Asia itself, the hurried 1947 Partition borders left painful geopolitical legacies—including the long-running conflict over Jammu and Kashmir and the eventual split of East Pakistan into independent Bangladesh in 1971. Thus, 1947 stands both as a worldwide beacon of anti-colonial liberation and as the source of enduring regional division.",
+          "First, Mahatma Gandhi's *Satyagraha* directly inspired the US Civil Rights Movement: Martin Luther King Jr. studied Gandhi's methods, visited India in 1959, and drew on Gandhian civil disobedience in the Montgomery Bus Boycott, the Birmingham campaign, and the Selma marches. Second, winning freedom for the British Empire's largest colony in 1947 sparked a global wave of Asian and African decolonisation, inspiring Kwame Nkrumah in Ghana (1957) and the early ANC defiance campaigns against apartheid in South Africa. However, inside South Asia itself, the hurried 1947 Partition borders left painful geopolitical legacies—including the long-running conflict over Jammu and Kashmir and the eventual split of East Pakistan into independent Bangladesh in 1971. Thus, 1947 stands both as a worldwide beacon of anti-colonial liberation and as the source of enduring regional division.",
         markScheme: [
           {
             point:
-              "US Civil Rights link: Martin Luther King Jr. (1959 visit) adapted Satyagraha for boycotts, sit-ins (Greensboro), and marches (Selma/Montgomery)",
-            keywords: ["martin luther king", "civil rights", "1959", "selma", "greensboro", "montgomery"],
+              "US Civil Rights link: Martin Luther King Jr. (1959 visit) adapted Satyagraha for boycotts (Montgomery), direct-action campaigns (Birmingham), and marches (Selma)",
+            keywords: ["martin luther king", "civil rights", "1959", "selma", "birmingham", "greensboro", "montgomery"],
           },
           {
             point:

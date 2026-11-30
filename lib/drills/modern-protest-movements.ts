@@ -167,14 +167,14 @@ const MOVEMENT_ITEMS: MovementItem[] = [
     detail: "INC branches sustained nationwide campaigning even when national leaders were jailed.",
   },
   {
-    clue: "Black commuters withdrawing roughly 70% of city bus fares for 381 days in Montgomery",
+    clue: "Black commuters withdrawing roughly 75% of city bus fares for 381 days in Montgomery",
     movement: "US Civil Rights",
     accept: ["US Civil Rights", "Civil Rights", "USA", "US", "United States"],
     ingredient: "economic leverage",
     ingredientAccept: ["economic leverage", "economic pressure", "economic"],
     year: 1955,
     shortLabel: "Montgomery Bus Boycott",
-    detail: "Withholding ~70% of fares imposed direct financial pain on Montgomery's bus company.",
+    detail: "Withholding ~75% of fares imposed direct financial pain on Montgomery's bus company.",
   },
   {
     clue: "televised footage of fire hoses and police dogs attacking peaceful marchers in Birmingham",

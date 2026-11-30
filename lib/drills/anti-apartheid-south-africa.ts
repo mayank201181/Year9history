@@ -34,7 +34,7 @@ const LAW_CARDS: LawCard[] = [
     clues: [
       "Which 1950 law carved South African cities into racially segregated residential and business zones?",
       "Which apartheid statute triggered the forced removal of over 3.5 million Black, Coloured, and Indian residents?",
-      "Which 1950 law enabled the state to bulldoze Sophiatown (1955) and District Six (1966) as whites-only areas?",
+      "Which 1950 law enabled the state to declare District Six a whites-only area in 1966 and bulldoze it?",
     ],
     note: "The **Group Areas Act (1950)** uprooted over 3.5 million people from their homes.",
   },
@@ -102,11 +102,11 @@ const LAW_CARDS: LawCard[] = [
     answer: "Sophiatown",
     accept: ["Sophiatown"],
     clues: [
-      "Which famous multiracial Johannesburg jazz suburb was forcibly demolished in 1955 under the Group Areas Act?",
+      "Which famous multiracial Johannesburg jazz suburb was forcibly cleared from 1955 under apartheid's removal laws?",
       "Which vibrant Black freehold community near Johannesburg was bulldozed and rebuilt as a white suburb named 'Triomf'?",
-      "Which 1955 forced removal became one of the earliest and most notorious symbols of the Group Areas Act?",
+      "Which 1955 forced removal became one of the earliest and most notorious symbols of apartheid's Group Areas policy?",
     ],
-    note: "**Sophiatown** (Johannesburg, 1955) was demolished under the Group Areas Act and renamed 'Triomf'.",
+    note: "**Sophiatown** (Johannesburg) was cleared from 1955 under the Natives Resettlement Act (1954), part of the wider Group Areas policy, and renamed 'Triomf'.",
   },
   {
     answer: "District Six",

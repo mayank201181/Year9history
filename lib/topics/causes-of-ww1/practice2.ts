@@ -395,7 +395,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Sarajevo was capital of Bosnia, annexed by Austria-Hungary in 1908 despite millions of Serbs seeking union (Black Hand / Greater Serbia)",
+              "Sarajevo was capital of Bosnia, annexed by Austria-Hungary in 1908 despite many of its Serbs seeking union (Black Hand / Greater Serbia)",
             keywords: ["annexed", "1908", "black hand", "greater serbia", "habsburg"],
           },
         ],

@@ -261,7 +261,7 @@ Austria-Hungary had long wanted an excuse to crush Serbia, yet it dared not move
 3. **28 July — War Begins in the Balkans:** Austria-Hungary declared war on Serbia and shelled Belgrade.
 4. **30 July — Russian Full Mobilisation:** Determined not to betray Serbia or repeat the 1908 humiliation, **Tsar Nicholas II** ordered full Russian mobilisation along both the Austrian and German borders.
 5. **1 August — Germany Declares War on Russia:** Because Germany's **Schlieffen Plan** depended on striking before Russia finished mobilising, Berlin treated Russian mobilisation as an act of war and declared war on Russia.
-6. **3 August — Germany Declares War on France:** Executing the Schlieffen timetable, Germany declared war on Russia's ally France and demanded free passage through neutral Belgium.
+6. **3 August — Germany Declares War on France:** Executing the Schlieffen timetable, Germany declared war on Russia's ally France, a day after demanding free passage through neutral Belgium.
 7. **4 August — Invasion of Belgium & Britain Enters:** Belgian King Albert I refused passage; German troops crossed the Belgian frontier anyway. Chancellor Bethmann-Hollweg dismissed Britain's **1839 Treaty of London** guarantee of Belgian neutrality as a mere **"scrap of paper"**. At 11 pm London time on **4 August 1914**, Britain declared war on Germany.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Step-by-step chain reaction of the 1914 July Crisis from Sarajevo on 28 June to British declaration of war on 4 August">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>

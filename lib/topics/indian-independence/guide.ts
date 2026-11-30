@@ -374,7 +374,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "What was the 1930 Dandi Salt March?",
-        back: "Gandhi's 240-mile, 24-day walk (12 March – 6 April 1930) from Sabarmati Ashram to Dandi to pick up natural sea salt in defiance of the British salt monopoly.",
+        back: "Gandhi's 240-mile, 24-day walk (12 March – 5 April 1930) from Sabarmati Ashram to Dandi, where on 6 April he picked up natural sea salt in defiance of the British salt monopoly.",
       },
       {
         front: "Why was the May 1930 Dharasana Salt Works protest reported globally?",

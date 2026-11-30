@@ -93,14 +93,14 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "comparing-protest-success",
       question: "Roughly what percentage of Montgomery's city bus fares were paid by Black commuters before the 1955–56 boycott created severe economic leverage? (Give a number.)",
-      answer: { type: "number", value: 70, tolerance: 5, display: "70%" },
+      answer: { type: "number", value: 75, tolerance: 5, display: "75%" },
       solution: [
-        "Black commuters made up around 70% of Montgomery's bus riders.",
+        "Black commuters made up around 75% of Montgomery's bus riders.",
         "Refusing to ride for 381 days hit the bus company's revenue directly, giving moral protest strong economic leverage.",
       ],
       hints: [
-        "More than two-thirds of the bus company's paying customers joined the boycott.",
-        "It is a round multiple of 10 between 60 and 80.",
+        "About three in every four of the bus company's paying customers joined the boycott.",
+        "It is a multiple of 5 between 70 and 80.",
       ],
     },
     {
@@ -430,11 +430,11 @@ export const practice: TopicPractice = {
           marks: 4,
           question: "Why did economic pressure help 20th-century protest campaigns achieve political breakthroughs? Support your explanation with specific evidence from TWO different movements.",
           modelAnswer:
-            "Moral marches raised sympathy, but economic leverage forced authorities to calculate the financial cost of continuing injustice. In India, Gandhi's khadi boycott of imported British textiles damaged Lancashire mills and made ruling the Raj increasingly unprofitable. In the United States, Black commuters withdrew around 70% of bus fares during the 381-day Montgomery Bus Boycott, crippling the transport firm until desegregation. Similarly, 1980s global banking sanctions and divestment pushed South Africa's economy into crisis and forced F.W. de Klerk to negotiate.",
+            "Moral marches raised sympathy, but economic leverage forced authorities to calculate the financial cost of continuing injustice. In India, Gandhi's khadi boycott of imported British textiles damaged Lancashire mills and made ruling the Raj increasingly unprofitable. In the United States, Black commuters withdrew around 75% of bus fares during the 381-day Montgomery Bus Boycott, crippling the transport firm until desegregation. Similarly, 1980s global banking sanctions and divestment pushed South Africa's economy into crisis and forced F.W. de Klerk to negotiate.",
           markScheme: [
             { point: "Explains the mechanism: raising the financial cost of injustice forces authorities/businesses to concede.", keywords: ["financial", "cost", "revenue", "unprofitable", "leverage", "profits", "crisis"] },
             { point: "Specific evidence from Movement 1 (e.g. India's khadi cloth boycott / salt monopoly / Lancashire mills).", keywords: ["khadi", "textile", "lancashire", "salt", "india"] },
-            { point: "Specific evidence from Movement 2 (e.g. Montgomery Bus Boycott 70% fares / 381 days OR South Africa sanctions / divestment / rand crisis).", keywords: ["montgomery", "bus", "70%", "381", "sanctions", "divestment", "south africa", "apartheid"] },
+            { point: "Specific evidence from Movement 2 (e.g. Montgomery Bus Boycott 75% fares / 381 days OR South Africa sanctions / divestment / rand crisis).", keywords: ["montgomery", "bus", "75%", "70%", "381", "sanctions", "divestment", "south africa", "apartheid"] },
             { point: "Links economic pressure to a concrete political breakthrough or negotiation.", keywords: ["desegregation", "independence", "negotiate", "de klerk", "concede", "breakthrough"] },
           ],
           commonError: "Describing only one movement or failing to explain *why* lost revenue pressured governments into changing laws.",
@@ -585,11 +585,11 @@ export const practice: TopicPractice = {
             "A 2020 university textbook chapter on the US Civil Rights Movement",
             "A 2015 cinema biopic dramatising the Selma marches",
             "A 2018 museum display panel comparing Gandhi and Mandela",
-            "A 1965 live television news broadcast filmed on the Edmund Pettus Bridge",
+            "A 1965 television news broadcast filmed on the Edmund Pettus Bridge",
           ],
           answerIndex: 3,
           explanation:
-            "The 1965 live TV broadcast was created at the time of the event (contemporary primary source), whereas the 2020 textbook, 2015 film, and 2018 museum panel are all later historical interpretations.",
+            "The 1965 TV broadcast was created at the time of the event (contemporary primary source), whereas the 2020 textbook, 2015 film, and 2018 museum panel are all later historical interpretations.",
           hints: [
             "Check the creation date of each item against the event it depicts.",
             "Only one item was produced *during* the event itself.",
@@ -898,7 +898,7 @@ export const practice: TopicPractice = {
       marks: 4,
       question: "Design a historically grounded strategy explaining how a 21st-century youth movement could avoid 'slacktivism' and 'tactical freeze', drawing explicit lessons from TWO 20th-century protest movements you have studied.",
       modelAnswer:
-        "To avoid slacktivism, a modern movement must convert online outrage into clear, winnable targets backed by sustained economic leverage—just as Montgomery residents sustained a 381-day bus boycott withdrawing 70% of fares, or Indians spun khadi cloth to hit British textile profits. To avoid tactical freeze, it should invest early in resilient offline chapters and accountable committees able to negotiate laws, mirroring how the NAACP combined court challenges with SCLC churches and SNCC youth branches, or how the ANC, UDF, and COSATU coordinated internal strikes alongside international sanctions. Combining viral digital visibility with focused offline organisation bridges awareness into binding reform.",
+        "To avoid slacktivism, a modern movement must convert online outrage into clear, winnable targets backed by sustained economic leverage—just as Montgomery residents sustained a 381-day bus boycott withdrawing 75% of fares, or Indians spun khadi cloth to hit British textile profits. To avoid tactical freeze, it should invest early in resilient offline chapters and accountable committees able to negotiate laws, mirroring how the NAACP combined court challenges with SCLC churches and SNCC youth branches, or how the ANC, UDF, and COSATU coordinated internal strikes alongside international sanctions. Combining viral digital visibility with focused offline organisation bridges awareness into binding reform.",
       markScheme: [
         { point: "Addresses overcoming slacktivism through clear goals and sustained offline/economic leverage.", keywords: ["clear", "winnable", "economic", "leverage", "sustained", "offline", "divestment", "boycott"] },
         { point: "Addresses overcoming tactical freeze through resilient offline organisation/committees/negotiators.", keywords: ["committees", "chapters", "organisation", "negotiate", "accountable", "branches", "institutions"] },

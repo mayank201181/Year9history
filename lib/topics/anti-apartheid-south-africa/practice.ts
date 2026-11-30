@@ -743,7 +743,7 @@ export const practice: TopicPractice = {
               keywords: ["ungovernable", "udf", "cosatu", "strikes", "townships", "civil war"],
             },
             {
-              point: "Explains the 1989 end of the Cold War (Berlin Wall / Soviet collapse altering both ANC backing and Western attitudes).",
+              point: "Explains the 1989 end of the Cold War (Berlin Wall / collapse of the Soviet bloc altering both ANC backing and Western attitudes).",
               keywords: ["cold war", "berlin wall", "1989", "soviet", "communist"],
             },
             {

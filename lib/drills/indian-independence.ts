@@ -263,7 +263,7 @@ const KEY_CONCEPTS: KeyConcept[] = [
       "Statesman who became Pakistan's first Governor-General on 14 August 1947",
       "Leader who warned Muslims risked permanent minority status in a Congress-led united India",
     ],
-    note: "Known in Pakistan as *Quaid-e-Azam*; led the Muslim League from 1940 to 1947.",
+    note: "Known in Pakistan as *Quaid-e-Azam*; led the Muslim League from 1934 until Pakistan was created in 1947.",
   },
   {
     term: "Jawaharlal Nehru",

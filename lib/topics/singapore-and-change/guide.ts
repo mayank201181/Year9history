@@ -140,7 +140,7 @@ Three interlocking fractures tore the union apart:
   <text x="101" y="63" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--warn)">1. Economic Friction</text>
   <text x="28" y="83" font-size="10" fill="var(--ink)">• Common Market delayed</text>
   <text x="28" y="100" font-size="10" fill="var(--ink)">• Federal revenue share</text>
-  <text x="28" y="114" font-size="10" fill="var(--ink)">  raised 40% → 60%</text>
+  <text x="28" y="114" font-size="10" fill="var(--ink)">  demand: 40% → 60%</text>
   <text x="28" y="131" font-size="10" fill="var(--ink)">• Bank of China row</text>
 
   <rect x="197" y="42" width="166" height="114" rx="10" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.5" />
@@ -172,12 +172,12 @@ Three interlocking fractures tore the union apart:
           problem:
             "Explain one **economic** disagreement and one **political** disagreement that caused Singapore and Malaysia to separate in August 1965.",
           steps: [
-            "Economic cause: Singapore joined expecting a tariff-free Common Market, but Kuala Lumpur delayed it while raising Singapore's federal tax contribution from 40% to 60%.",
+            "Economic cause: Singapore joined expecting a tariff-free Common Market, but Kuala Lumpur delayed it while pressing to raise Singapore's revenue contribution to the federal government from 40% to 60%.",
             "Political cause: The federal Alliance government defended race-based Malay special privileges, whereas Lee Kuan Yew's PAP campaigned for a 'Malaysian Malaysia' with equal rights for all races and contested the 1964 federal election.",
             "Link to consequence: These clashes fuelled the bloody 1964 racial riots and convinced Tunku Abdul Rahman that separation was necessary to prevent wider bloodshed.",
           ],
           answer:
-            "Economically, Kuala Lumpur delayed the Common Market and hiked Singapore's tax contribution from 40% to 60%. Politically, the PAP's multiracial 'Malaysian Malaysia' campaign clashed head-on with the Alliance's race-based politics, escalating tensions after the 1964 riots.",
+            "Economically, Kuala Lumpur delayed the Common Market and pressed to raise Singapore's revenue contribution to the federal government from 40% to 60%. Politically, the PAP's multiracial 'Malaysian Malaysia' campaign clashed head-on with the Alliance's race-based politics, escalating tensions after the 1964 riots.",
           yourTurn: {
             question:
               "What two-word slogan did Lee Kuan Yew and the PAP champion during Merger to argue for equal rights regardless of ethnicity?",
@@ -193,7 +193,7 @@ Three interlocking fractures tore the union apart:
       ],
       keyPoints: [
         "Singapore joined Malaysia (16 September 1963) seeking a **Common Market**, decolonisation from Britain, and political stability.",
-        "Merger collapsed in 23 months due to **economic friction** (Common Market delays, tax hikes), **political clash** ('Malaysian Malaysia' vs race-based politics), and the **1964 racial riots**.",
+        "Merger collapsed in 23 months due to **economic friction** (Common Market delays, revenue disputes), **political clash** ('Malaysian Malaysia' vs race-based politics), and the **1964 racial riots**.",
         "Independence on **9 August 1965** was sudden and anxious—not won by a war of liberation—leaving Singapore with no hinterland, high unemployment, and no army.",
         "Britain's 1968 decision to withdraw military bases ('East of Suez') removed roughly 20% of GDP, forcing urgent economic and defence reinvention.",
       ],
@@ -419,7 +419,7 @@ Your Term 3 project integrates **four lenses** around ONE focused question:
       { front: "What did the 1955 Rendel Constitution achieve?", back: "Granted **partial self-government** with Singapore's first majority-elected Legislative Assembly; **David Marshall** became the first Chief Minister." },
       { front: "What changed in June 1959, and what did Britain STILL control?", back: "The PAP won power with **Lee Kuan Yew** as Prime Minister under full **internal self-government**; Britain still controlled **defence and foreign affairs**." },
       { front: "Why did Singapore seek Merger with Malaysia in 1963?", back: "To secure a **Common Market** with Malaya's hinterland, gain independence from Britain, and counter left-wing/communist instability." },
-      { front: "Name the three fault lines that caused Separation on 9 August 1965.", back: "1) **Economic** (Common Market delays, tax hike 40%→60%), 2) **Political** ('Malaysian Malaysia' vs race-based privileges), 3) **Communal** (July & Sept 1964 racial riots)." },
+      { front: "Name the three fault lines that caused Separation on 9 August 1965.", back: "1) **Economic** (Common Market delays, KL's demand for 60% of revenue instead of 40%), 2) **Political** ('Malaysian Malaysia' vs race-based privileges), 3) **Communal** (July & Sept 1964 racial riots)." },
       { front: "Why did the 1961 Bukit Ho Swee fire transform Singapore's urban landscape?", back: "The fire left 16,000 squatters homeless and spurred **Lim Kim San's HDB** into rapid high-rise public housing construction—building flats on the site within nine months." },
       { front: "How did the EDB (1961) and Jurong Industrial Estate transform Singapore's economy?", back: "Championed by **Dr Goh Keng Swee** (advised by Albert Winsemius), they turned swampland into factories and courted global **MNCs** for **export-led industrialisation**." },
       { front: "How did CPF (1968) supercharge the 1964 HDB Home Ownership Scheme?", back: "Allowing citizens to use mandatory **Central Provident Fund (CPF)** savings to pay for HDB flats made home ownership affordable for ordinary families—now ~80% of resident households." },
@@ -468,7 +468,7 @@ Your Term 3 project integrates **four lenses** around ONE focused question:
     ],
     examMistakes: [
       "Confusing 1955 (Rendel partial self-government), 1959 (internal self-government), 1963 (Merger), and 1965 (Independence).",
-      "Listing only political disagreements for 1965 Separation while forgetting economic friction (Common Market delays, tax contribution row) and the 1964 racial riots.",
+      "Listing only political disagreements for 1965 Separation while forgetting economic friction (Common Market delays, revenue contribution row) and the 1964 racial riots.",
       "Describing HDB purely as 'building tall flats' without linking it to Bukit Ho Swee (1961), CPF Home Ownership (1964/68), and EIP (1989).",
       "Forgetting the shock of Britain's 1968 'East of Suez' military withdrawal announcement (~20% of GDP) when explaining urgent industrialisation and National Service.",
       "Writing a closed factual question ('When was Changi built?') instead of an evaluative, debatable enquiry question ('To what extent…').",

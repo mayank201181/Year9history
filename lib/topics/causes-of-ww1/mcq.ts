@@ -1963,7 +1963,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Why did **Bosnia-Herzegovina** sit at the epicentre of conflict between Austria-Hungary and Serbia from 1908 to 1914?",
         options: [
-          "Austria-Hungary annexed the province in 1908 even though millions of Serbs lived there",
+          "Austria-Hungary annexed the province in 1908 even though it had a large Serb population",
           "Bosnia contained the coal and iron fields Germany had seized from France in 1871",
           "Bosnia controlled the English Channel shipping lanes vital to Britain's Royal Navy",
           "Serbia had annexed Bosnia from Italy in 1908, prompting Vienna to demand revenge",
@@ -1974,7 +1974,7 @@ export const mcqPapers: Paper[] = [
           "Avoid confusing Bosnia with Alsace-Lorraine in Western Europe.",
         ],
         explanation:
-          "Austria-Hungary's sudden 1908 annexation of Bosnia-Herzegovina placed millions of Serbs under Habsburg rule, crushing Serbia's dream of uniting South Slavs and making Bosnia the flashpoint where Franz Ferdinand was killed in 1914. Students sometimes muddle Bosnia with Alsace-Lorraine.",
+          "Austria-Hungary's sudden 1908 annexation of Bosnia-Herzegovina placed a large Serb population (over 40% of Bosnia's people) permanently under Habsburg rule, crushing Serbia's dream of uniting South Slavs and making Bosnia the flashpoint where Franz Ferdinand was killed in 1914. Students sometimes muddle Bosnia with Alsace-Lorraine.",
       },
       {
         id: "causes-of-ww1-m5-q14",

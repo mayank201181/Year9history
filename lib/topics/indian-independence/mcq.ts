@@ -517,7 +517,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Approximately how far and for how many days did Gandhi walk from Sabarmati Ashram to the coast at Dandi during the 1930 Salt March?",
         options: [
-          "About 240 miles over 24 days, from 12 March to 6 April 1930",
+          "About 240 miles over 24 days, from 12 March to 5 April 1930",
           "About 50 miles over 5 days, from 1 January to 6 January 1930",
           "About 1,200 miles over 90 days, crossing from Calcutta to Bombay",
           "About 100 miles over 10 days, marching from Amritsar to Lahore",

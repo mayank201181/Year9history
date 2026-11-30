@@ -134,7 +134,7 @@ const MERGER_CAUSES: MergerCause[] = [
     category: "Economic",
     stage: "Separation",
     stageAccept: ["Separation", "Why Separation", "1965"],
-    detail: "Disputes over federal tax contributions were a major economic fracture pushing Separation.",
+    detail: "Disputes over Singapore's revenue contribution to the federal government were a major economic fracture pushing Separation.",
   },
   {
     clue: "Kuala Lumpur ordered the closure of Singapore's Bank of China branch",
@@ -281,7 +281,7 @@ const TRANSFORM_ITEMS: TransformItem[] = [
   },
   {
     clue: "the May 1961 squatter settlement fire that left 16,000 people homeless overnight",
-    problemSolved: "slum fire danger exposed in May 1961 that accelerated urgent HDB building",
+    problemSolved: "the need to rehouse the 16,000 people made homeless by the May 1961 squatter fire, on the cleared site of the blaze itself (name the estate HDB built there, not the agency)",
     answer: "Bukit Ho Swee",
     accept: ["Bukit Ho Swee", "Bukit Ho Swee fire"],
     detail: "The 1961 Bukit Ho Swee fire catalysed rapid public housing construction.",

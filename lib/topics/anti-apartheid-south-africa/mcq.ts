@@ -580,7 +580,7 @@ export const mcqPapers: Paper[] = [
           "Think about both what Pretoria *lost* (Western tolerance) and what the ANC *lost* (Soviet arms).",
         ],
         explanation:
-          "When Soviet communism collapsed in 1989, Pretoria lost its Cold War excuse with Western allies while the ANC lost Soviet weapons—creating a strategic window for de Klerk to negotiate in February 1990.",
+          "When communism collapsed across Eastern Europe in 1989, Pretoria lost its Cold War excuse with Western allies while the ANC lost Soviet weapons—creating a strategic window for de Klerk to negotiate in February 1990.",
       },
       {
         id: "anti-apartheid-south-africa-m2-q10",

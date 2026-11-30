@@ -32,7 +32,7 @@ export const extras: TopicExtras = {
         "Notebook or whiteboard divided into three columns: Nature/Origin, Purpose, Useful FOR What?",
       ],
       steps: [
-        "Compare two imaginary (historically grounded) sources from May 1963: Source A is a Birmingham police press release claiming marchers were 'disorderly outside agitators'; Source B is a photograph of fire hoses hitting teenagers published on the front page of *The New York Times*.",
+        "Compare two imaginary (historically grounded) sources from May 1963: Source A is a Birmingham police press release claiming marchers were 'disorderly outside agitators'; Source B is a photograph of a police dog lunging at a teenager published on the front page of *The New York Times*.",
         "Fill in Nature, Origin, and Purpose for both sources. Notice that *both* sources aim to shape public opinion—neither is '100% neutral'.",
         "Write one sharp paragraph answering: *Why is Source A still genuinely useful to a Year 9 historian even though it is biased?*",
       ],

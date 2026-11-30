@@ -310,7 +310,7 @@ export const morePapers: Paper[] = [
           "Show how both categories interacted, then deliver an explicit comparative judgement.",
         ],
         modelAnswer:
-          "There is strong support for viewing political and ideological clashes as decisive. Malaysia's ruling Alliance Party upheld race-based politics and special *Bumiputera* privileges, whereas Lee Kuan Yew's PAP broke an informal understanding by contesting the 1964 Malaysian federal election and championing 'Malaysian Malaysia'—equal rights regardless of race—enraging UMNO leaders. Heated speeches and media campaigns inflamed the deadly July and September 1964 racial riots (36 killed), directly convincing Prime Minister Tunku Abdul Rahman that separation was essential to avoid wider communal bloodshed. However, economic disputes were also foundational: Kuala Lumpur delayed the promised Common Market, demanded raising Singapore's federal tax contribution from 40% to 60%, and ordered Singapore's Bank of China branch closed, stripping away Singapore's chief reason for seeking Merger in 1963. Crucially, the two fault lines reinforced each other—economic resentment hardened political bitterness, making compromise impossible. Overall, while economic friction destroyed the benefits of Merger, political rivalry and fear of renewed communal violence after the 1964 riots proved the most decisive immediate trigger for Separation on 9 August 1965.",
+          "There is strong support for viewing political and ideological clashes as decisive. Malaysia's ruling Alliance Party upheld race-based politics and special *Bumiputera* privileges, whereas Lee Kuan Yew's PAP broke an informal understanding by contesting the 1964 Malaysian federal election and championing 'Malaysian Malaysia'—equal rights regardless of race—enraging UMNO leaders. Heated speeches and media campaigns inflamed the deadly July and September 1964 racial riots (36 killed), directly convincing Prime Minister Tunku Abdul Rahman that separation was essential to avoid wider communal bloodshed. However, economic disputes were also foundational: Kuala Lumpur delayed the promised Common Market, demanded raising Singapore's federal revenue contribution from 40% to 60%, and ordered Singapore's Bank of China branch closed, stripping away Singapore's chief reason for seeking Merger in 1963. Crucially, the two fault lines reinforced each other—economic resentment hardened political bitterness, making compromise impossible. Overall, while economic friction destroyed the benefits of Merger, political rivalry and fear of renewed communal violence after the 1964 riots proved the most decisive immediate trigger for Separation on 9 August 1965.",
         markScheme: [
           {
             point:
@@ -324,7 +324,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Evaluates the economic counter-case (delayed Common Market, federal revenue hike 40%→60%, and closure of Bank of China branch).",
+              "Evaluates the economic counter-case (delayed Common Market, federal revenue demand 40%→60%, and closure of Bank of China branch).",
             keywords: ["common market", "40%", "60%", "bank of china", "revenue", "tax"],
           },
           {
@@ -339,7 +339,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Agreeing one-sidedly with the prompt without analysing specific economic disputes (Common Market, 40%→60% tax row, Bank of China) or explaining how economic and political fractures fed into the 1964 riots.",
+          "Agreeing one-sidedly with the prompt without analysing specific economic disputes (Common Market, 40%→60% revenue row, Bank of China) or explaining how economic and political fractures fed into the 1964 riots.",
       },
       {
         id: "singapore-and-change-p3-q10",
@@ -702,7 +702,7 @@ export const morePapers: Paper[] = [
           "Explain how combining both 1965 speeches PLUS the 2023 study produces a far fuller enquiry.",
         ],
         modelAnswer:
-          "First, both 9 August 1965 speeches are contemporary primary sources produced at the exact moment of Separation, whereas the 2023 GDP study is a later secondary interpretation written with decades of economic hindsight. Using NOP, Lee Kuan Yew's live televised press conference aimed to reassure shocked Singaporeans and project calm goodwill abroad; his unscripted tears genuinely reveal survival anxiety (no Common Market, no army, Konfrontasi), yet a diplomatic broadcast naturally softens sharp behind-the-scenes rows. Conversely, Tunku Abdul Rahman's formal address to Malaysian MPs had the political purpose of justifying expelling Singapore to prevent further racial bloodshed after the 1964 riots, reflecting Kuala Lumpur's intense communal and UMNO pressures. Cross-referencing both primary speeches is therefore essential: together they expose how economic disputes (40%→60% tax share), 'Malaysian Malaysia', and communal fear looked fundamentally different from Singapore versus Kuala Lumpur. Finally, pairing those primary speeches with the 2023 interpretation adds long-term economic outcomes neither 1965 leader could foresee, completing a rigorous enquiry.",
+          "First, both 9 August 1965 speeches are contemporary primary sources produced at the exact moment of Separation, whereas the 2023 GDP study is a later secondary interpretation written with decades of economic hindsight. Using NOP, Lee Kuan Yew's live televised press conference aimed to reassure shocked Singaporeans and project calm goodwill abroad; his unscripted tears genuinely reveal survival anxiety (no Common Market, no army, Konfrontasi), yet a diplomatic broadcast naturally softens sharp behind-the-scenes rows. Conversely, Tunku Abdul Rahman's formal address to Malaysian MPs had the political purpose of justifying expelling Singapore to prevent further racial bloodshed after the 1964 riots, reflecting Kuala Lumpur's intense communal and UMNO pressures. Cross-referencing both primary speeches is therefore essential: together they expose how economic disputes (40%→60% revenue share), 'Malaysian Malaysia', and communal fear looked fundamentally different from Singapore versus Kuala Lumpur. Finally, pairing those primary speeches with the 2023 interpretation adds long-term economic outcomes neither 1965 leader could foresee, completing a rigorous enquiry.",
         markScheme: [
           {
             point:
@@ -721,7 +721,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Explains why cross-referencing both 1965 speeches is essential (exposes contrasting Singaporean vs Kuala Lumpur perspectives on Common Market/tax rows, 'Malaysian Malaysia', and communal fear).",
+              "Explains why cross-referencing both 1965 speeches is essential (exposes contrasting Singaporean vs Kuala Lumpur perspectives on Common Market/revenue rows, 'Malaysian Malaysia', and communal fear).",
             keywords: ["contrasting", "perspectives", "malaysian malaysia", "60%", "common market", "both"],
           },
           {

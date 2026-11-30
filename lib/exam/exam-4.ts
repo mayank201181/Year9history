@@ -467,7 +467,7 @@ export const paper: ExamPaper = {
         "Singapore celebrates National Day every 9 August to mark this milestone.",
       ],
       solution: [
-        "Following political disagreements over 'Malaysian Malaysia', disputes over the Common Market and taxation, and the 1964 racial riots, Singapore separated from Malaysia on 9 August **1965**.",
+        "Following political disagreements over 'Malaysian Malaysia', disputes over the Common Market and revenue-sharing, and the 1964 racial riots, Singapore separated from Malaysia on 9 August **1965**.",
         "Suddenly independent without a hinterland or natural resources, Singapore had to build its own economy, defence, and national identity.",
       ],
       commonError: "Confusing 1963 (Merger with Malaysia) with 1965 (Separation and full Independence).",

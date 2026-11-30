@@ -2237,7 +2237,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "mlk-legislation-1964-1965",
-        question: "Why do historians quote the remark widely attributed to President Lyndon B. Johnson to Martin Luther King Jr.—'Make me do it'—when explaining the 1964–65 laws?",
+        question: "Why do historians explaining the 1964–65 laws borrow the remark 'Make me do it'—an anecdote usually told about President Franklin D. Roosevelt and the activist A. Philip Randolph?",
         options: [
           "It proves Johnson secretly opposed passing the 1965 Voting Rights Act",
           "It proves Martin Luther King Jr. personally drafted every Senate clause",
@@ -2250,7 +2250,7 @@ export const mcqPapers: Paper[] = [
           "Even a skilled president could not defeat Southern senators without an undeniable national crisis.",
         ],
         explanation:
-          "The remark **'Make me do it'** captures the interaction of **bottom-up activism** and **top-down politics**: grassroots campaigns like Selma created the national moral urgency LBJ needed to defeat Southern obstruction in Congress. Students sometimes misread the phrase as proving LBJ opposed voting rights rather than explaining political leverage.",
+          "The remark **'Make me do it'** (an anecdote usually told about Franklin D. Roosevelt, not a recorded LBJ quotation) captures the interaction of **bottom-up activism** and **top-down politics**: grassroots campaigns like Selma created the national moral urgency LBJ needed to defeat Southern obstruction in Congress. Students sometimes misread the phrase as proving LBJ opposed voting rights rather than explaining political leverage.",
       },
       {
         id: "us-civil-rights-m6-q13",
