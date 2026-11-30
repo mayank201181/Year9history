@@ -440,7 +440,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 3,
       hints: [
-        "Look closely at the year in the question: 1961 — one year after HDB was created.",
+        "Look for the option dated 1961 — one year after HDB was created.",
         "This massive blaze swept through wooden attap squatter settlements, proving the urgent need for safe brick-and-concrete flats.",
       ],
       explanation:

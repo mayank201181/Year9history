@@ -291,7 +291,7 @@ const RESISTANCE_CARDS: LawCard[] = [
     accept: ["Chase Manhattan Bank", "Chase Manhattan"],
     clues: [
       "Which major New York bank triggered South Africa's August 1985 debt crisis by refusing to roll over short-term loans?",
-      "Which US bank's 1985 refusal to lend after Botha's 'Rubicon' speech caused the South African Rand to plunge?",
+      "Which US bank's mid-1985 refusal to roll over South African loans, shortly before Botha's 'Rubicon' speech, helped send the Rand plunging?",
       "Which international lender led the August 1985 financial freeze that convinced white South African business leaders to urge talks?",
     ],
     note: "**Chase Manhattan Bank's** August 1985 loan freeze triggered a crippling debt and currency crisis.",
@@ -334,7 +334,7 @@ const SA_VOICES: Array<{
     speaker: "Nelson Mandela",
     accept: ["Nelson Mandela", "Mandela"],
     quotes: [
-      "\"I have cherished the ideal of a democratic and free society in which all persons live together in harmony—an ideal for which I am prepared to die.\"",
+      "\"I have cherished the ideal of a democratic and free society in which all persons live together in harmony and with equal opportunities... if needs be, it is an ideal for which I am prepared to die.\"",
       "\"After Sharpeville and the banning of the ANC left peaceful protest silenced by bullets, targeted sabotage of infrastructure became our only remaining path.\"",
       "\"With Chris Hani murdered by extremists trying to spark chaos, we must answer with disciplined peace and fix the date for democratic elections.\"",
       "\"Forming a Government of National Unity and wearing the Springbok jersey shows that vengeance will never build our Rainbow Nation.\"",

@@ -1,7 +1,7 @@
 import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
-  hook: "Three emperors fighting in August 1914 — Britain's King George V, Germany's Kaiser Wilhelm II and Russia's Tsar Nicholas II — were first cousins who had attended Queen Victoria's funeral together just thirteen years earlier. How did one European family preside over a continent blowing itself apart?",
+  hook: "Three emperors fighting in August 1914 — Britain's King George V, Germany's Kaiser Wilhelm II and Russia's Tsar Nicholas II — were cousins (George was a first cousin of both Wilhelm and Nicholas) who had celebrated a royal wedding together in Berlin just one year earlier, in May 1913. How did one European family preside over a continent blowing itself apart?",
   didYouKnow: [
     "On 28 June 1914, **Gavrilo Princip** only got a clear shot at Archduke Franz Ferdinand because the royal chauffeur had not been told the route had changed after an earlier bomb attack — and stalled the car while reversing directly in front of Princip!",
     "During the final days of July 1914, Kaiser Wilhelm II and Tsar Nicholas II exchanged ten panicked personal telegrams in English signed **'Willy'** and **'Nicky'** — proving that even monarchs struggled to stop their own generals' mobilisation timetables.",

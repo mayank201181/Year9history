@@ -192,7 +192,7 @@ export const guide: TopicGuide = {
             "'President Lyndon B. Johnson was more important than Martin Luther King Jr. in securing the 1964–65 civil rights laws.' How would you write a balanced Year 9 judgement on this claim?",
           steps: [
             "**Step 1 — Evidence for LBJ's decisive role**: Only a president with deep Congressional skill could overcome the 54-day Southern filibuster to pass the 1964 Civil Rights Act and drive the 1965 Voting Rights Act through Congress.",
-            "**Step 2 — Evidence for MLK Jr. and grassroots activists**: Without Birmingham (1963), the March on Washington, Freedom Summer (1964), and Bloody Sunday at Selma (1965), LBJ would have lacked the urgent public mandate needed to defeat Southern opposition—as LBJ himself allegedly told King, 'Make me do it.'",
+            "**Step 2 — Evidence for MLK Jr. and grassroots activists**: Without Birmingham (1963), the March on Washington, Freedom Summer (1964), and Bloody Sunday at Selma (1965), LBJ would have lacked the urgent public mandate needed to defeat Southern opposition.",
             "**Step 3 — Reach a nuanced synthesis**: Neither could have succeeded alone. Grassroots protest and MLK's moral leadership created the unstoppable political pressure; LBJ converted that pressure into enforceable federal statutes.",
           ],
           answer:
@@ -249,7 +249,7 @@ export const guide: TopicGuide = {
       body:
         "By 1965–66, a sharp debate split the Civil Rights Movement. While MLK Jr. preached integration and Christian non-violence, millions of Black Americans in Northern and Western ghettos felt federal laws had done nothing to put food on their tables or stop police violence.\n\n" +
         "**Malcolm X (1925–1965)**\n" +
-        "As the electrifying spokesperson of the **Nation of Islam (NOI)**, Malcolm X rejected integration as begging for acceptance from an oppressive white society. Instead, he championed **Black pride**, economic self-reliance, and active **self-defence 'by any means necessary'**—mocking the 1963 March on Washington as the 'Farce on Washington'. Crucially, historians note his **evolution in 1964**: after making the Islamic pilgrimage (**Hajj**) to Mecca and seeing Muslims of all races worship as equals, he broke with the NOI, founded the Organisation of Afro-American Unity, and became open to multiracial alliances against racism before his assassination in **February 1965**.\n\n" +
+        "As the electrifying spokesperson of the **Nation of Islam (NOI)**, Malcolm X rejected integration as begging for acceptance from an oppressive white society. Instead, he championed **Black pride**, economic self-reliance, and active **self-defence 'by any means necessary'**—mocking the 1963 March on Washington as the 'Farce on Washington'. Crucially, historians note his **evolution in 1964**: he broke with the NOI in March, made the Islamic pilgrimage (**Hajj**) to Mecca in April and saw Muslims of all races worship as equals, founded the Organisation of Afro-American Unity, and became open to multiracial alliances against racism before his assassination in **February 1965**.\n\n" +
         "**Stokely Carmichael & 'Black Power' (1966)**\n" +
         "Tired of seeing peaceful SNCC activists beaten and murdered, SNCC chairman **Stokely Carmichael** (later Kwame Ture) galvanised crowds in June 1966 with the rallying cry **'Black Power!'**. It meant building independent Black political control, economic institutions, and cultural dignity ('Black is Beautiful'), memorably symbolised by **Tommie Smith and John Carlos** raising gloved fists at the **1968 Mexico City Olympics**.\n\n" +
         "**The Black Panther Party (founded October 1966)**\n" +
@@ -294,7 +294,7 @@ export const guide: TopicGuide = {
             "After riots hit Detroit and Newark in 1967, President Johnson's **Kerner Commission (1968)** concluded: *'Our nation is moving toward two societies, one black, one white—separate and unequal.'* What does this official source prove about the limits of Civil Rights progress by 1968?",
           steps: [
             "**Step 1 — Use NOP (Origin)**: This was a mainstream presidential commission appointed by LBJ—not a radical protest group—giving its criticism huge credibility.",
-            "**Step 2 — Link quote to context**: Echoing *Plessy*'s phrase 'separate and equal' in reverse ('separate and unequal'), it admitted that despite the 1964 and 1965 Acts, white racism and chronic poverty still trapped millions of Black Americans in decaying urban ghettos.",
+            "**Step 2 — Link quote to context**: Echoing *Plessy*'s phrase 'separate but equal' in reverse ('separate and unequal'), it admitted that despite the 1964 and 1965 Acts, white racism and chronic poverty still trapped millions of Black Americans in decaying urban ghettos.",
             "**Step 3 — Historical judgement**: Legal equality (*de jure*) had been largely won in the South, but economic and residential equality (*de facto*) remained far from complete.",
           ],
           answer:
@@ -349,7 +349,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "Why was Birmingham (1963) a decisive turning point?",
-        back: "Police Chief 'Bull' Connor used fire hoses and dogs on peaceful marchers (including children) on national TV, pushing JFK to propose the Civil Rights Bill.",
+        back: "Public Safety Commissioner 'Bull' Connor used fire hoses and dogs on peaceful marchers (including children) on national TV, pushing JFK to propose the Civil Rights Bill.",
       },
       {
         front: "What happened at the March on Washington on 28 August 1963?",
@@ -361,7 +361,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "What happened on 'Bloody Sunday' (7 March 1965) at Selma?",
-        back: "Alabama state troopers clubbed and tear-gassed ~600 peaceful voting-rights marchers on the Edmund Pettus Bridge, broadcast live on TV.",
+        back: "Alabama state troopers clubbed and tear-gassed ~600 peaceful voting-rights marchers on the Edmund Pettus Bridge, broadcast on national TV that night.",
       },
       {
         front: "What did the Voting Rights Act of 1965 change?",
@@ -369,7 +369,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "How did Malcolm X's views evolve after his 1964 pilgrimage (Hajj) to Mecca?",
-        back: "He left the Nation of Islam, rejected racial separatism, and grew open to multiracial alliances against racism while keeping Black pride and self-defence.",
+        back: "Having already left the Nation of Islam in March 1964, he rejected racial separatism, and grew open to multiracial alliances against racism while keeping Black pride and self-defence.",
       },
       {
         front: "Who popularised the slogan 'Black Power' in June 1966?",

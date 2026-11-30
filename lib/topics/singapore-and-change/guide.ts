@@ -33,7 +33,7 @@ export const guide: TopicGuide = {
 ### 3. Constitutional Ladder to 1959 Self-Government
 - **Rendel Constitution (1955):** Created the first majority-elected Legislative Assembly (partial self-government). **David Marshall** (Labour Front) became Singapore's first Chief Minister, followed by **Lim Yew Hock**, who negotiated the London *Merdeka* (independence) talks.
 - **Rise of the PAP & 1959 General Election:** Founded in 1954 by **Lee Kuan Yew** and allies, the **People's Action Party (PAP)** won 43 of 51 seats in May 1959.
-- **Internal Self-Government (June 1959):** Singapore gained full control over domestic affairs (housing, education, trade, finance), with **Lee Kuan Yew** as first Prime Minister and **Yusof bin Ishak** as *Yang di-Pertuan Negara* (Head of State, later Singapore's first President). Britain retained control over **defence and foreign affairs**.`,
+- **Internal Self-Government (June 1959):** Singapore gained full control over domestic affairs (housing, education, trade, finance), with **Lee Kuan Yew** as first Prime Minister and, from December 1959, **Yusof bin Ishak** as *Yang di-Pertuan Negara* (Head of State, later Singapore's first President). Britain retained control over **defence and foreign affairs**.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Constitutional ladder of Singapore from 1942 to 1959 internal self-government">
   <rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" />
   <text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Singapore's Constitutional Ladder (1942–1959)</text>

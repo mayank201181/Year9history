@@ -303,7 +303,7 @@ export const guide: TopicGuide = {
   <text x="360" y="90" font-size="9.5" fill="var(--ink-2)">~7,200 Jews ferried to Sweden</text>
   <text x="302" y="109" font-size="9.8" font-weight="700" fill="var(--ink)">Individual:</text>
   <text x="360" y="109" font-size="9.5" fill="var(--ink-2)">Schindler, Irena Sendler,</text>
-  <text x="360" y="122" font-size="9.5" fill="var(--ink-2)">Wallenberg, Sugihara, Winton</text>
+  <text x="360" y="122" font-size="9.5" fill="var(--ink-2)">Wallenberg, Sugihara</text>
   <rect x="20" y="148" width="520" height="86" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="280" y="167" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Post-War Justice &amp; Legal Legacy (1945–1948)</text>
   <rect x="34" y="178" width="152" height="44" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1" />

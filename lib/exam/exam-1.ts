@@ -433,7 +433,7 @@ export const paper: ExamPaper = {
       answerIndex: 0,
       hints: [
         "Ask who stood to win a free nationwide election in 1956 after defeating French colonial rule.",
-        "Even President Eisenhower privately wrote that roughly 80% of Vietnamese voters would have chosen Ho Chi Minh.",
+        "Even President Eisenhower later wrote in his memoirs that roughly 80% of Vietnamese voters would have chosen Ho Chi Minh.",
       ],
       explanation:
         "Ngo Dinh Diem — supported by the United States — blocked the 1956 elections because US intelligence and Eisenhower himself estimated that Ho Chi Minh, hailed as the hero who defeated France, would have won overwhelmingly. Cancelling the vote shattered hopes of peaceful reunification and fuelled armed resistance in the South.",

@@ -194,7 +194,7 @@ const LENS_CARDS: readonly { clue: string; lens: "Ideology" | "Territory" | "Fla
   { clue: "On 4 August 1914 German soldiers crossed into neutral Belgium, triggering Britain's ultimatum.", lens: "Flashpoint", reason: "The border crossing that immediately brought Britain into war is a **Flashpoint**." },
   { clue: "A failed bomb earlier on 28 June 1914 led the Archduke to visit the hospital, placing his car before Princip.", lens: "Flashpoint", reason: "The immediate Sarajevo incident sparking the July Crisis is the **Flashpoint**." },
   { clue: "On 1 August 1914 Germany declared war on Russia after Russia refused to halt mobilisation.", lens: "Flashpoint", reason: "An acute August 1914 escalation step belongs under **Flashpoint**." },
-  { clue: "On 3 August 1914 Germany declared war on France and demanded free passage through Belgium.", lens: "Flashpoint", reason: "A sudden July/August war declaration belongs under **Flashpoint**." },
+  { clue: "On 3 August 1914 Germany declared war on France, a day after demanding free passage through Belgium.", lens: "Flashpoint", reason: "A sudden July/August war declaration belongs under **Flashpoint**." },
   { clue: "Chancellor Bethmann-Hollweg dismissed the 1839 Treaty of London as 'a scrap of paper' on 4 August.", lens: "Flashpoint", reason: "The final diplomatic rupture on the night war erupted belongs under **Flashpoint**." },
 ];
 
@@ -228,7 +228,7 @@ const HISTORIOGRAPHY_CARDS: readonly { clue: string; view: "Fischer" | "Sleepwal
   { clue: "Russia's refusal to suffer another 1908 Bosnian humiliation drove reckless prestige politics in St Petersburg.", view: "Sleepwalkers", reason: "Pointing to Russian prestige motives broadens blame beyond Berlin (**Sleepwalkers**)." },
   { clue: "Slow telegraphs, poor communication and rigid rail schedules left statesmen with hours instead of weeks.", view: "Sleepwalkers", reason: "Emphasising systemic crisis failure across all capitals supports **Sleepwalkers**." },
   { clue: "Both Triple Alliance and Triple Entente leaders feared losing alliance credibility more than risking war.", view: "Sleepwalkers", reason: "Shared bloc anxieties across all Great Powers characterise **Sleepwalkers**." },
-  { clue: "Historian Christopher Clark described Europe's 1914 statesmen as 'watchful, yet unseeing'.", view: "Sleepwalkers", reason: "That exact phrase comes from Christopher Clark's ***The Sleepwalkers*** (2012)." },
+  { clue: "Historian Christopher Clark described Europe's 1914 statesmen as 'watchful but unseeing'.", view: "Sleepwalkers", reason: "That exact phrase comes from Christopher Clark's ***The Sleepwalkers*** (2012)." },
   { clue: "Britain, France and Russia had all expanded their empires and defence budgets dramatically before 1914.", view: "Sleepwalkers", reason: "Showing imperial and military rivalry across every power supports **Sleepwalkers**." },
 ];
 

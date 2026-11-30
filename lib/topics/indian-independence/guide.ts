@@ -130,7 +130,7 @@ export const guide: TopicGuide = {
   <text x="405" y="92" text-anchor="middle" font-size="9.5" fill="var(--ink)">British authority looks weak &amp; collapses.</text>
   <rect x="270" y="124" width="270" height="66" rx="8" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.5" />
   <text x="405" y="142" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--bad)">British Option B: Arrest &amp; Beat Protesters</text>
-  <text x="405" y="159" text-anchor="middle" font-size="9.5" fill="var(--ink)">60,000+ jailed &amp; Dharasana beatings filmed;</text>
+  <text x="405" y="159" text-anchor="middle" font-size="9.5" fill="var(--ink)">60,000+ jailed &amp; Dharasana beatings reported;</text>
   <text x="405" y="174" text-anchor="middle" font-size="9.5" fill="var(--ink)">global outrage destroys moral legitimacy.</text>
   <rect x="34" y="204" width="492" height="34" rx="8" fill="var(--good-soft)" stroke="var(--good)" stroke-width="1.5" />
   <text x="280" y="225" text-anchor="middle" font-size="10.2" font-weight="800" fill="var(--good)">Result: Moral Leverage + Economic Boycott (Khadi) Force Britain to Negotiate</text>
@@ -166,7 +166,7 @@ export const guide: TopicGuide = {
               "Approximately how many miles did Gandhi walk from Sabarmati Ashram to Dandi during the 1930 Salt March?",
             answer: { type: "number", value: 240, display: "240 miles" },
             solution:
-              "Gandhi walked roughly 240 miles (~385 km) over 24 days from 12 March to 6 April 1930.",
+              "Gandhi walked roughly 240 miles (~385 km) over 24 days, leaving on 12 March and reaching Dandi on 5 April, then making salt on 6 April 1930.",
           },
         },
       ],
@@ -478,7 +478,7 @@ export const guide: TopicGuide = {
       {
         title: "Inspiration for the US Civil Rights Movement",
         detail:
-          "Martin Luther King Jr. visited India in 1959 and explicitly modelled Montgomery, Greensboro sit-ins, and Selma marches on Gandhi's *Satyagraha* philosophy.",
+          "Martin Luther King Jr. studied Gandhi's methods, visited India in 1959, and drew on *Satyagraha* in the Montgomery Bus Boycott, the Birmingham campaign, and the Selma marches.",
         emoji: "✊",
       },
       {
@@ -496,7 +496,7 @@ export const guide: TopicGuide = {
       {
         title: "The Spinning Wheel (*Charkha*) & India's National Flag",
         detail:
-          "Gandhi's emphasis on handmade *khadi* and self-reliance remains woven into Indian civic identity—reflected in the Ashoka Chakra wheel at the centre of India's flag.",
+          "Gandhi's emphasis on handmade *khadi* and self-reliance remains woven into Indian civic identity—the *charkha* sat at the centre of the Congress flag until the Ashoka Chakra wheel replaced it on India's national flag in 1947.",
         emoji: "🇮🇳",
       },
       {

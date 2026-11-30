@@ -85,7 +85,7 @@ const NOP_SCENARIOS: NopScenario[] = [
   {
     event: "the 1965 Selma-to-Montgomery marches",
     year: 1965,
-    nature: "a live television news broadcast",
+    nature: "a television news broadcast",
     origin: "an American network camera crew on the Edmund Pettus Bridge in March 1965",
     purpose: "to inform national TV viewers immediately about state trooper assaults",
     enquiryFact: "private telephone talks between President Johnson and Southern senators",
@@ -335,7 +335,7 @@ const DIGITAL_CONCEPTS: Omit<DigitalCase, "context">[] = [
   {
     concept: "leaderless",
     accept: ["leaderless", "horizontal", "leaderless fragmentation"],
-    symptom: "arresting one prominent activist fails to stop the march, yet ministers complain nobody has authority to negotiate a binding compromise deal",
+    symptom: "when ministers finally offer talks, the movement has no agreed spokesperson with authority to negotiate or sign a binding compromise deal, so its demands stall",
     explanation: "A leaderless (horizontal) structure resists decapitation yet struggles to broker binding formal settlements.",
   },
   {
@@ -375,7 +375,7 @@ const INTERP_EVENTS: InterpEvent[] = [
   {
     topic: "the 1964–65 US Civil Rights laws",
     year: 1964,
-    primaryExample: "a 1965 live TV news clip filmed on the Edmund Pettus Bridge",
+    primaryExample: "a 1965 TV news clip filmed on the Edmund Pettus Bridge",
     secondaryExample: "a 2016 university textbook chapter evaluating the Civil Rights Act",
     greatManClaim: "President Lyndon B. Johnson's backroom skill in Congress was the real reason civil rights bills passed",
     grassrootsClaim: "Greensboro sit-in freshmen, Freedom Riders, and local SNCC voter-registration workers forced Washington to act",
@@ -641,7 +641,7 @@ export const drills: Drill[] = [
         answer: { type: "number", value: gap, display: `${gap} years` },
         solution: [
           `Subtract the earlier milestone from the later milestone: ${later.year} − ${earlier.year} = **${gap} years**.`,
-          `Comparing timelines shows how earlier tactics (like ${earlier.shortLabel}) inspired later campaigns (like ${later.shortLabel}).`,
+          `Placing ${earlier.shortLabel} and ${later.shortLabel} on one timeline lets you compare protest movements across eras.`,
         ],
         hint: `Compute ${later.year} − ${earlier.year}.`,
       };

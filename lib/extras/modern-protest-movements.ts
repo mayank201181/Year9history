@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
     "Jo Ann Robinson and two students stayed up all night on 1 December 1955 mimeographing 35,000 paper flyers at Alabama State College to launch the Montgomery Bus Boycott—the 1950s equivalent of going viral.",
     "Activist Tarana Burke coined 'Me Too' in 2006 to help young survivors in Alabama—eleven full years before the phrase became a global hashtag in October 2017.",
     "Political scientist Erica Chenoweth's study of 323 resistance campaigns between 1900 and 2006 found that mass non-violent campaigns succeeded roughly twice as often as violent insurgencies.",
-    "In April 1930, British colonial authorities initially tried to ignore Gandhi's 240-mile Salt March as a harmless stunt—until international journalists turned Dharasana into front-page news from London to New York.",
+    "In March 1930, British colonial authorities initially tried to ignore Gandhi's 240-mile Salt March as a harmless stunt—until international journalists turned Dharasana into front-page news from London to New York.",
     "Historians call deliberately cropped photos and selective headlines 'framing bias'—even an unedited photograph only shows what the photographer chose to keep inside the lens.",
   ],
   activities: [

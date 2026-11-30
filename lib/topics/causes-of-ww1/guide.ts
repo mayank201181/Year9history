@@ -157,7 +157,7 @@ Three major territorial flashzones repeatedly pushed Europe to the brink between
 1. **Alsace-Lorraine (Western Europe):** Germany had annexed this coal- and iron-rich border province from France after the **1871 Franco-Prussian War**. French desire for revenge (*revanchism*) ensured France and Germany could never become genuine partners.
 2. **The Moroccan Crises (1905 & 1911 — North Africa):** Seeking to test the new Anglo-French Entente Cordiale, Kaiser Wilhelm II rode into **Tangier (1905)** declaring Morocco independent; at the 1906 Algeciras Conference, Britain solidly backed France and left Germany isolated. In **1911**, Germany sent the gunboat **SMS *Panther*** to **Agadir** when France sent troops to Fez. Again Britain stood firmly beside France (David Lloyd George's Mansion House warning), turning a colonial dispute into tighter Anglo-French naval planning.
 3. **The Balkan "Powder Keg" (South-East Europe):** As the Ottoman ("Turkish") Empire weakened, Austria-Hungary, Russia and rising Balkan nations scrambled for territory:
-   - **Bosnian Crisis (1908):** Austria-Hungary suddenly annexed **Bosnia-Herzegovina**, home to millions of Serbs. Serbia was furious and appealed to Russia, but Germany backed Austria-Hungary and forced Russia to back down — leaving Tsar Nicholas II sworn never to be humiliated again.
+   - **Bosnian Crisis (1908):** Austria-Hungary suddenly annexed **Bosnia-Herzegovina**, home to a large Serb population (over 40% of its people). Serbia was furious and appealed to Russia, but Germany backed Austria-Hungary and forced Russia to back down — leaving Tsar Nicholas II sworn never to be humiliated again.
    - **Balkan Wars (1912–1913):** Serbia led a Balkan League that pushed the Ottomans out of nearly all of Europe, **doubling Serbia's territory** and population. To Vienna, a confident, expanded Serbia was now an existential threat to the Austro-Hungarian Empire.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dreadnought naval race bar chart comparing Britain 29 and Germany 17 in 1914 alongside the Schlieffen Plan two-front diagram">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
@@ -405,7 +405,7 @@ Notice how causes **interlock**: *Nationalism* motivated Gavrilo Princip; *Imper
 | Interpretation | Key Historian(s) | Core Argument | Best Evidence Used |
 |---|---|---|---|
 | **War Guilt / German Primary Responsibility** | **Treaty of Versailles Art. 231** (1919); **Fritz Fischer** (1961, *Germany's Aims in the First World War*) | Germany deliberately pushed for European dominance (*Weltpolitik*) and welcomed a **preventive war** in 1914 before Russia finished rearming. | 1912 German "War Council"; 5 July **'blank cheque'** urging Vienna to strike Serbia; Schlieffen Plan attacking neutral Belgium & France. |
-| **Shared Blame / 'Sleepwalkers'** | **Christopher Clark** (2012, *The Sleepwalkers*); Sidney Fay; Margaret MacMillan | No single villain planned a world war; **all Great Powers** made reckless gambles, trapped by mutual fear, alliance anxieties and rigid mobilisation timetables — "watchful, yet blind" like sleepwalkers. | Serbian Black Hand terrorism; Austria-Hungary's reckless ultimatum; Russian full mobilisation (30 July); French support for Russia; Britain's unclear signals before 4 August. |
+| **Shared Blame / 'Sleepwalkers'** | **Christopher Clark** (2012, *The Sleepwalkers*); Sidney Fay; Margaret MacMillan | No single villain planned a world war; **all Great Powers** made reckless gambles, trapped by mutual fear, alliance anxieties and rigid mobilisation timetables — "watchful but unseeing" like sleepwalkers. | Serbian Black Hand terrorism; Austria-Hungary's reckless ultimatum; Russian full mobilisation (30 July); French support for Russia; Britain's unclear signals before 4 August. |
 
 ### Writing a Top-Band Causation Judgement
 
@@ -472,7 +472,7 @@ To reach the highest grade band, build a **sustained line of argument**:
             "How would you link **Alliances** and **Militarism** in an analytical paragraph answering: *'How far was the Alliance System the main cause of the First World War?'*",
           steps: [
             "**Make a nuanced claim:** Acknowledge the importance of alliances, then explain their limit on their own.",
-            "**Test with chronology:** Both the Triple Alliance (1882) and Triple Entente (1907) existed during the Moroccan Crises (1905, 1911) and Bosnian Crisis (1908) without causing a world war.",
+            "**Test with chronology:** Both the Triple Alliance (1882) and Triple Entente (1907) existed during the Bosnian Crisis (1908) and Second Moroccan Crisis (1911) without causing a world war.",
             "**Show the crucial link:** Alliances only turned the 1914 Sarajevo crisis into world war because **militarism** — specifically Germany's rigid **Schlieffen Plan** — equated Russian mobilisation with an immediate invasion of France and Belgium. Thus militarism acted as the accelerator that made the alliance trap inescapable.",
           ],
           answer:
@@ -669,7 +669,7 @@ To reach the highest grade band, build a **sustained line of argument**:
       {
         title: "The July Crisis 1914 — From Sarajevo to August 4",
         channel: "Extra History Search",
-        url: "https://www.youtube.com/results?search_query=extra+history+semianalysis+july+crisis+1914+sarajevo",
+        url: "https://www.youtube.com/results?search_query=extra+history+seminal+tragedy+july+crisis+1914+sarajevo",
       },
       {
         title: "The Schlieffen Plan & Dreadnought Naval Race Explained",

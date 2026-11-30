@@ -178,7 +178,7 @@ export const guide: TopicGuide = {
               "Which major international event in 1989 removed Western governments' Cold War fear of an ANC-aligned South Africa, helping push President F.W. de Klerk to negotiate?",
             answer: {
               type: "text",
-              accept: ["end of the cold war", "fall of the berlin wall", "collapse of communism", "cold war ending", "fall of the soviet union"],
+              accept: ["end of the cold war", "fall of the berlin wall", "collapse of communism", "cold war ending", "fall of communism in eastern europe"],
               display: "End of the Cold War / Fall of the Berlin Wall",
             },
             solution:
@@ -268,7 +268,7 @@ To evaluate any source at top Year 9 standard, combine three pillars:
           steps: [
             "Analyse Content: The telegram shows that villagers were gathering along Gandhi's route and reveals British anxiety that arresting Gandhi too soon could backfire and create a 'martyr'.",
             "Apply NOP: Nature = confidential government telegram (not public propaganda, so more candid about official fears); Origin = Viceroy Lord Irwin in April 1930 (top British administrator writing during the march); Purpose = to brief London and justify a cautious arrest strategy.",
-            "Test with Own Knowledge: Irwin underestimated the march—within weeks of reaching Dandi on 6 April 1930, over 60,000 Indians were arrested nationwide and international newspapers exposed British repression.",
+            "Test with Own Knowledge: Irwin underestimated the march—within weeks of Gandhi breaking the salt law at Dandi on 6 April 1930, over 60,000 Indians were arrested nationwide and international newspapers exposed British repression.",
             "Balanced Utility Judgement: Very useful for understanding British strategic anxieties and initial miscalculations, though limited on its own for measuring Indian protesters' true determination.",
           ],
           answer:

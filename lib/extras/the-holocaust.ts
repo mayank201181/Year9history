@@ -6,7 +6,7 @@ export const extras: TopicExtras = {
     "Before 1944, there was no single legal word for the deliberate destruction of an entire people. Polish-Jewish lawyer Raphael Lemkin—who lost nearly fifty members of his own family—coined the term 'genocide' from the Greek *genos* (race or tribe) and Latin *-cide* (killing).",
     "Between 1933 and 1939, the Nazi regime issued more than 400 separate anti-Jewish laws and decrees, incrementally stripping away livelihoods, education, citizenship, and public safety rather than introducing every measure at once.",
     "At the July 1938 Évian Conference, 32 nations discussed Jewish refugees fleeing Germany and Austria, yet almost every government refused to expand visa quotas—one major reason hundreds of thousands could not escape before war began.",
-    "In October 1943, German maritime attaché Georg Ferdinand Duckwitz secretly warned Danish leaders of the planned roundup of Denmark's Jews, helping Danish citizens and fishermen ferry roughly 7,200 people across the Øresund strait to neutral Sweden.",
+    "In late September 1943, German maritime attaché Georg Ferdinand Duckwitz secretly warned Danish leaders of the planned roundup of Denmark's Jews, helping Danish citizens and fishermen ferry roughly 7,200 people across the Øresund strait to neutral Sweden.",
     "At the 1945–46 Nuremberg Trials, Allied prosecutors built their case primarily from Nazi Germany's own captured railway schedules, decrees, and administrative files—leaving an undeniable documentary record.",
   ],
   activities: [

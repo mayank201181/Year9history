@@ -49,7 +49,7 @@ const CAMPAIGN_CARDS: CampaignCard[] = [
     clues: [
       "What group of nine Black teenagers faced Governor Orval Faubus's National Guard at Central High School in 1957?",
       "Which group of students—including Elizabeth Eckford—required 1,000 soldiers of the 101st Airborne Division to attend classes in Arkansas?",
-      "Which 1957 school-integration pioneers exposed Massive Resistance on global television before Arkansas closed its high schools in 1958?",
+      "Which 1957 school-integration pioneers exposed Massive Resistance on global television before Governor Faubus closed Little Rock's high schools in 1958?",
     ],
     note: "The **Little Rock Nine** integrated Central High School under federal protection in September 1957.",
   },
@@ -182,7 +182,7 @@ interface IdeologyPrompt {
 }
 
 const IDEOLOGY_TIER1: IdeologyPrompt[] = [
-  { prompt: "Which leader declared Black Americans should defend themselves 'by any means necessary' while serving as Nation of Islam spokesperson?", answer: "Malcolm X", accept: ["Malcolm X", "El-Hajj Malik El-Shabazz"], hint: "He broke with the NOI after his 1964 Hajj to Mecca.", explanation: "**Malcolm X** championed Black pride, self-reliance, and self-defence 'by any means necessary'." },
+  { prompt: "Which former Nation of Islam spokesperson declared in 1964 that Black Americans should win freedom and defend themselves 'by any means necessary'?", answer: "Malcolm X", accept: ["Malcolm X", "El-Hajj Malik El-Shabazz"], hint: "He broke with the NOI after his 1964 Hajj to Mecca.", explanation: "**Malcolm X** championed Black pride, self-reliance, and self-defence 'by any means necessary'." },
   { prompt: "Which SNCC chairman popularised the slogan 'Black Power' during the June 1966 Meredith March in Mississippi?", answer: "Stokely Carmichael", accept: ["Stokely Carmichael", "Carmichael", "Kwame Ture"], hint: "He later adopted the name Kwame Ture.", explanation: "**Stokely Carmichael** popularised 'Black Power' in June 1966." },
   { prompt: "Which militant Oakland organisation founded in October 1966 published a Ten-Point Program and ran Free Breakfast for Children clinics?", answer: "Black Panther Party", accept: ["Black Panther Party", "Black Panthers", "The Black Panthers"], hint: "Co-founded by Huey P. Newton and Bobby Seale.", explanation: "The **Black Panther Party** combined community policing patrols with vital 'Survival Programs'." },
   { prompt: "Which federal law signed on 2 July 1964 outlawed segregation in public accommodations and discrimination in employment?", answer: "Civil Rights Act", accept: ["Civil Rights Act", "Civil Rights Act of 1964", "1964 Civil Rights Act"], hint: "Remember: 64 = Public Spaces & Jobs, 65 = Ballot Box.", explanation: "The **Civil Rights Act (1964)** dismantled legal Jim Crow in public facilities and workplaces." },

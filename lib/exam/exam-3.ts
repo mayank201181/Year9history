@@ -211,7 +211,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 1,
       hints: [
-        "Compare *de jure* legal segregation in the South with economic and housing inequality in Northern cities like Harlem, Chicago, and Watts.",
+        "Compare *de jure* legal segregation in the South with economic and housing inequality in Northern and Western cities such as Harlem (New York), Chicago, and Watts (Los Angeles).",
         "Think about why young urban activists grew impatient with slow integration and emphasised pride, self-defence, and community power.",
       ],
       explanation:
@@ -343,7 +343,7 @@ export const paper: ExamPaper = {
       ],
       hints: [
         "It began on 16 June in the mid-1970s, inspired by Steve Biko's Black Consciousness Movement.",
-        "Sam Nzima's famous photograph of the dying 12-year-old Hector Pieterson shocked the world that summer.",
+        "Sam Nzima's famous photograph of the dying 12-year-old Hector Pieterson shocked the world that year.",
       ],
       solution: [
         "On 16 June **1976**, up to 20,000 students in Soweto protested the compulsory imposition of Afrikaans in Black secondary schools.",
@@ -691,7 +691,7 @@ export const paper: ExamPaper = {
         "Point 3: Which federal institution delivered the final legally binding victory in late 1956?",
       ],
       modelAnswer:
-        "First, local churches, the Women's Political Council, and the MIA built an intricate network of carpools, volunteer drivers, and shared rides so residents could keep working across 381 days. Second, because African American riders provided roughly seventy percent of bus fares, emptying the buses pushed the transit company close to bankruptcy and hurt downtown businesses. Third, NAACP lawyers simultaneously challenged segregation in federal courts, culminating in the Supreme Court ruling *Browder v. Gayle*, which legally struck down bus segregation.",
+        "First, local churches, the Women's Political Council, and the MIA built an intricate network of carpools, volunteer drivers, and shared rides so residents could keep working across 381 days. Second, because African American riders provided roughly three-quarters of bus fares, emptying the buses pushed the transit company close to bankruptcy and hurt downtown businesses. Third, NAACP lawyers simultaneously challenged segregation in federal courts, culminating in the Supreme Court ruling *Browder v. Gayle*, which legally struck down bus segregation.",
       markScheme: [
         {
           point: "Explains grassroots community organisation sustaining the boycott (carpools, churches, MIA/Women's Political Council, walking across 381 days).",
@@ -699,7 +699,7 @@ export const paper: ExamPaper = {
         },
         {
           point: "Explains economic leverage (Black passengers formed the majority of fares, threatening bus company bankruptcy and hurting white businesses).",
-          keywords: ["fares", "bankruptcy", "seventy", "70%", "revenue", "businesses"],
+          keywords: ["fares", "bankruptcy", "three-quarters", "75%", "seventy", "70%", "revenue", "businesses"],
         },
         {
           point: "Explains legal victory via federal courts / Supreme Court (*Browder v. Gayle*) declaring bus segregation unconstitutional.",
@@ -759,7 +759,7 @@ export const paper: ExamPaper = {
         "Test the claim against Movement 2 (e.g. US Civil Rights: Birmingham/Selma + bus fare losses & Cold War image; OR Anti-Apartheid: township defiance + global sanctions & Cold War ending), then conclude clearly.",
       ],
       modelAnswer:
-        "I largely agree that moral bravery is essential as a foundation, yet economic pressure and favourable timing usually decide when entrenched regimes finally yield. First, disciplined peaceful courage — such as Gandhi's 1930 Salt March or marchers enduring police dogs in Birmingham — exposed injustice and won wide moral sympathy. Second, in India, cloth boycotts hurt British textile exports, while WWII bankruptcy and Clement Attlee's 1945 Labour victory removed London's financial ability and will to govern. Third, in South Africa, decades of bravery inside townships had to combine with crippling international sanctions, foreign bank loan refusals, and the 1989 collapse of the Soviet Union before F.W. de Klerk agreed to negotiate. Therefore, moral discipline ignites resistance and legitimacy, but economic leverage and geopolitical timing convert protest into lasting legal victory.",
+        "I largely agree that moral bravery is essential as a foundation, yet economic pressure and favourable timing usually decide when entrenched regimes finally yield. First, disciplined peaceful courage — such as Gandhi's 1930 Salt March or marchers enduring police dogs in Birmingham — exposed injustice and won wide moral sympathy. Second, in India, cloth boycotts hurt British textile exports, while WWII bankruptcy and Clement Attlee's 1945 Labour victory removed London's financial ability and will to govern. Third, in South Africa, decades of bravery inside townships had to combine with crippling international sanctions, foreign bank loan refusals, and the 1989 fall of the Berlin Wall (ending the Cold War) before F.W. de Klerk agreed to negotiate. Therefore, moral discipline ignites resistance and legitimacy, but economic leverage and geopolitical timing convert protest into lasting legal victory.",
       markScheme: [
         {
           point: "Explains the vital role of moral courage/non-violence in exposing hypocrisy and winning public sympathy (with concrete example).",
@@ -770,8 +770,8 @@ export const paper: ExamPaper = {
           keywords: ["textile", "attlee", "bankruptcy", "wwii", "fares", "cold war", "lbj"],
         },
         {
-          point: "Analyses economic leverage and/or timing in Movement 2 (e.g. Anti-Apartheid: sanctions, disinvestment, debt crisis, 1989 Soviet collapse/de Klerk).",
-          keywords: ["sanctions", "bank", "disinvestment", "soviet", "de klerk", "1989", "negotiate"],
+          point: "Analyses economic leverage and/or timing in Movement 2 (e.g. Anti-Apartheid: sanctions, disinvestment, debt crisis, 1989 fall of the Berlin Wall / end of the Cold War, de Klerk).",
+          keywords: ["sanctions", "bank", "disinvestment", "soviet", "berlin wall", "cold war", "de klerk", "1989", "negotiate"],
         },
         {
           point: "Reaches a clear evaluative judgment weighing moral protest alongside economic and contextual pressures.",
