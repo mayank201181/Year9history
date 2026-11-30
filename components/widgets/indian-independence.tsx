@@ -53,7 +53,7 @@ const MARCH_STAGES: MarchStage[] = [
   {
     day: 24,
     miles: 240,
-    place: "Dandi Coast (6 April 1930)",
+    place: "Dandi Coast (reached 5 April; salt made 6 April 1930)",
     headline: "Gandhi lifts natural sea salt from the shore, openly defying the British monopoly",
     momentum: "Millions nationwide boiled illegal salt; over 60,000 Indians—including thousands of women—were arrested in months.",
     britishDilemma: "The Raj finally arrested Gandhi and Congress leaders, yet prisons overflowed while boycotts intensified.",

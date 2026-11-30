@@ -29,7 +29,7 @@ const SOURCES: Record<SourceId, SourceRecord> = {
     nature: "Confidential government telegram (private official brief)",
     origin: "Viceroy Lord Irwin in New Delhi, April 1930",
     purpose: "To brief London candidly on whether to arrest Gandhi during the Salt March",
-    ownKnowledge: "Within weeks of Dandi (6 April 1930), over 60,000 Indians were arrested nationwide and international press exposed British beatings.",
+    ownKnowledge: "Within weeks of Gandhi breaking the salt law at Dandi (6 April 1930), over 60,000 Indians were arrested nationwide and international press exposed British beatings.",
     omission: "Understates deep villager resentment of the British Salt Tax monopoly.",
     utilityAttitudes: 92,
     utilityFacts: 58,

@@ -9,7 +9,7 @@ const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: 
 
 export const metadata: Metadata = {
   title: { default: "Year 9 History", template: "%s · Year 9 History" },
-  description: "Vanshika's Tanglin Trust School · Year 9 History (Conflict, Peace & Singapore) study hub — AoPS discovery lessons, Exam Cram & mark-savers, interactive explorables, skill drills and mock papers.",
+  description: "Tanglin Trust School · Year 9 History (Conflict, Peace & Singapore) study hub — AoPS discovery lessons, Exam Cram & mark-savers, interactive explorables, skill drills and mock papers.",
   applicationName: "Year 9 History",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "Year 9 History" },
   formatDetection: { telephone: false },

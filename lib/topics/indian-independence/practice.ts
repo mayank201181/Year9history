@@ -89,10 +89,10 @@ export const practice: TopicPractice = {
       ],
       hints: [
         "It followed Congress's December 1929 *Purna Swaraj* declaration.",
-        "The march ran from 12 March to 6 April of this year.",
+        "The march ran from 12 March to 5 April of this year; salt was made on 6 April.",
       ],
       solution: [
-        "Gandhi led the 240-mile, 24-day Dandi Salt March from 12 March to 6 April **1930**.",
+        "Gandhi led the 240-mile, 24-day Dandi Salt March from 12 March to 5 April **1930** (breaking the salt law on 6 April).",
       ],
     },
     {

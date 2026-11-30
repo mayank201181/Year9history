@@ -413,7 +413,7 @@ export const paper: ExamPaper = {
         '<circle cx="310" cy="74" r="9" fill="#6d28d9"/>' +
         '<circle cx="54" cy="182" r="9" fill="#0369a1"/>' +
         '<text x="294" y="60" text-anchor="end" font-size="11.5" font-weight="700" fill="#4c1d95">Sabarmati Ashram (Start: 12 Mar 1930)</text>' +
-        '<text x="70" y="198" font-size="11.5" font-weight="700" fill="#0369a1">Dandi Coast (End: 6 Apr 1930)</text>' +
+        '<text x="70" y="198" font-size="11.5" font-weight="700" fill="#0369a1">Dandi Coast (Reached: 5 Apr 1930)</text>' +
         '<text x="186" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">24 days · 240 miles on foot</text>' +
         '<text x="186" y="164" text-anchor="middle" font-size="10.5" fill="#475569">Thousands joined along village stops</text>' +
         '<rect x="358" y="46" width="178" height="52" rx="8" fill="#ede9fe" stroke="#c4b5fd"/>' +
