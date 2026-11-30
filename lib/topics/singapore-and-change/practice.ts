@@ -541,7 +541,7 @@ export const practice: TopicPractice = {
           answer: { type: "number", value: 154, display: "154 km²" },
           solution: [
             "Subtract the 1965 area from today's area: `735 − 581 = 154 km²`.",
-            "That equals roughly a 25–26% expansion of the island's physical land area.",
+            "That equals roughly a 26.5% expansion (about a quarter) of the island's physical land area.",
           ],
           hints: [
             "Subtract 581 from 735.",
@@ -713,7 +713,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           guideRef: "economic-urban-transformation",
           marks: 4,
-          question: "Using BOTH Geography and Economics lenses, explain how Singapore turned physical resource scarcity (tiny island land and no freshwater rivers) into strengths—and identify ONE environmental or economic trade-off.",
+          question: "Using BOTH Geography and Economics lenses, explain how Singapore turned physical resource scarcity (tiny island land and no large freshwater rivers) into strengths—and identify ONE environmental or economic trade-off.",
           modelAnswer:
             "Geographically, Singapore overcame tiny land size through coastal land reclamation—expanding from ~581 km² in 1965 to ~735 km² today (~25% growth) to create Marina Bay, Changi Airport (1981), and Tuas Mega Port—and solved water vulnerability through the Four National Taps, including ultra-clean NEWater and desalination. Economically, investing heavily in these world-class hubs turned Singapore's strategic Strait of Malacca position into high-value aviation, maritime transhipment (PSA), and MNC investment, massively raising GDP and employment. However, major trade-offs include the high energy cost of desalination, reliance on imported sand affecting regional coastal ecosystems, and loss of natural mangroves and coastal habitats.",
           markScheme: [
@@ -830,11 +830,11 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "merger-and-independence-1965",
       marks: 4,
-      question: "Source A is an excerpt from Prime Minister Lee Kuan Yew's televised press conference on 9 August 1965: *'For me, it is a moment of anguish because all my life, my whole adult life, I have believed in merger and the unity of these two territories.'* Evaluate how useful Source A is for a historian studying the 1965 Separation using NOP and Own Knowledge.",
+      question: "Source A is an excerpt from Prime Minister Lee Kuan Yew's televised press conference on 9 August 1965: *'For me, it is a moment of anguish because all my life… you see, the whole of my adult life… I have believed in merger and the unity of these two territories.'* Evaluate how useful Source A is for a historian studying the 1965 Separation using NOP and Own Knowledge.",
       modelAnswer:
-        "Source A is exceptionally useful for revealing the genuine shock and anxiety of Singapore's leadership on the day of Separation. Its origin—spoken live by Prime Minister Lee Kuan Yew on 9 August 1965—and unscripted emotional tone corroborate own knowledge that Singapore had fought hard for Merger to gain a Common Market and faced sudden isolation without an army or natural resources. However, its nature as a public televised press conference with the purpose of reassuring shaken citizens and signalling goodwill abroad means it omits sharper behind-the-scenes disputes—such as Kuala Lumpur's 60% tax demand, the 'Malaysian Malaysia' clash, and Tunku Abdul Rahman's perspective after the 1964 riots—so historians must cross-reference it with Malaysian parliamentary records.",
+        "Source A is exceptionally useful for revealing the genuine shock and anxiety of Singapore's leadership on the day of Separation. Its origin—spoken by Prime Minister Lee Kuan Yew on 9 August 1965—and unscripted emotional tone corroborate own knowledge that Singapore had fought hard for Merger to gain a Common Market and faced sudden isolation without an army or natural resources. However, its nature as a public televised press conference with the purpose of reassuring shaken citizens and signalling goodwill abroad means it omits sharper behind-the-scenes disputes—such as Kuala Lumpur's 60% tax demand, the 'Malaysian Malaysia' clash, and Tunku Abdul Rahman's perspective after the 1964 riots—so historians must cross-reference it with Malaysian parliamentary records.",
       markScheme: [
-        { point: "Analyses Origin & Tone/Content (Lee Kuan Yew speaking live on 9 Aug 1965; emotional 'moment of anguish' reveals genuine shock/unplanned exit).", keywords: ["anguish", "live", "unscripted", "shock", "anxiety", "unplanned", "emotion"] },
+        { point: "Analyses Origin & Tone/Content (Lee Kuan Yew speaking on 9 Aug 1965; emotional 'moment of anguish' reveals genuine shock/unplanned exit).", keywords: ["anguish", "press conference", "unscripted", "shock", "anxiety", "unplanned", "emotion"] },
         { point: "Tests with Own Knowledge confirming why he was anxious (loss of Common Market, no army, no resources, Konfrontasi).", keywords: ["common market", "army", "resources", "konfrontasi", "hinterland", "own knowledge"] },
         { point: "Evaluates Nature & Purpose limits (public broadcast aiming to reassure citizens/manage diplomacy → omits full disputes like the 60% revenue demand / Malaysian Malaysia / 1964 riots).", keywords: ["public", "broadcast", "purpose", "reassure", "omit", "malaysian malaysia", "1964", "60%"] },
         { point: "Balanced utility judgement recommending cross-referencing with Malaysian/Tunku perspectives.", keywords: ["useful for", "cross-referenc", "tunku", "malaysian", "both", "however"] },

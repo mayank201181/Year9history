@@ -322,7 +322,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "modern-protests-digital-age",
         question: "How did the Arab Spring (2010–11) and Hong Kong protests (2014 & 2019) illustrate BOTH an advantage and a vulnerability in the 'State Response' dimension of digital protest?",
         options: [
-          "Encrypted tools helped crowds adapt quickly, yet states countered with surveillance and blackouts",
+          "Digital tools helped crowds adapt quickly, yet states countered with surveillance and blackouts",
           "Social media stopped police from arresting demonstrators, yet protesters lacked paper maps",
           "State television broadcast every protest route live, yet encrypted apps ran out of storage",
           "Governments permanently shut down global internet access, yet radio stations replaced smartphones",
@@ -716,7 +716,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "source-provenance-nop",
-        question: "In Viceroy Lord Irwin's April 1930 telegram, he reported that district officers expected Salt March excitement 'to subside once monsoon rains arrive'. Which piece of Own Knowledge directly challenges that prediction?",
+        question: "In a practice source written as a confidential April 1930 telegram from Viceroy Lord Irwin, the Viceroy reports that district officers expected Salt March excitement 'to subside once monsoon rains arrive'. Which piece of Own Knowledge directly challenges that prediction?",
         options: [
           "After Dandi on 6 April 1930, nationwide defiance led to over 60,000 arrests",
           "Gandhi cancelled the Salt March before reaching the coast due to heavy rain",
