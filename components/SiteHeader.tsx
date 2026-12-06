@@ -89,7 +89,7 @@ export function SiteHeader() {
           <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-sm lg:hidden" title="Custom Year 9 History Exam Cram Sheet">
             🚨 <span className="hidden sm:inline">Cram</span>
           </Link>
-          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 History Exam Traps, Pseudocode & SQL Vault">
+          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 History Exam Traps & History Vault">
             🎯 <span className="hidden sm:inline">Exam Vault</span>
           </Link>
           <Link href="/episodes" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Narrated Sitcom Episodes">
@@ -130,7 +130,7 @@ export function SiteHeader() {
                   🚨 Custom Exam Cram Sheet
                 </Link>
                 <Link role="menuitem" href="/formulas" className="block rounded-lg px-3 py-2 font-bold text-brand hover:bg-surface-2">
-                  🎯 Year 9 History History Vault
+                  🎯 Year 9 History Vault
                 </Link>
                 <Link role="menuitem" href="/exam" className="block rounded-lg px-3 py-2 font-bold text-brand hover:bg-surface-2">
                   📝 Year 9 History Mock Exams
