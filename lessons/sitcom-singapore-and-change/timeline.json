@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "From Swamps to Skyline",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.551,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.869,
+     "cap": "Room H4, Singapore. Meera unveils her Term 3 Combined Humanities poster.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 6.149,
+     "end": 20.165,
+     "cap": "**Meera:** Ta-da! Full independence in **1959**, war against Malaysia in **1965**, rich from **oil**, **HDB** ethnic quotas in **1960**, and my enquiry: **\"When did Changi Airport open?\"**",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 20.445,
+     "end": 33.053,
+     "cap": "**Ledger:** **1959** was **internal self-government** — Britain kept defence and foreign affairs! Full independence came **9 August 1965** after **23 months** in Malaysia, NOT a war!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 33.333,
+     "end": 42.592,
+     "cap": "**Seal:** Singapore had **zero oil or minerals**! And **HDB** formed in **1960** to clear slums — **EIP** ethnic quotas arrived in **1989**!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 42.872,
+     "end": 52.323,
+     "cap": "**Lens:** **\"When did Changi open?\"** is closed trivia — **1981**, done! Combined Humanities weaves **History, Politics, Geography, and Economics** into ONE debatable question!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 52.603,
+     "end": 61.115,
+     "cap": "**Mr Hall:** From squatter huts and sudden separation to a global hub in one generation — let's rebuild this poster across all **four lenses**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 61.395,
+     "end": 64.851,
+     "cap": "**FOOTNOTE FILES** — Episode 8: From Swamps to Skyline.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ladder",
+   "title": "Occupation to self-government (1942–1959)",
+   "short": "1942–1959",
+   "card": true,
+   "start": 66.551,
+   "end": 173.035,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 68.351,
+     "end": 80.489,
+     "cap": "**Mr Hall:** Britain boasted Singapore was an **\"impregnable fortress\"**. Yet Japanese troops crossed the **Johor Strait** in **one week** — **General Arthur Percival** surrendered on **15 February 1942**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "syonan",
+     "start": 80.769,
+     "end": 93.804,
+     "cap": "**Ledger:** Renamed **Syonan-to** (**\"Light of the South\"**), occupation (**1942–45**) brought the **Sook Ching** massacre, rationing, **\"banana notes\"**, and heroes **Lim Bo Seng** (Force 136) and **Elizabeth Choy**!",
+     "who": "ledger"
+    },
+    {
+     "id": "bma",
+     "start": 94.084,
+     "end": 107.481,
+     "cap": "**Lens:** Under the post-war **BMA** (British Military Administration, **Sept 1945**), slums and shortages sparked the **1950 Maria Hertogh Riots** (**18 dead**) and **1955 Hock Lee Bus Riots**!",
+     "who": "lens9"
+    },
+    {
+     "id": "rendel",
+     "start": 107.761,
+     "end": 120.007,
+     "cap": "**Ledger:** The **1955 Rendel Constitution** gave **partial self-government** with an elected majority: Chief Minister **David Marshall**, then **Lim Yew Hock** leading London **Merdeka** (independence) talks.",
+     "who": "ledger"
+    },
+    {
+     "id": "pap59",
+     "start": 120.287,
+     "end": 134.708,
+     "cap": "**Seal:** Founded in **1954**, **Lee Kuan Yew's PAP** captured **43 of 51 seats** in **May 1959**. Lee became Prime Minister in June, and **Yusof bin Ishak** became **Yang di-Pertuan Negara** (Head of State) in December!",
+     "who": "seal"
+    },
+    {
+     "id": "split59",
+     "start": 134.988,
+     "end": 147.361,
+     "cap": "**Mr Hall:** Crucial split! **June 1959** gave **internal self-government** (housing, education, trade, finance), while **Britain kept defence and foreign affairs** — NOT full independence!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "turnex",
+     "start": 147.641,
+     "end": 158.713,
+     "cap": "**Lens:** Why was **1942–45** a turning point? Rapid defeat destroyed **British invincibility**; surviving **Syonan-to** and **BMA** hardship convinced locals to govern themselves!",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 158.993,
+     "end": 172.135,
+     "cap": "**Meera:** Timeline fixed! **1942** myth shattered, **1955 Rendel** partial, **1959** internal self-government — Britain kept defence and foreign affairs until **1965**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "merger",
+   "title": "Merger (1963) & Separation (1965)",
+   "short": "1963–1965",
+   "card": true,
+   "start": 173.035,
+   "end": 291.935,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 174.835,
+     "end": 190.216,
+     "cap": "**Mr Hall:** On **9 August 1965**, Prime Minister **Lee Kuan Yew** wept on television announcing independence. Why did he weep? Leaders feared a tiny island without natural resources, water security, or an army could not survive alone!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "whymerge",
+     "start": 190.496,
+     "end": 207.136,
+     "cap": "**Ledger:** Singapore sought **Merger (16 Sept 1963)** for decolonisation and a **Common Market** with Malaya's **hinterland**. **Tunku Abdul Rahman** united **Malaya, Singapore, Sabah, and Sarawak**, curbing leftists after **Operation Coldstore** (Feb 1963).",
+     "who": "ledger"
+    },
+    {
+     "id": "econ",
+     "start": 207.416,
+     "end": 218.531,
+     "cap": "**Seal:** Yet Merger broke in **23 months**! First, **economic friction**: Kuala Lumpur delayed the **Common Market**, pushed Singapore's revenue share from **40% to 60%**, and targeted the **Bank of China**.",
+     "who": "seal"
+    },
+    {
+     "id": "pol",
+     "start": 218.811,
+     "end": 233.595,
+     "cap": "**Lens:** Second, **political clash**: Malaysia's **Alliance Party** backed race-based **Bumiputera** (Malay special) privileges, while the **PAP** contested **1964** championing **\"Malaysian Malaysia\"** — equal rights regardless of race — angering **UMNO** ultras!",
+     "who": "lens9"
+    },
+    {
+     "id": "riots",
+     "start": 233.875,
+     "end": 249.192,
+     "cap": "**Ledger:** Third, **communal riots**: bitter campaigns sparked Chinese–Malay riots on **21 July** and **September 1964** (**36 dead**). Fearing wider bloodshed, **Tunku Abdul Rahman** chose separation on **9 August 1965**!",
+     "who": "ledger"
+    },
+    {
+     "id": "crisis",
+     "start": 249.472,
+     "end": 266.069,
+     "cap": "**Seal:** Survival threats hit hard: Indonesian **Konfrontasi (1963–66**, **1965 MacDonald House bombing**), just **two infantry battalions**, and Britain's **1968 \"East of Suez\"** pullout threatening **~20% of GDP**!",
+     "who": "seal"
+    },
+    {
+     "id": "bucketex",
+     "start": 266.349,
+     "end": 278.957,
+     "cap": "**Mr Hall:** Sort Separation into **Economic**, **Political**, and **Communal** buckets — linking each 1965 crisis to bold answers: global exports, multiracial laws, and National Service!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 279.237,
+     "end": 291.035,
+     "cap": "**Meera:** No liberation war! **Merger** collapsed in **23 months** via economic, political, and **1964 riot** fractures — making **9 August 1965** a survival mission!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Jurong, MNCs & global geography",
+   "short": "Economy & Geo",
+   "card": true,
+   "start": 291.935,
+   "end": 394.856,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 293.735,
+     "end": 305.361,
+     "cap": "**Mr Hall:** With zero oil or minerals, critics mocked Finance Minister **Dr Goh Keng Swee's** Jurong swamp factories as **\"Goh's Folly\"**. How did tiny Singapore transform its economy?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "entrepot",
+     "start": 305.641,
+     "end": 320.105,
+     "cap": "**Ledger:** Colonial **entrepôt trade** (re-exporting rubber and tin without factories) couldn't beat unemployment. Advised by **Albert Winsemius**, the **EDB** (Economic Development Board, **1961**) built **Jurong Industrial Estate**!",
+     "who": "ledger"
+    },
+    {
+     "id": "mncs",
+     "start": 320.385,
+     "end": 334.124,
+     "cap": "**Lens:** Via **export-oriented industrialisation**, Singapore courted **MNCs** (multinational corporations) like **Shell, Texas Instruments, and Hewlett-Packard** with clean governance, English skills, and tax breaks — climbing to semiconductors and finance!",
+     "who": "lens9"
+    },
+    {
+     "id": "hub",
+     "start": 334.404,
+     "end": 347.908,
+     "cap": "**Seal:** On the **Strait of Malacca**, **PSA** (Port of Singapore Authority) pioneered container shipping at **Tanjong Pagar (1972)** — now automated **Tuas Mega Port** — while **Changi Airport (1981)** replaced Paya Lebar!",
+     "who": "seal"
+    },
+    {
+     "id": "reclaim",
+     "start": 348.188,
+     "end": 361.479,
+     "cap": "**Ledger:** Short on space? **Land reclamation** expanded Singapore by roughly **25%** — from **~581 km²** in 1965 to **~735 km²** today!",
+     "who": "ledger"
+    },
+    {
+     "id": "taps",
+     "start": 361.759,
+     "end": 374.196,
+     "cap": "**Mr Hall:** Short on water? The **Four National Taps** unite local catchment, Johor imports, ultra-clean reclaimed **NEWater**, and desalination — paired with **\"City in Nature\"** and **Green Plan 2030**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "tradeoff",
+     "start": 374.476,
+     "end": 382.817,
+     "cap": "**Lens:** Always weigh **trade-offs**! **Changi Terminal 5** and **Tuas** create jobs, yet raise marine reclamation impacts, sea-level risks, and carbon emissions!",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 383.097,
+     "end": 393.956,
+     "cap": "**Meera:** Oil myth gone! **EDB**, **Jurong**, **MNCs**, **PSA**, **Changi**, **+25% land**, and **Four National Taps** turned scarcity into global reach!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "housing",
+   "title": "HDB housing & social cohesion",
+   "short": "HDB & Society",
+   "card": true,
+   "start": 394.856,
+   "end": 508.401,
+   "lines": [
+    {
+     "id": "fire",
+     "start": 396.656,
+     "end": 409.605,
+     "cap": "**Mr Hall:** On **25 May 1961**, fire swept wooden **attap** squatter huts in **Bukit Ho Swee**, leaving **16,000 homeless**. Just **nine months later**, concrete blocks were rising on the ashes!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "sitvshdb",
+     "start": 409.885,
+     "end": 424.157,
+     "cap": "**Ledger:** Britain's **SIT** (Singapore Improvement Trust) built just **~23,000 flats in 32 years** (like Tiong Bahru). Founded in **1960** under **Lim Kim San**, **HDB** built **over 50,000 flats in five years**!",
+     "who": "ledger"
+    },
+    {
+     "id": "cpf",
+     "start": 424.437,
+     "end": 438.752,
+     "cap": "**Seal:** **New Towns** (**Queenstown, Toa Payoh, Tampines**) paired **1964 Home Ownership** with **1968 CPF** (Central Provident Fund) savings — housing **~80% of resident households** with a stake in stability!",
+     "who": "seal"
+    },
+    {
+     "id": "merit",
+     "start": 439.032,
+     "end": 451.704,
+     "cap": "**Lens:** Now **M–B–N–E**! **Meritocracy** rewards ability backed by **CPIB** anti-corruption, while **1966 Bilingual Education** pairs global **English** with each student's **Mother Tongue** (Mandarin, Malay, Tamil).",
+     "who": "lens9"
+    },
+    {
+     "id": "ns",
+     "start": 451.984,
+     "end": 463.461,
+     "cap": "**Ledger:** Third: **National Service (NS, 1967)**! Compulsory two-year service built **Total Defence** ahead of Britain's pullout — while mixing young men across ethnic and income lines!",
+     "who": "ledger"
+    },
+    {
+     "id": "eip",
+     "start": 463.741,
+     "end": 476.584,
+     "cap": "**Seal:** Fourth: the **HDB Ethnic Integration Policy (EIP)** — launched in **1989**, NOT 1960! Ethnic quotas per block stopped pre-1964 enclaves from returning, driving daily mixing!",
+     "who": "seal"
+    },
+    {
+     "id": "virtuous",
+     "start": 476.864,
+     "end": 489.941,
+     "cap": "**Mr Hall:** Clean flats and bilingual schools fed a **virtuous cycle** attracting MNCs — yet weigh **trade-offs**: lost **kampung** heritage, EIP resale limits, ageing leases, living costs, and inequality!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 490.221,
+     "end": 507.501,
+     "cap": "**Meera:** **M–B–N–E** is locked in — **Meritocracy**, **1966 Bilingualism**, **1967 NS**, **1989 EIP** — plus **1960 HDB**, **1964 Home Ownership**, and **1968 CPF**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "enquiry",
+   "title": "The 4-lens Combined Humanities enquiry",
+   "short": "4-Lens Enquiry",
+   "card": true,
+   "start": 508.401,
+   "end": 605.413,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 510.201,
+     "end": 519.972,
+     "cap": "**Mr Hall:** Challenges like **Changi Terminal 5** or an ageing city cross every subject — Combined Humanities is NOT four unrelated mini-essays!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "wheel",
+     "start": 520.252,
+     "end": 533.244,
+     "cap": "**Lens:** Spin **H–P–G–E**! **History** tests change using **NOP** (Nature, Origin, Purpose) sources; **Politics** studies governance; **Geography** maps space and environment; **Economics** weighs scarcity and **opportunity cost**!",
+     "who": "lens9"
+    },
+    {
+     "id": "classify",
+     "start": 533.524,
+     "end": 549.289,
+     "cap": "**Ledger:** Sort evidence cleanly! **1961 Bukit Ho Swee photos** = **History**; **NS** and **EIP** = **Politics**; **+25% reclamation maps** and **Four Taps** = **Geography**; **CPF**, **EDB**, and **PSA** = **Economics**!",
+     "who": "ledger"
+    },
+    {
+     "id": "weak",
+     "start": 549.569,
+     "end": 560.897,
+     "cap": "**Seal:** Spot weak titles! **\"When was HDB created?\"** and **\"What is Changi Airport and when did it open?\"** are closed trivia — while **\"Tell me everything about Singapore since 1965\"** is way too vague!",
+     "who": "seal"
+    },
+    {
+     "id": "upgrade",
+     "start": 561.177,
+     "end": 579.311,
+     "cap": "**Mr Hall:** Upgrade with **\"To what extent…\"**! Try: **\"To what extent has Changi Airport's development since 1981 balanced Singapore's economic growth with geographical land scarcity and environmental sustainability?\"** — or evaluate **HDB (1960–2000)**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "threecheck",
+     "start": 579.591,
+     "end": 586.247,
+     "cap": "**Lens:** Use the **3-Check Rule**: One, is it **debatable**? Two, is it **focused** in time and theme? Three, does it weave **3 to 4 lenses**?",
+     "who": "lens9"
+    },
+    {
+     "id": "nuance",
+     "start": 586.527,
+     "end": 595.849,
+     "cap": "**Seal:** Show **nuance**! Weigh achievements alongside live debates: **Green Plan 2030**, heritage conservation, ageing demographics, living costs, and civic space!",
+     "who": "seal"
+    },
+    {
+     "id": "meerawrap",
+     "start": 596.129,
+     "end": 604.513,
+     "cap": "**Meera:** Goodbye trivia! One sharp **\"To what extent…\"** enquiry uniting **History, Politics, Geography, and Economics** — with honest trade-offs!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 605.413,
+   "end": 697.433,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 607.213,
+     "end": 612.547,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six Singapore traps to dodge!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 612.827,
+     "end": 627.568,
+     "cap": "**Meera:** **F–R–S–M–I** (**Fall, Rendel, Self-Gov, Merger, Independence**)! **M–B–N–E** (**Meritocracy, Bilingualism, NS, EIP**)! And **H–P–G–E** (**History, Politics, Geography, Economics**)!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 627.848,
+     "end": 640.563,
+     "cap": "**Ledger:** Trap 1: never blur **1955 Rendel**, **1959** (internal — Britain kept defence and foreign affairs), **1963 Merger**, and **9 August 1965** independence!",
+     "who": "ledger"
+    },
+    {
+     "id": "t2",
+     "start": 640.843,
+     "end": 650.827,
+     "cap": "**Seal:** Trap 2: 1965 was NOT a war — and never list only politics! Include **economic friction** (**40% to 60%**) AND the **1964 riots**!",
+     "who": "seal"
+    },
+    {
+     "id": "t3",
+     "start": 651.107,
+     "end": 662.179,
+     "cap": "**Lens:** Trap 3: **zero oil or minerals**! Remember Britain's **1968 \"East of Suez\"** pullout (**~20% of GDP**) when explaining **EDB/MNCs** and **National Service**!",
+     "who": "lens9"
+    },
+    {
+     "id": "t4",
+     "start": 662.459,
+     "end": 676.005,
+     "cap": "**Ledger:** Trap 4: link **HDB** to **1961 Bukit Ho Swee**, **1964 Home Ownership**, and **1968 CPF** — and remember **EIP began in 1989**, NOT 1960!",
+     "who": "ledger"
+    },
+    {
+     "id": "t5",
+     "start": 676.285,
+     "end": 686.355,
+     "cap": "**Mr Hall:** Trap 5: never ask closed trivia (**\"When was Changi built?\"**) or write pure History — weave **Geography** and **Economics** into a **\"To what extent…\"** enquiry!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t6",
+     "start": 686.635,
+     "end": 696.533,
+     "cap": "**Meera:** Trap 6: never skip **trade-offs**! Weigh gains against lost **kampung** heritage, reclamation impacts, EIP resale limits, inequality, and ageing!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.433,
+   "end": 824.852,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.233,
+     "end": 704.055,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before the timer runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 704.335,
+     "end": 710.735,
+     "cap": "**Ledger:** Under **1959** internal self-government, which **two areas** did Britain STILL control?",
+     "who": "ledger"
+    },
+    {
+     "id": "a1",
+     "start": 715.015,
+     "end": 720.903,
+     "cap": "**Ledger:** **Defence** and **foreign affairs** — full sovereign independence came on **9 August 1965**!",
+     "who": "ledger"
+    },
+    {
+     "id": "q2",
+     "start": 721.183,
+     "end": 727.22,
+     "cap": "**Seal:** What slogan did the **PAP** champion during Merger, and what **three fault lines** broke it?",
+     "who": "seal"
+    },
+    {
+     "id": "a2",
+     "start": 731.5,
+     "end": 738.049,
+     "cap": "**Seal:** **\"Malaysian Malaysia\"** — broken by **economic friction**, **political clash**, and the **1964 racial riots**!",
+     "who": "seal"
+    },
+    {
+     "id": "q3",
+     "start": 738.329,
+     "end": 744.537,
+     "cap": "**Lens:** Which **1961** board courted **MNCs** to Jurong, and what are the **Four National Taps**?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 748.817,
+     "end": 755.281,
+     "cap": "**Lens:** The **EDB** (Economic Development Board) — and **local catchment**, **Johor imports**, **NEWater**, and **desalination**!",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 755.561,
+     "end": 764.116,
+     "cap": "**Mr Hall:** What year did **HDB EIP** begin, and how did **1968 CPF** transform public housing?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 768.396,
+     "end": 780.236,
+     "cap": "**Mr Hall:** **1989** (not 1960!) — and **1968 CPF** let citizens buy flats with savings, now housing **~80%** of resident households!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 780.516,
+     "end": 786.255,
+     "cap": "**Meera:** What is the **3-Check Rule** for a top **Combined Humanities** enquiry question?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 790.535,
+     "end": 797.873,
+     "cap": "**Meera:** Make it **debatable** (**\"To what extent…\"**), **focused** in time and theme, and weave **3–4 lenses (H–P–G–E)**!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 798.153,
+     "end": 802.164,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in Singapore and Change!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 802.444,
+     "end": 815.436,
+     "cap": "**Meera:** Rebuilt poster unveiled! **1959** vs **1965** crisp, **EDB**, **HDB**, and **1989 EIP** right, and one sharp **\"To what extent…\"** enquiry!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 815.716,
+     "end": 823.652,
+     "cap": "**Ledger:** Zero oil myths, zero 1960 quota mix-ups, and all four lenses spinning?! Stamp it right now: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 824.852
+}

@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Powder Keg of 1914",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.001,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.683,
+     "cap": "Room H4. Year 9 History Archive Studio, Singapore. Meera unveils her giant World War One corkboard.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 7.963,
+     "end": 20.549,
+     "cap": "**Meera:** Ta-da! WWI started in **1918** the day after Sarajevo! **Italy** fought for Germany, the **Entente** legally forced Britain in, Germany won **Dreadnoughts**, and Germany was solely to blame!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 20.829,
+     "end": 29.597,
+     "cap": "**Ledger:** **1918** was the END! War began in **August 1914** — **37 days** after the **28 June** Sarajevo shooting!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 29.877,
+     "end": 39.221,
+     "cap": "**Seal:** **Italy** stayed **neutral in 1914** and joined the Allies in **1915**! And the **Triple Entente** was a loose friendly understanding — NOT a binding war treaty!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 39.501,
+     "end": 49.229,
+     "cap": "**Lens:** Britain won the **Dreadnought** race **29 to 17** — and historians still debate German primary guilt (**Fritz Fischer**) versus shared miscalculation (**Christopher Clark**)!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 49.509,
+     "end": 61.776,
+     "cap": "**Mr Hall:** In June 1914, Europe was rich and interconnected — yet five weeks later, millions marched to war. Using **Ideology**, **Territory**, **Flashpoints**, and **MAIN**, let's fix Meera's board!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 62.056,
+     "end": 66.301,
+     "cap": "**FOOTNOTE FILES** — Episode 1: The Powder Keg of 1914.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "alliances",
+   "title": "Ideology, nationalism & two armed camps",
+   "short": "MAIN & Blocs",
+   "card": true,
+   "start": 68.001,
+   "end": 178.349,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 69.801,
+     "end": 81.343,
+     "cap": "**Mr Hall:** Picture six rival schools in two defence pacts. Alliances acted as **deterrents** — to stop attacks — yet every pact made rivals feel threatened: a classic **security dilemma**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "ideology",
+     "start": 81.623,
+     "end": 96.023,
+     "cap": "**Lens:** Six **Great Powers** drove **MAIN** and **ideology** (beliefs about empire). **Kaiser Wilhelm II (1888)** dismissed **Bismarck (1890)** for **Weltpolitik** (**\"place in the sun\"**), clashing with Britain's **Two-Power Standard**!",
+     "who": "lens9"
+    },
+    {
+     "id": "nation",
+     "start": 96.303,
+     "end": 109.508,
+     "cap": "**Seal:** **Nationalism** (pride and self-rule) pulled two ways: **unifying** (**Germany 1871**, **\"Greater Serbia\"**) versus **centrifugal** (empire-splitting) nationalism threatening multi-ethnic **Austria-Hungary**!",
+     "who": "seal"
+    },
+    {
+     "id": "tripleA",
+     "start": 109.788,
+     "end": 123.761,
+     "cap": "**Ledger:** **Triple Alliance (1882)**: **Germany**, **Austria-Hungary**, and **Italy** (from the **1879 Dual Alliance**). **Italy stayed neutral in 1914** via its escape clause and joined the Allies in **1915**!",
+     "who": "ledger"
+    },
+    {
+     "id": "tripleE",
+     "start": 124.041,
+     "end": 138.185,
+     "cap": "**Ledger:** **Triple Entente (1907)**: **Britain**, **France**, and **Russia** (**1894** alliance, **1904 Entente Cordiale**, **1907** pact). **Entente** means **\"friendly understanding\"** — Britain had **no automatic obligation**!",
+     "who": "ledger"
+    },
+    {
+     "id": "tripwires",
+     "start": 138.465,
+     "end": 146.977,
+     "cap": "**Seal:** Two smaller **tripwires**: **Russia** backed fellow Slavs in **Serbia**, while **Britain** guaranteed **Belgian neutrality** under the **1839 Treaty of London**.",
+     "who": "seal"
+    },
+    {
+     "id": "encircle",
+     "start": 147.257,
+     "end": 154.105,
+     "cap": "**Lens:** Wedged between **France** (west) and **Russia** (east), with **Britain** on the North Sea, Berlin feared **\"encirclement\"** (Einkreisung) and a **two-front war**!",
+     "who": "lens9"
+    },
+    {
+     "id": "ententeex",
+     "start": 154.385,
+     "end": 166.033,
+     "cap": "**Mr Hall:** The Entente settled colonial disputes in Egypt, Morocco, and Persia. Informal staff talks built moral expectation, while invading **Belgium** supplied Britain's legal trigger.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 166.313,
+     "end": 177.449,
+     "cap": "**Meera:** Locked in! **Triple Alliance** = Central Powers minus neutral **Italy (1914)**; **Triple Entente** = Allies — wired to local disputes by Serbia and Belgium!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "arms",
+   "title": "Militarism, Dreadnoughts & Schlieffen",
+   "short": "Arms & Plans",
+   "card": true,
+   "start": 178.349,
+   "end": 279.329,
+   "lines": [
+    {
+     "id": "define",
+     "start": 180.149,
+     "end": 194.272,
+     "cap": "**Mr Hall:** **Militarism** meant generals swayed monarchs, mass **conscription** (compulsory service) trained millions, defence spending **more than doubled (1890–1914)**, and war timetables overrode diplomacy.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "dreadpuz",
+     "start": 194.552,
+     "end": 205.859,
+     "cap": "**Lens:** In **1906**, Britain launched **HMS Dreadnought**, an all-big-gun battleship making older warships obsolete overnight — resetting the scoreboard to zero so Germany could race to catch up!",
+     "who": "lens9"
+    },
+    {
+     "id": "naval",
+     "start": 206.139,
+     "end": 219.6,
+     "cap": "**Ledger:** Admiral **Tirpitz's Naval Laws (1898, 1900)** fuelled the race. British crowds chanted **\"We want eight and we won't wait!\"** By **1914**, **Britain won 29 to 17** — yet trust collapsed!",
+     "who": "ledger"
+    },
+    {
+     "id": "land",
+     "start": 219.88,
+     "end": 231.613,
+     "cap": "**Seal:** On land, **Russia's** army modernisation alarmed German generals, who feared Russia would be unbeatable by **1917**. Meanwhile, France's **Plan XVII** aimed straight into Alsace-Lorraine.",
+     "who": "seal"
+    },
+    {
+     "id": "schlieffen",
+     "start": 231.893,
+     "end": 244.587,
+     "cap": "**Ledger:** To avoid a **two-front war**, General Alfred von Schlieffen's **1905 Schlieffen Plan** gambled Russia needed **6 weeks** to mobilise: sweep through **neutral Belgium** to capture **Paris**, then rush east by rail!",
+     "who": "ledger"
+    },
+    {
+     "id": "rigidity",
+     "start": 244.867,
+     "end": 258.307,
+     "cap": "**Mr Hall:** Its fatal flaw was **rigidity**. Railway timetables meant once Russia mobilised, German generals insisted on attacking France and Belgium immediately — turning an Eastern crisis into Western war!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "failed",
+     "start": 258.587,
+     "end": 267.44,
+     "cap": "**Lens:** Did the **Schlieffen Plan** succeed? No! **Belgian resistance**, **British entry**, Russian speed, and counter-attacks at the **River Marne** halted Germany into trench warfare.",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 267.72,
+     "end": 278.429,
+     "cap": "**Meera:** Score fixed: **Britain 29, Germany 17**! And Germany crossed Belgium for the **Schlieffen Plan's 6-week dash** around French border forts — not personal hatred!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "crises",
+   "title": "Territory & the Balkan powder keg",
+   "short": "Pre-1914 Crises",
+   "card": true,
+   "start": 279.329,
+   "end": 379.093,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 281.129,
+     "end": 291.113,
+     "cap": "**Mr Hall:** Between **1871 and 1913**, three territorial flashzones pushed Europe to the brink — eroding trust until nobody would back down again.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "alsace",
+     "start": 291.393,
+     "end": 303.148,
+     "cap": "**Ledger:** Zone one: **Alsace-Lorraine** — coal- and iron-rich land annexed by Germany after the **1871 Franco-Prussian War**, fuelling lasting French **revanchism** (desire for revenge).",
+     "who": "ledger"
+    },
+    {
+     "id": "morocco1",
+     "start": 303.428,
+     "end": 315.503,
+     "cap": "**Lens:** Zone two: **Moroccan Crises**! In **1905**, Kaiser Wilhelm II rode into **Tangier** to test the Entente Cordiale — yet at **Algeciras (1906)**, Britain backed France and isolated Germany!",
+     "who": "lens9"
+    },
+    {
+     "id": "morocco2",
+     "start": 315.783,
+     "end": 328.284,
+     "cap": "**Ledger:** In **1911**, after French troops entered **Fez**, Germany sent gunboat **SMS Panther** to **Agadir**. **Lloyd George's Mansion House** warning forced Germany back with just a strip of **French Congo**!",
+     "who": "ledger"
+    },
+    {
+     "id": "morback",
+     "start": 328.564,
+     "end": 339.551,
+     "cap": "**Seal:** Both Moroccan Crises **backfired**: Britain and France began secret naval talks (Channel for Britain, Mediterranean for France), while Wilhelm II swore never to retreat again!",
+     "who": "seal"
+    },
+    {
+     "id": "bosnia",
+     "start": 339.831,
+     "end": 352.972,
+     "cap": "**Ledger:** Zone three: the **Balkan \"Powder Keg\"**! In **1908**, Austria-Hungary annexed **Bosnia-Herzegovina** (over **40%** Serb). Germany forced Russia to back down — **Tsar Nicholas II** vowed never again!",
+     "who": "ledger"
+    },
+    {
+     "id": "balkans",
+     "start": 353.252,
+     "end": 365.135,
+     "cap": "**Lens:** Then in the **Balkan Wars (1912–1913)**, Serbia's Balkan League expelled Ottoman rule from nearly all of Europe, **doubling Serbia's territory** — convincing Vienna that Serbia was an existential threat!",
+     "who": "lens9"
+    },
+    {
+     "id": "separate",
+     "start": 365.415,
+     "end": 378.193,
+     "cap": "**Meera:** Two distinct crises! **1908 Bosnia**: Austria annexed Bosnia, Russia vowed never again. **1912–13 Balkan Wars**: Ottomans expelled, Serbia doubled, Vienna panicked!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "july",
+   "title": "Sarajevo & the 37-day July Crisis",
+   "short": "July Crisis",
+   "card": true,
+   "start": 379.093,
+   "end": 498.039,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 380.893,
+     "end": 395.336,
+     "cap": "**Mr Hall:** Archduke Franz Ferdinand died on **28 June 1914**, yet Britain declared war **37 days** later on **4 August**. Seven deliberate choices during the **July Crisis** turned a spark into world war.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "sarajevo",
+     "start": 395.616,
+     "end": 408.16,
+     "cap": "**Ledger:** **28 June**: **Franz Ferdinand** visited **Sarajevo** on **Vidovdan**. After a **Black Hand** bomb missed, his driver took a **wrong turn**, then stalled — 19-year-old **Gavrilo Princip** shot him and **Sophie**!",
+     "who": "ledger"
+    },
+    {
+     "id": "cheque",
+     "start": 408.44,
+     "end": 419.683,
+     "cap": "**Seal:** **5 July**: Germany's **\"blank cheque\"**! Kaiser Wilhelm II and Chancellor **Bethmann-Hollweg** promised Austria-Hungary unconditional backing — emboldening Vienna to risk Russian intervention.",
+     "who": "seal"
+    },
+    {
+     "id": "ultimatum",
+     "start": 419.963,
+     "end": 434.085,
+     "cap": "**Ledger:** **23 & 28 July**: Austria's harsh **48-hour ultimatum** gave Serbia **ten demands**. Serbia accepted **nine**, refusing Austrian police; on **28 July**, Austria declared war and shelled **Belgrade**!",
+     "who": "ledger"
+    },
+    {
+     "id": "mobilise",
+     "start": 434.365,
+     "end": 444.669,
+     "cap": "**Seal:** **30 July**: refusing to repeat 1908, **Tsar Nicholas II** ordered **full Russian mobilisation** — assembling armies along both the Austrian and German borders!",
+     "who": "seal"
+    },
+    {
+     "id": "aug13",
+     "start": 444.949,
+     "end": 456.704,
+     "cap": "**Ledger:** **1 & 3 August**: Germany's rigid **Schlieffen Plan** triggered! Berlin declared war on **Russia (1 August)** and **France (3 August)** after demanding passage through neutral Belgium.",
+     "who": "ledger"
+    },
+    {
+     "id": "belgium",
+     "start": 456.984,
+     "end": 469.315,
+     "cap": "**Lens:** **4 August**: Belgian **King Albert I** refused, so German troops invaded Belgium! Bethmann-Hollweg called the **1839 Treaty of London** a **\"scrap of paper\"** — at **11 pm**, **Britain declared war**!",
+     "who": "lens9"
+    },
+    {
+     "id": "britwhy",
+     "start": 469.595,
+     "end": 483.013,
+     "cap": "**Mr Hall:** Britain's two motives: the **1839 Treaty of London** united Cabinet and public, while Foreign Secretary **Sir Edward Grey** feared Germany controlling Belgian Channel ports **Antwerp** and **Ostend**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "sbursb",
+     "start": 483.293,
+     "end": 497.139,
+     "cap": "**Meera:** **S–B–U–R–S–B**: **S**arajevo, **B**lank cheque, **U**ltimatum, **R**ussia, **S**chlieffen, **B**elgium! War reached **Singapore** fast — German cruiser **SMS Emden** (1914) and the **Cenotaph** at Esplanade Park!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "debate",
+   "title": "Weighing causes & the blame debate",
+   "short": "Historiography",
+   "card": true,
+   "start": 498.039,
+   "end": 598.827,
+   "lines": [
+    {
+     "id": "metaphor",
+     "start": 499.839,
+     "end": 512.489,
+     "cap": "**Mr Hall:** Imagine a warehouse full of gunpowder barrels and leaking gas, then a struck match. The **match** (Sarajevo) explains **when** it exploded; the **gunpowder** (MAIN, territory, ideology) explains **why**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "interlock",
+     "start": 512.769,
+     "end": 524.609,
+     "cap": "**Seal:** Don't list **MAIN** like groceries! **Nationalism** drove **Gavrilo Princip**, **Imperialism** drove Vienna, **Alliances** pulled Russia and Germany, and **Militarism** dragged Britain via Belgium!",
+     "who": "seal"
+    },
+    {
+     "id": "linkex",
+     "start": 524.889,
+     "end": 538.18,
+     "cap": "**Mr Hall:** Chronology test: both alliances survived **1908** and **1911** peacefully. **Militarism** — Germany's rigid **Schlieffen Plan** — acted as the **accelerator** making the alliance trap inescapable!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "fischer",
+     "start": 538.46,
+     "end": 551.964,
+     "cap": "**Lens:** Now **historiography** (rival interpretations)! **Versailles Article 231 (1919)** and **Fritz Fischer (1961)** blamed Germany's push for a **preventive war** — **1912 War Council**, **blank cheque**, and **Belgium**!",
+     "who": "lens9"
+    },
+    {
+     "id": "clark",
+     "start": 552.244,
+     "end": 564.319,
+     "cap": "**Lens:** Contrast **Christopher Clark's The Sleepwalkers (2012)**: no single villain — all Great Powers gambled, **\"watchful but unseeing\"** (Black Hand, ultimatum, **30 July** Russia, France, unclear British signals)!",
+     "who": "lens9"
+    },
+    {
+     "id": "spectrum",
+     "start": 564.599,
+     "end": 579.276,
+     "cap": "**Ledger:** Top essays weigh **long-term conditions (1871–1914)**, **medium-term crises (1905–13)**, and the **short-term flashpoint (Summer 1914)** — testing both **Fischer** and **Clark** before judging!",
+     "who": "ledger"
+    },
+    {
+     "id": "peel",
+     "start": 579.556,
+     "end": 589.625,
+     "cap": "**Mr Hall:** Use **PEEL + Link** — **P**oint, **E**vidence, **E**xplain, **L**ink — with weighting words: **fundamental precondition**, **catalyst**, **accelerator**, and **immediate trigger**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerawrap",
+     "start": 589.905,
+     "end": 597.927,
+     "cap": "**Meera:** Goodbye single-villain sticker! Great history means **linking causes**, citing **dates and treaties**, and testing **Fischer** against **Clark**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 598.827,
+   "end": 682.74,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 600.627,
+     "end": 606.707,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six Year 9 exam traps to dodge!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 606.987,
+     "end": 615.883,
+     "cap": "**Meera:** **MAIN** for long-term causes! **S–B–U–R–S–B** for the July Crisis! And **PEEL + Link** to connect and weigh every paragraph!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 616.163,
+     "end": 629.88,
+     "cap": "**Seal:** Trap 1: never swap **Triple Alliance** (Germany, Austria-Hungary, Italy) and **Triple Entente** (Britain, France, Russia). **Italy stayed neutral in 1914** (Allies 1915), and Britain had **no automatic Entente duty**!",
+     "who": "seal"
+    },
+    {
+     "id": "t2",
+     "start": 630.16,
+     "end": 640.123,
+     "cap": "**Ledger:** Trap 2: never jump straight from **28 June Sarajevo** to **4 August** — always trace the **blank cheque**, **ultimatum**, **Russian mobilisation**, and **Belgium**!",
+     "who": "ledger"
+    },
+    {
+     "id": "t3",
+     "start": 640.403,
+     "end": 649.597,
+     "cap": "**Lens:** Trap 3: **Britain won** Dreadnoughts (**29 to 17**). Germany crossed Belgium for the **Schlieffen Plan's 6-week dash**, not hatred — and the plan **failed** at the Marne!",
+     "who": "lens9"
+    },
+    {
+     "id": "t4",
+     "start": 649.877,
+     "end": 659.947,
+     "cap": "**Ledger:** Trap 4: separate the **1908 Bosnian Crisis** (Austria annexes Bosnia) from the **1912–13 Balkan Wars** (Ottomans expelled, Serbia doubles)!",
+     "who": "ledger"
+    },
+    {
+     "id": "t5",
+     "start": 660.227,
+     "end": 669.955,
+     "cap": "**Mr Hall:** Trap 5: never tell a story or list M, A, I, N separately — link causes and close paragraphs with **\"Therefore, this made war more likely because…\"**",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t6",
+     "start": 670.235,
+     "end": 681.84,
+     "cap": "**Meera:** Trap 6: never claim every historian blames Germany alone — cite exact dates and leaders, and weigh **Fritz Fischer (1961)** against **Christopher Clark (2012)**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 682.74,
+   "end": 820.463,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 684.54,
+     "end": 689.361,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before the timer runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 689.641,
+     "end": 696.745,
+     "cap": "**Seal:** Name the three members of the **Triple Alliance (1882)** — and which member stayed **neutral in 1914**?",
+     "who": "seal"
+    },
+    {
+     "id": "a1",
+     "start": 701.025,
+     "end": 707.788,
+     "cap": "**Seal:** **Germany**, **Austria-Hungary**, and **Italy** — **Italy stayed neutral in 1914**, joining the Allies in **1915**!",
+     "who": "seal"
+    },
+    {
+     "id": "q2",
+     "start": 708.068,
+     "end": 717.049,
+     "cap": "**Lens:** Who won the **Dreadnought naval race** by 1914 (give the score), and why did **HMS Dreadnought (1906)** still worsen tensions?",
+     "who": "lens9"
+    },
+    {
+     "id": "a2",
+     "start": 721.329,
+     "end": 728.561,
+     "cap": "**Lens:** **Britain won 29 to 17** — yet it made older ships obsolete, resetting the race and destroying Anglo-German trust!",
+     "who": "lens9"
+    },
+    {
+     "id": "q3",
+     "start": 728.841,
+     "end": 737.097,
+     "cap": "**Ledger:** In the **Schlieffen Plan (1905)**, how many **weeks** did Germany allow to beat France, and which **neutral country** did it invade?",
+     "who": "ledger"
+    },
+    {
+     "id": "a3",
+     "start": 741.377,
+     "end": 746.412,
+     "cap": "**Ledger:** **6 weeks** — sweeping through **neutral Belgium** before turning east by rail against Russia!",
+     "who": "ledger"
+    },
+    {
+     "id": "q4",
+     "start": 746.692,
+     "end": 757.167,
+     "cap": "**Mr Hall:** What did Germany give Austria-Hungary on **5 July 1914**, and which **1839 treaty** did Germany break on **4 August**?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 761.447,
+     "end": 768.871,
+     "cap": "**Mr Hall:** The **\"blank cheque\"** (unconditional backing) — and the **1839 Treaty of London** guaranteeing Belgian neutrality!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 769.151,
+     "end": 778.751,
+     "cap": "**Meera:** How does **Fritz Fischer (1961)** disagree with **Christopher Clark's The Sleepwalkers (2012)** over blame for WWI?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 783.031,
+     "end": 792.076,
+     "cap": "**Meera:** **Fischer** blamed Germany's aggressive aims and preventive war; **Clark** argued all Great Powers shared blame by miscalculating like sleepwalkers!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 792.356,
+     "end": 800.847,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in the causes of WWI, the July Crisis, and 1914 historiography!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 801.127,
+     "end": 813.095,
+     "cap": "**Meera:** Rebuilt Room H4 board unveiled! **1914** at the top, **Italy neutral**, **Britain 29–17**, the full six-step **July Crisis**, and **Fischer versus Clark** balanced!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 813.375,
+     "end": 819.263,
+     "cap": "**Ledger:** Wait — Meera didn't write 1918 once?! Stamp that corkboard right now: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 820.463
+}

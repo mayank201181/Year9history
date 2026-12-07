@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Dominoes on the 17th Parallel",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.353,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.192,
+     "cap": "Room H4. Year 9 History Archive Studio, Singapore. Meera unveils her Vietnam War corkboard.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 7.472,
+     "end": 19.717,
+     "cap": "**Meera:** Ta-da! America suddenly invaded Vietnam in **1965** across the permanent **38th parallel**, fighting the same **Viet Minh** after two undisputed **Tonkin** battles and formal war!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 19.997,
+     "end": 32.029,
+     "cap": "**Ledger:** Freeze! **38th parallel** was Korea! **1954 Geneva** **temporarily** split Vietnam at the **17th parallel** — and 1965 capped **20 years of creeping escalation**!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 32.309,
+     "end": 41.973,
+     "cap": "**Seal:** **Viet Minh** (1941–54 vs Japan and France) is NOT **Viet Cong** (formed **December 1960** — southern guerrillas fighting Diem and America)!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 42.253,
+     "end": 52.984,
+     "cap": "**Lens:** Zero US deaths on **2 August 1964**, **4 August** almost certainly never happened, and Congress NEVER declared formal war — it passed the **Gulf of Tonkin Resolution**!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 53.264,
+     "end": 66.064,
+     "cap": "**Mr Hall:** Unlike WWI's 37-day explosion, Vietnam crept up over twenty years. Let's trace **Indochina**, **Domino Theory**, **Diem**, **Tonkin**, and **WWI versus Vietnam**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 66.344,
+     "end": 70.653,
+     "cap": "**FOOTNOTE FILES** — Episode 2: Dominoes on the 17th Parallel.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "indochina",
+   "title": "French Indochina & the 17th parallel",
+   "short": "Indochina 1945–54",
+   "card": true,
+   "start": 72.353,
+   "end": 176.832,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 74.153,
+     "end": 85.631,
+     "cap": "**Mr Hall:** On **2 September 1945**, **Ho Chi Minh** declared independence in **Hanoi**, quoting America's Declaration: **\"All men are created equal…\"** Why did America fight him?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "colony",
+     "start": 85.911,
+     "end": 102.188,
+     "cap": "**Ledger:** **Decolonisation** — winning freedom from foreign empires! France ruled **French Indochina** (**Vietnam**, **Laos**, **Cambodia**) for rice, coal, and rubber until **Japanese occupation (1940–45)** shattered European invincibility, like **1942** Singapore!",
+     "who": "ledger"
+    },
+    {
+     "id": "vietminh",
+     "start": 102.468,
+     "end": 119.215,
+     "cap": "**Seal:** In **1941**, nationalist and Communist **Ho Chi Minh** founded the **Viet Minh** — a **guerrilla** (ambush) league armed by US **OSS** against Japan! France returned in the **First Indochina War (1946–54)**, while China and the **USSR** supplied Ho.",
+     "who": "seal"
+    },
+    {
+     "id": "peasants",
+     "start": 119.495,
+     "end": 128.22,
+     "cap": "**Lens:** Peasants supported **Ho Chi Minh** for self-rule, rural reforms — cutting rents, redistributing landlords' fields, fighting famine — and military proof of success!",
+     "who": "lens9"
+    },
+    {
+     "id": "dbp",
+     "start": 128.5,
+     "end": 139.572,
+     "cap": "**Ledger:** **Dien Bien Phu (May 1954)**: General **Vo Nguyen Giap** hauled artillery by hand and bicycle up jungle ridges until **10,000 French troops surrendered on 7 May 1954**!",
+     "who": "ledger"
+    },
+    {
+     "id": "geneva",
+     "start": 139.852,
+     "end": 153.527,
+     "cap": "**Ledger:** **Geneva Accords (July 1954)**: freed **Laos** and **Cambodia**, **temporarily** split Vietnam at the **17th parallel** across a weapon-free **DMZ**, and promised **July 1956** elections!",
+     "who": "ledger"
+    },
+    {
+     "id": "nosign",
+     "start": 153.807,
+     "end": 168.036,
+     "cap": "**Mr Hall:** Communist **North Vietnam** (**Ho Chi Minh**, **Hanoi**) faced non-Communist **South Vietnam** (**Bao Dai** and **Ngo Dinh Diem**, **Saigon**). **Neither the US nor South Vietnam signed** — Washington saw Ho's **Communism**, not nationalism!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 168.316,
+     "end": 175.932,
+     "cap": "**Meera:** Locked in! **17th parallel** in **1954** — never Korea's **38th** — meant to be **temporary** until **1956**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "domino",
+   "title": "Containment & the Domino Theory",
+   "short": "Domino Theory",
+   "card": true,
+   "start": 176.832,
+   "end": 282.271,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 178.632,
+     "end": 192.456,
+     "cap": "**Mr Hall:** Vietnam lay **13,000 kilometres** from Washington with no vital US factories or oilfields. Why did **four Presidents** — Truman, Eisenhower, Kennedy, Johnson — pour billions and troops into Saigon?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "truman",
+     "start": 192.736,
+     "end": 205.173,
+     "cap": "**Seal:** The post-1945 **Cold War** pitted **Capitalist democracy** against one-party **Communism**. The **Truman Doctrine (1947)** launched **Containment** — stopping Communism spreading anywhere new!",
+     "who": "seal"
+    },
+    {
+     "id": "shocks",
+     "start": 205.453,
+     "end": 215.608,
+     "cap": "**Ledger:** Two Asian earthquakes hit: **Mao Zedong's 1949** Communist victory in China (**\"Who lost China?\"**) and the **1950–53 Korean War**!",
+     "who": "ledger"
+    },
+    {
+     "id": "funding",
+     "start": 215.888,
+     "end": 226.128,
+     "cap": "**Lens:** Seeing China arm Ho Chi Minh, Truman and **Eisenhower** reversed US anti-colonialism: by **1954**, America paid roughly **80%** of France's war costs!",
+     "who": "lens9"
+    },
+    {
+     "id": "dominoes",
+     "start": 226.408,
+     "end": 243.005,
+     "cap": "**Seal:** On **7 April 1954**, **Dwight D. Eisenhower** coined the **Domino Theory**: **\"You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly.\"** **Vietnam**, **Laos**, **Cambodia**, **Thailand**, **Burma**, **Malaya and Singapore**!",
+     "who": "seal"
+    },
+    {
+     "id": "singapore",
+     "start": 243.285,
+     "end": 261.333,
+     "cap": "**Mr Hall:** In **Singapore**, that felt real during the **Malayan Emergency (1948–60)** near rubber, tin, and **Straits of Malacca** lanes. America formed **SEATO (Sep 1954)**, sent **$1.6 billion**, and **Lee Kuan Yew** said it bought Southeast Asia time.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "reality",
+     "start": 261.613,
+     "end": 271.939,
+     "cap": "**Lens:** Yet in **1975**, while **Laos** and **Cambodia** turned Communist, **Thailand**, **Malaysia**, and **Singapore** stayed non-Communist — and Vietnam joined **ASEAN (1995)**!",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 272.219,
+     "end": 281.371,
+     "cap": "**Meera:** Locked in! **Containment**, **1949 China**, **Korea**, **80%** of France's bill, and **Domino Theory** down to **Malaya and Singapore**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "diem",
+   "title": "Diem, the Viet Cong & JFK's advisers",
+   "short": "Diem & Viet Cong",
+   "card": true,
+   "start": 282.271,
+   "end": 381.608,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 284.071,
+     "end": 298.001,
+     "cap": "**Mr Hall:** Why did democratic America back **Ngo Dinh Diem** cancelling the **July 1956** elections? US intelligence — confirmed in Eisenhower's memoirs — warned **Ho Chi Minh** would win around **80%**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "regime",
+     "start": 298.281,
+     "end": 308.521,
+     "cap": "**Lens:** Winning a rigged **1955** vote, Catholic nationalist **Diem** gave top posts to family like brother **Ngo Dinh Nhu**, returned land to wealthy landlords, and jailed tens of thousands!",
+     "who": "lens9"
+    },
+    {
+     "id": "hamlets",
+     "start": 308.801,
+     "end": 322.433,
+     "cap": "**Seal:** The **1962 Strategic Hamlets Programme** moved peasants into barbed-wire compounds to isolate guerrillas. Forcing villagers off ancestral farmland and sacred graves while officials stole aid **infuriated farmers**!",
+     "who": "seal"
+    },
+    {
+     "id": "buddhist",
+     "start": 322.713,
+     "end": 339.396,
+     "cap": "**Ledger:** **1963 Buddhist Crisis**: **70–80%** were Buddhists, yet Diem banned **Vesak** flags and raided pagodas! Monk **Thich Quang Duc's June 1963** protest shocked TV — and a US-approved **coup** (overthrow) killed Diem on **2 November 1963**, before **JFK**!",
+     "who": "ledger"
+    },
+    {
+     "id": "vietcong",
+     "start": 339.676,
+     "end": 350.407,
+     "cap": "**Seal:** Southern opponents formed the **National Liberation Front (NLF)** in **December 1960** — guerrillas called **Viet Cong** — supplied via the **Ho Chi Minh Trail** through **Laos and Cambodia**!",
+     "who": "seal"
+    },
+    {
+     "id": "advisers",
+     "start": 350.687,
+     "end": 362.783,
+     "cap": "**Ledger:** Fearing Saigon's collapse, **John F. Kennedy** surged US **'advisers'** from ~**900** under Eisenhower to over **16,000** by **November 1963**, adding **Green Berets** and helicopter pilots!",
+     "who": "ledger"
+    },
+    {
+     "id": "chaos",
+     "start": 363.063,
+     "end": 371.041,
+     "cap": "**Mr Hall:** Backing unpopular Diem fuelled the **Viet Cong** — and after his death, Saigon coups left America too committed to walk away.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "ecsb",
+     "start": 371.321,
+     "end": 380.708,
+     "cap": "**Meera:** **E–C–S–B** for Diem's downfall: **E**lections cancelled, **C**orruption, **S**trategic Hamlets, **B**uddhist Crisis — and **Viet Cong** is NOT **Viet Minh**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "tonkin",
+   "title": "Gulf of Tonkin & 1965 escalation",
+   "short": "Tonkin & 1965",
+   "card": true,
+   "start": 381.608,
+   "end": 485.127,
+   "lines": [
+    {
+     "id": "lbj",
+     "start": 383.408,
+     "end": 399.451,
+     "cap": "**Mr Hall:** By **1964**, coups rocked Saigon while Viet Cong held the countryside. President **Lyndon B. Johnson (LBJ)** faced a **November 1964** election, dreading blame for \"losing Vietnam\" like China in 1949.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "aug2",
+     "start": 399.731,
+     "end": 412.253,
+     "cap": "**Ledger:** **2 August 1964**, **Gulf of Tonkin**: North Vietnamese torpedo boats fired on intelligence destroyer **USS Maddox** — leaving **one bullet hole** and **zero US casualties**.",
+     "who": "ledger"
+    },
+    {
+     "id": "aug4",
+     "start": 412.533,
+     "end": 425.867,
+     "cap": "**Lens:** Stormy **4 August 1964**: radar on **USS Maddox** and **USS Turner Joy** reported a second attack. The captain doubted it — and declassified **NSA records** confirmed it **almost certainly never occurred**!",
+     "who": "lens9"
+    },
+    {
+     "id": "resolution",
+     "start": 426.147,
+     "end": 436.941,
+     "cap": "**Seal:** On **7 August 1964**, Congress passed the **Gulf of Tonkin Resolution** (**416–0** House, **88–2** Senate): **\"all necessary measures\"** — a legal **\"blank cheque\"**, NO formal war!",
+     "who": "seal"
+    },
+    {
+     "id": "esc1965",
+     "start": 437.221,
+     "end": 452.005,
+     "cap": "**Ledger:** After Viet Cong struck **Pleiku (February 1965)**, LBJ launched **Operation Rolling Thunder (March)** bombing the North, and landed **3,500 Marines at Da Nang (8 March)** — passing **500,000 troops by 1968**!",
+     "who": "ledger"
+    },
+    {
+     "id": "tekj",
+     "start": 452.285,
+     "end": 463.763,
+     "cap": "**Seal:** Climb **T–E–K–J**: **T**ruman (Containment), **E**isenhower (Domino Theory, 80%, ~900 advisers), **K**ennedy (16,000 advisers), **J**ohnson (Tonkin 1964, Rolling Thunder and Marines 1965)!",
+     "who": "seal"
+    },
+    {
+     "id": "warpowers",
+     "start": 464.043,
+     "end": 473.92,
+     "cap": "**Lens:** Footnote! Congress later passed the **War Powers Resolution (1973)** to curb presidential warmaking — and 4 August still warns leaders to verify intelligence.",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 474.2,
+     "end": 484.227,
+     "cap": "**Meera:** Fixed! **Zero deaths** on 2 August, **4 August disputed**, **Resolution** = blank cheque (no formal war), then **Rolling Thunder** and **Da Nang Marines**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Comparing wars: WWI vs Vietnam",
+   "short": "WWI vs Vietnam",
+   "card": true,
+   "start": 485.127,
+   "end": 585.912,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 486.927,
+     "end": 501.156,
+     "cap": "**Mr Hall:** Look at two flashpoints fifty years apart: **28 June 1914 (Sarajevo)** and **2–4 August 1964 (Tonkin)**. One murdered an heir; the other killed nobody and was disputed! Why did BOTH spark wars?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "matrix1",
+     "start": 501.436,
+     "end": 518.417,
+     "cap": "**Seal:** **I–T–F–S**! **Ideology**: 1914 **Weltpolitik** and honour versus Vietnam's **Containment & Domino Theory** against anti-colonial **Communism**. **Territory**: empires fought FOR dominance in 1914; Vietnam fought AGAINST French empire across the **17th parallel**!",
+     "who": "seal"
+    },
+    {
+     "id": "matrix2",
+     "start": 518.697,
+     "end": 533.097,
+     "cap": "**Ledger:** **Flashpoint**: **Sarajevo** plus Germany's **5 July blank cheque** mirrors **Tonkin** plus Congress's **7 August blank cheque**! Sharpest contrast — **Speed**: WWI snapped shut in **37 days**, while Vietnam crept up over **20 years**!",
+     "who": "ledger"
+    },
+    {
+     "id": "worked",
+     "start": 533.377,
+     "end": 547.479,
+     "cap": "**Lens:** Exam model! **Similarity**: both gave primed leaders a **\"blank cheque\"** pretext. **Difference**: Sarajevo was an undeniable murder exploding in **37 days**; Tonkin's second attack probably never happened, capping **20 years** of build-up!",
+     "who": "lens9"
+    },
+    {
+     "id": "essay",
+     "start": 547.759,
+     "end": 561.647,
+     "cap": "**Mr Hall:** Essay rule: structure by **theme** — Ideology, Territory, Flashpoint, Speed — NEVER half WWI then half Vietnam! Use signposts: **\"Similarly…\"**, **\"Whereas in 1914…\"**, **\"A crucial contrast lies in…\"**",
+     "who": "mr_hall"
+    },
+    {
+     "id": "weigh",
+     "start": 561.927,
+     "end": 571.996,
+     "cap": "**Seal:** Think deeper! **Cold War ideology** versus **local failures**: **Domino Theory** pulled Washington in, while **Diem's unpopularity** and **Viet Cong** strength forced deeper escalation!",
+     "who": "seal"
+    },
+    {
+     "id": "meerawrap",
+     "start": 572.276,
+     "end": 585.012,
+     "cap": "**Meera:** **I–T–F–S** makes comparing 1914 and 1965 crisp — **37 days** of rigid alliances versus **20 years** of Domino Theory meeting Vietnamese nationalism!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 585.912,
+   "end": 667.372,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 587.712,
+     "end": 593.813,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six Year 9 Vietnam exam traps!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 594.093,
+     "end": 603.053,
+     "cap": "**Meera:** **T–E–K–J** for the four presidents! **E–C–S–B** for why Diem failed! And **I–T–F–S** for WWI versus Vietnam!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 603.333,
+     "end": 612.293,
+     "cap": "**Ledger:** Trap 1: **17th parallel** (Vietnam, **1954**, **temporary** until 1956) — NEVER Korea's **38th parallel**!",
+     "who": "ledger"
+    },
+    {
+     "id": "t2",
+     "start": 612.573,
+     "end": 623.027,
+     "cap": "**Seal:** Trap 2: **Viet Minh** (1941–54 vs Japan and France) is NOT **Viet Cong / NLF** (Dec 1960+ guerrillas vs Diem and America)!",
+     "who": "seal"
+    },
+    {
+     "id": "t3",
+     "start": 623.307,
+     "end": 632.011,
+     "cap": "**Ledger:** Trap 3: NOT a sudden 1965 start! Keep **T–E–K–J** ordered over **20 years**: **Truman → Eisenhower → Kennedy → Johnson**!",
+     "who": "ledger"
+    },
+    {
+     "id": "t4",
+     "start": 632.291,
+     "end": 642.403,
+     "cap": "**Lens:** Trap 4: NO formal declaration of war in 1964! Congress passed the **Gulf of Tonkin Resolution** after zero deaths on 2 August and a **disputed 4 August**!",
+     "who": "lens9"
+    },
+    {
+     "id": "t5",
+     "start": 642.683,
+     "end": 653.691,
+     "cap": "**Mr Hall:** Trap 5: never blame ideology alone! Link **Domino Theory** and the **Malayan Emergency (1948–60)** with **Diem's E–C–S–B failures** and **Ho Chi Minh's** nationalism!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t6",
+     "start": 653.971,
+     "end": 666.472,
+     "cap": "**Meera:** Trap 6: compare WWI versus Vietnam by **theme (I–T–F–S)** — never two halves — and remember Thailand, Malaysia, and Singapore did NOT fall in **1975**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 667.372,
+   "end": 790.332,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 669.172,
+     "end": 673.993,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before the timer runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 674.273,
+     "end": 681.356,
+     "cap": "**Ledger:** Which three countries formed **French Indochina**, and which parallel split Vietnam in **1954**?",
+     "who": "ledger"
+    },
+    {
+     "id": "a1",
+     "start": 685.636,
+     "end": 692.356,
+     "cap": "**Ledger:** **Vietnam**, **Laos**, and **Cambodia** — **temporarily** split at the **17th parallel** until **1956** elections!",
+     "who": "ledger"
+    },
+    {
+     "id": "q2",
+     "start": 692.636,
+     "end": 699.1,
+     "cap": "**Seal:** Who coined the **Domino Theory (1954)**, and what **percentage** of France's war did the US fund?",
+     "who": "seal"
+    },
+    {
+     "id": "a2",
+     "start": 703.38,
+     "end": 708.863,
+     "cap": "**Seal:** **Dwight D. Eisenhower** — and ~**80%**, fearing dominoes down to **Malaya and Singapore**!",
+     "who": "seal"
+    },
+    {
+     "id": "q3",
+     "start": 709.143,
+     "end": 715.671,
+     "cap": "**Lens:** Why were **1956** elections cancelled, and how many US **'advisers'** were there by **Nov 1963**?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 719.951,
+     "end": 726.948,
+     "cap": "**Lens:** **Ho Chi Minh** would win ~**80%** — and **JFK** raised advisers from **900** to over **16,000**!",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 727.228,
+     "end": 734.737,
+     "cap": "**Mr Hall:** What did the **August 1964 Resolution** grant LBJ, and what was his **March 1965** bombing?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 739.017,
+     "end": 747.892,
+     "cap": "**Mr Hall:** **\"All necessary measures\"** (blank cheque, no formal war) — then **Operation Rolling Thunder** + **3,500 Marines at Da Nang**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 748.172,
+     "end": 754.145,
+     "cap": "**Meera:** What is the sharpest contrast between how **WWI (1914)** and **Vietnam** escalated?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 758.425,
+     "end": 765.401,
+     "cap": "**Meera:** WWI erupted in a **37-day** alliance chain; Vietnam grew through **20 years of creeping escalation**!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 765.681,
+     "end": 774.108,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in Indochina, Domino Theory, Diem, Tonkin, and WWI vs Vietnam!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 774.388,
+     "end": 783.689,
+     "cap": "**Meera:** Rebuilt Room H4 board unveiled! **20-year creep**, **17th parallel**, **Viet Minh ≠ Viet Cong**, **Tonkin Resolution**, and **I–T–F–S**!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 783.969,
+     "end": 789.132,
+     "cap": "**Ledger:** Zero 38th-parallel sticky notes?! Stamp that board right now: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 790.332
+}

@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Anti-Apartheid in South Africa",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 70.519,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.451,
+     "cap": "Room H4, Singapore. Meera unveils her board on **Anti-Apartheid in South Africa (1948–94)**.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 8.731,
+     "end": 18.075,
+     "cap": "**Meera:** Ta-da! **Mandela** always backed violence, the **ANC** led **Sharpeville**, **sanctions** alone ended apartheid, and the **TRC** copied Nuremberg!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 18.355,
+     "end": 31.56,
+     "cap": "**Ledger:** Freeze! Mandela led peaceful campaigns in the 1950s! Sobukwe's **PAC** led **Sharpeville (21 March 1960)** — police killed **69** and banned both parties before **1961** sabotage!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 31.84,
+     "end": 42.379,
+     "cap": "**Seal:** Sanctions didn't work alone! **Soweto (1976)**, **UDF (1983)**, and **COSATU (1985)** made townships ungovernable — triggering the **1985** loan freeze!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 42.659,
+     "end": 51.384,
+     "cap": "**Lens:** **F.W. de Klerk** pivoted in **1990** out of realism — and **Desmond Tutu's TRC** traded **public truth for amnesty**, not executions!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 51.664,
+     "end": 64.187,
+     "cap": "**Mr Hall:** Black South Africans were the **~70–75% majority** under a **~15–20% white minority**. Let's trace **laws**, **Sharpeville**, **Soweto**, **sanctions**, and **1994**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 64.467,
+     "end": 68.819,
+     "cap": "**FOOTNOTE FILES** — Episode 6: Anti-Apartheid in South Africa.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "apartheid",
+   "title": "The Architecture of Apartheid (1948–59)",
+   "short": "Apartheid 1948",
+   "card": true,
+   "start": 70.519,
+   "end": 171.861,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 72.319,
+     "end": 82.921,
+     "cap": "**Mr Hall:** How could a white minority under one-fifth of the population dominate a Black majority four times larger — yet depend on Black mine and factory workers?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "split",
+     "start": 83.201,
+     "end": 95.937,
+     "cap": "**Ledger:** In **May 1948**, **D.F. Malan's National Party** turned colonial segregation into **apartheid** (**\"apartness\"**): **petty apartheid** (segregated amenities) plus **grand apartheid** (land, labour, citizenship).",
+     "who": "ledger"
+    },
+    {
+     "id": "popgroup",
+     "start": 96.217,
+     "end": 109.636,
+     "cap": "**Ledger:** Two **1950** pillars: **Population Registration** classified citizens at birth (**White, Coloured, Indian/Asian, Black/Bantu**); **Group Areas** uprooted **3.5+ million** from **Sophiatown (1955)** and **District Six (1966)**.",
+     "who": "ledger"
+    },
+    {
+     "id": "passes",
+     "start": 109.916,
+     "end": 120.732,
+     "cap": "**Seal:** **1952 Pass Laws** required a **dompas** (age **16+**) policing city labour, jailing hundreds of thousands yearly — beside **Mixed Marriages**, **Immorality**, and **Suppression of Communism**.",
+     "who": "seal"
+    },
+    {
+     "id": "bantu",
+     "start": 121.012,
+     "end": 131.913,
+     "cap": "**Lens:** Under **Bantu Education (1953)**, **Hendrik Verwoerd** spent **10× more** per white pupil, asking: **\"What is the use of teaching the Bantu child mathematics when it cannot use it in practice?\"**",
+     "who": "lens9"
+    },
+    {
+     "id": "bantustans",
+     "start": 132.193,
+     "end": 146.316,
+     "cap": "**Ledger:** Pillar five — **1959 Bantustans**! Over **70%** of people got **10 homelands** (**Transkei, KwaZulu**) on just **13% of land**, keeping **87%** — cities, gold mines, votes — for **~18%** white citizens!",
+     "who": "ledger"
+    },
+    {
+     "id": "contradict",
+     "start": 146.596,
+     "end": 159.844,
+     "cap": "**Mr Hall:** Unlike US Jim Crow, apartheid was **national parliamentary law** with no higher domestic court — yet booming cities desperately needed Black workers, creating a fatal economic contradiction!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hook1",
+     "start": 160.124,
+     "end": 170.961,
+     "cap": "**Meera:** Five pillars locked with **P–G–P–B–B**: **Population Registration**, **Group Areas**, **Pass Laws**, **Bantu Education**, and **13% Bantustans**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "sharpeville",
+   "title": "Defiance, Sharpeville (1960) & Rivonia",
+   "short": "Sharpeville 1960",
+   "card": true,
+   "start": 171.861,
+   "end": 289.697,
+   "lines": [
+    {
+     "id": "peaceful",
+     "start": 173.661,
+     "end": 186.995,
+     "cap": "**Ledger:** Inspired by Gandhi, **Mandela, Oliver Tambo, and Walter Sisulu** ran the **1952 Defiance Campaign** with the Indian Congress: **8,000+** volunteers lifted ANC membership from ~**7,000** to ~**100,000**!",
+     "who": "ledger"
+    },
+    {
+     "id": "charter",
+     "start": 187.275,
+     "end": 201.12,
+     "cap": "**Lens:** At **Kliptown (1955)**, ~**3,000** delegates signed the **Freedom Charter**: **\"South Africa belongs to all who live in it, black and white.\"** **156** were acquitted of treason; **20,000 women** marched (**1956**) singing **\"You strike a woman, you strike a rock.\"**",
+     "who": "lens9"
+    },
+    {
+     "id": "turning",
+     "start": 201.4,
+     "end": 209.357,
+     "cap": "**Mr Hall:** All through the 1950s, Mandela backed non-violence. What tragedy on **21 March 1960** changed everything?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "massacre",
+     "start": 209.637,
+     "end": 223.056,
+     "cap": "**Ledger:** **Sharpeville (21 March 1960)**! **Robert Sobukwe's PAC** — NOT the ANC — held an unarmed anti-pass protest. Police fired, killing **69** and wounding ~**180**, most shot in the back.",
+     "who": "ledger"
+    },
+    {
+     "id": "aftermath",
+     "start": 223.336,
+     "end": 236.797,
+     "cap": "**Seal:** State of Emergency **banned both ANC and PAC**; global outrage triggered capital flight and **1961 Commonwealth exit**; unlike US activists, South Africans had no federal court umpire.",
+     "who": "seal"
+    },
+    {
+     "id": "mk",
+     "start": 237.077,
+     "end": 249.323,
+     "cap": "**Seal:** In **December 1961**, Mandela co-founded **Umkhonto we Sizwe (MK — \"Spear of the Nation\")** to sabotage pylons and pass offices while avoiding civilian deaths — as **Oliver Tambo** led in exile.",
+     "who": "seal"
+    },
+    {
+     "id": "rivonia",
+     "start": 249.603,
+     "end": 262.296,
+     "cap": "**Lens:** Police raided **Liliesleaf Farm** (**1963**), arresting **Sisulu, Mbeki, Kathrada, and Goldberg**. After Mandela's **\"I am Prepared to Die\"** speech at the **Rivonia Trial (1964)**, **8 leaders** got **life imprisonment**.",
+     "who": "lens9"
+    },
+    {
+     "id": "robben",
+     "start": 262.576,
+     "end": 276.421,
+     "cap": "**Mr Hall:** Mandela spent **27 years** jailed (**18** on **Robben Island**). Internal protest quieted, yet the trial backfired morally — making Mandela a global icon, with **21 March** now **Human Rights Day**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 276.701,
+     "end": 288.797,
+     "cap": "**Meera:** Locked! **PAC** led **Sharpeville (69 killed)**, both parties banned, **MK** began as sabotage (**1961**), **Tambo** led abroad, and Mandela served **27 years**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "soweto",
+   "title": "Biko, Soweto (1976) & 1980s Townships",
+   "short": "Soweto & 1980s",
+   "card": true,
+   "start": 289.697,
+   "end": 389.355,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 291.497,
+     "end": 304.169,
+     "cap": "**Mr Hall:** By 1970, apartheid looked invincible. Yet on **16 June 1976**, thousands of **Soweto teenagers** reignited the struggle! What classroom order sparked their march?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "biko",
+     "start": 304.449,
+     "end": 314.625,
+     "cap": "**Lens:** **Steve Biko** led **Black Consciousness (1969–77)**, building clinics and declaring: **\"The most potent weapon in the hands of the oppressor is the mind of the oppressed.\"** Police murdered him in **1977**.",
+     "who": "lens9"
+    },
+    {
+     "id": "soweto",
+     "start": 314.905,
+     "end": 328.708,
+     "cap": "**Ledger:** On **16 June 1976**, ~**15,000–20,000** Soweto pupils marched against **half of subjects** forced into **Afrikaans**. Police fired; **Sam Nzima's** photo of 12-year-old **Hector Pieterson** shocked the world.",
+     "who": "ledger"
+    },
+    {
+     "id": "ripple",
+     "start": 328.988,
+     "end": 340.743,
+     "cap": "**Seal:** **500–700** died nationwide; youth joined **MK** abroad, **16 June** became **Youth Day**, and outrage triggered the **1977 UN arms embargo** and **Gleneagles** boycott!",
+     "who": "seal"
+    },
+    {
+     "id": "botha",
+     "start": 341.023,
+     "end": 354.313,
+     "cap": "**Mr Hall:** **P.W. Botha's \"Total Strategy\"** paired a **1983 Tricameral Parliament** — excluding the **~75% Black majority** — with **States of Emergency (1985–90)**. It backfired!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "udf",
+     "start": 354.593,
+     "end": 366.263,
+     "cap": "**Ledger:** The **UDF (1983)** united **400+** civic groups in rent and shop boycotts — while **COSATU (1985)** unions led nationwide stay-aways and mining strikes!",
+     "who": "ledger"
+    },
+    {
+     "id": "tutu",
+     "start": 366.543,
+     "end": 375.204,
+     "cap": "**Lens:** And **Archbishop Desmond Tutu**, **1984 Nobel Peace Prize** winner, championed peaceful defiance at home and tough economic sanctions abroad!",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 375.484,
+     "end": 388.455,
+     "cap": "**Meera:** Never blur **1960 Sharpeville** (PAC passbooks) with **1976 Soweto** (pupils vs Afrikaans)! **Biko, Soweto, UDF, COSATU, and Tutu** made townships ungovernable!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "sanctions",
+   "title": "Global Boycotts & the 1980s Pincer",
+   "short": "Global Sanctions",
+   "card": true,
+   "start": 389.355,
+   "end": 470.513,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 391.155,
+     "end": 398.259,
+     "cap": "**Mr Hall:** Global pressure hit apartheid on three fronts. Never lump them together — separate **white morale** from **regime cash**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "sport",
+     "start": 398.539,
+     "end": 409.888,
+     "cap": "**Ledger:** **Sporting boycotts**: barred from the **Olympics (1964; expelled 1970)** and isolated in rugby and cricket under the **Gleneagles Agreement (1977)** — shattering white morale.",
+     "who": "ledger"
+    },
+    {
+     "id": "culture",
+     "start": 410.168,
+     "end": 419.875,
+     "cap": "**Seal:** **Cultural pressure**: musicians boycotted **Sun City (1985)**, and the **1988 Wembley Concert** for Mandela's 70th reached ~**600 million** viewers worldwide!",
+     "who": "seal"
+    },
+    {
+     "id": "money",
+     "start": 420.155,
+     "end": 435.024,
+     "cap": "**Ledger:** **Financial sanctions**: **1977 UN arms embargo**, **Chase Manhattan** refusing loans (**1985**), the **1986 US Anti-Apartheid Act** overriding Reagan's veto, and **Barclays, IBM, and GM** leaving!",
+     "who": "ledger"
+    },
+    {
+     "id": "debate",
+     "start": 435.304,
+     "end": 447.059,
+     "cap": "**Lens:** **Thatcher** and **Reagan** initially opposed strict sanctions, claiming they hurt Black workers. **Desmond Tutu** replied Black citizens already suffered daily — accepting short-term pain to push white business into talks!",
+     "who": "lens9"
+    },
+    {
+     "id": "pincer",
+     "start": 447.339,
+     "end": 459.136,
+     "cap": "**Seal:** The **1980s Pincer** was a **feedback loop**! **UDF** boycotts, **COSATU** strikes, and televised **States of Emergency** frightened foreign banks into the **1985** freeze, starving the state of cash!",
+     "who": "seal"
+    },
+    {
+     "id": "meerafix",
+     "start": 459.416,
+     "end": 469.613,
+     "cap": "**Meera:** Split locked! **Gleneagles (1977)** hit **white morale**, **1985–86 bank freezes** hit **regime cash**, and **internal resistance** triggered the banks!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "democracy",
+   "title": "Dismantling Apartheid, 1994 & the TRC",
+   "short": "1994 & the TRC",
+   "card": true,
+   "start": 470.513,
+   "end": 590.867,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 472.313,
+     "end": 485.284,
+     "cap": "**Mr Hall:** On **2 February 1990**, conservative President **F.W. de Klerk** stunned Parliament by unbanning the ANC and promising to free Mandela. Why reverse 42 years of policy?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "eucl",
+     "start": 485.564,
+     "end": 497.319,
+     "cap": "**Seal:** **E–U–C–L**! **E**conomy hit by sanctions, debt, and Angola wars; **U**ngovernable townships (white share ~**13%**); **C**old War ending (**1989 Berlin Wall**); and **L**eadership realism!",
+     "who": "seal"
+    },
+    {
+     "id": "release",
+     "start": 497.599,
+     "end": 510.42,
+     "cap": "**Ledger:** On **2 February 1990**, de Klerk unbanned the **ANC, PAC, and SACP**. On **11 February 1990**, **Mandela** walked free after **27 years**, choosing negotiation over vengeance!",
+     "who": "ledger"
+    },
+    {
+     "id": "codesa",
+     "start": 510.7,
+     "end": 526.252,
+     "cap": "**Ledger:** **CODESA (1991–93)** repealed apartheid laws, yet violence raged: **1992 Boipatong** (ANC–**IFP**) and **Chris Hani's** murder (**1993**). Mandela's TV appeal prevented civil war, sharing the **1993 Nobel Peace Prize**.",
+     "who": "ledger"
+    },
+    {
+     "id": "vote94",
+     "start": 526.532,
+     "end": 542.575,
+     "cap": "**Meera:** On **27 April 1994**, **\"one person, one vote\"** elections! The **ANC won 62.6%**; **Mandela** became President (**10 May**) in a Unity Government — later wearing a Springbok jersey at the **1995 Rugby World Cup**!",
+     "who": "meera"
+    },
+    {
+     "id": "trc1",
+     "start": 542.855,
+     "end": 553.905,
+     "cap": "**Lens:** **Desmond Tutu** chaired the **TRC (1995–98)**. Built on **restorative justice** (ubuntu), it offered **amnesty** ONLY for **full, public, truthful confessions** — NOT Nuremberg!",
+     "who": "lens9"
+    },
+    {
+     "id": "trc2",
+     "start": 554.185,
+     "end": 567.647,
+     "cap": "**Lens:** Balance: the TRC uncovered atrocities and averted civil war (studied by **30+ countries**), yet families like **Steve Biko's** felt killers escaped justice — and severe **economic inequality** lingered after 1994.",
+     "who": "lens9"
+    },
+    {
+     "id": "verdict",
+     "start": 567.927,
+     "end": 579.98,
+     "cap": "**Mr Hall:** Final verdict: never write \"Mandela alone\" or \"de Klerk alone\"! **Internal mass resistance** driving **sanctions**, plus the **1989 Cold War shift**, met extraordinary human restraint.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "timeline6",
+     "start": 580.26,
+     "end": 589.967,
+     "cap": "**Meera:** Six anchor years: **48** Apartheid → **60** Sharpeville → **64** Rivonia → **76** Soweto → **90** Mandela freed → **94** Democracy!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 590.867,
+   "end": 669.724,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 592.667,
+     "end": 597.424,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six exam traps!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 597.704,
+     "end": 609.629,
+     "cap": "**Meera:** **P–G–P–B–B** (five laws), **48 · 60 · 64 · 76 · 90 · 94** (anchor years), and **E–U–C–L** (Economy, Ungovernable, Cold War, Leadership)!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 609.909,
+     "end": 619.808,
+     "cap": "**Ledger:** Trap 1: NEVER mix up **1960 Sharpeville** (**PAC** passbooks; **69 killed**) with **1976 Soweto** (pupils vs **Afrikaans**; **Hector Pieterson**).",
+     "who": "ledger"
+    },
+    {
+     "id": "t2",
+     "start": 620.088,
+     "end": 629.795,
+     "cap": "**Seal:** Trap 2: Cite **13% land vs ~70%+ Black population** for Bantustans — and apartheid started in **May 1948**, not 1959!",
+     "who": "seal"
+    },
+    {
+     "id": "t3",
+     "start": 630.075,
+     "end": 638.139,
+     "cap": "**Lens:** Trap 3: Ditch **\"Great Man\"** essays! Credit **Biko, Tambo, Soweto youth, UDF, COSATU, and Tutu** — plus Mandela's peaceful 1950s!",
+     "who": "lens9"
+    },
+    {
+     "id": "t4",
+     "start": 638.419,
+     "end": 648.851,
+     "cap": "**Mr Hall:** Trap 4: Separate global pressures! **Gleneagles (1977)** hit **white morale**; **1985 bank freezes** hit **regime cash**, triggered by internal unrest!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t5",
+     "start": 649.131,
+     "end": 658.411,
+     "cap": "**Seal:** Trap 5: Explain **1989's Cold War end** (no Soviet arms, no Western shield) — and cite **Boipatong (1992)** and **Chris Hani (1993)**!",
+     "who": "seal"
+    },
+    {
+     "id": "t6",
+     "start": 658.691,
+     "end": 668.824,
+     "cap": "**Meera:** Trap 6: The **TRC** was NOT Nuremberg! Weigh **restorative justice** averting civil war against **amnesty anger** and lasting **economic inequality**.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 669.724,
+   "end": 809.516,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 671.524,
+     "end": 676.345,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before the timer runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 676.625,
+     "end": 682.663,
+     "cap": "**Ledger:** Name the **five pillar laws** (**P–G–P–B–B**) and the **Bantustans** land share!",
+     "who": "ledger"
+    },
+    {
+     "id": "a1",
+     "start": 686.943,
+     "end": 694.985,
+     "cap": "**Ledger:** **Population Registration**, **Group Areas**, **Pass Laws**, **Bantu Education**, and **Bantustans** — just **13%** of the land!",
+     "who": "ledger"
+    },
+    {
+     "id": "q2",
+     "start": 695.265,
+     "end": 702.625,
+     "cap": "**Seal:** Which party organised **Sharpeville (1960)**, how many died, and what wing did Mandela co-found in **1961**?",
+     "who": "seal"
+    },
+    {
+     "id": "a2",
+     "start": 706.905,
+     "end": 712.687,
+     "cap": "**Seal:** **Sobukwe's PAC**; **69** killed; **Umkhonto we Sizwe (MK — \"Spear of the Nation\")**!",
+     "who": "seal"
+    },
+    {
+     "id": "q3",
+     "start": 712.967,
+     "end": 720.369,
+     "cap": "**Lens:** What classroom decree triggered **Soweto (16 June 1976)**, and what did **Steve Biko** teach?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 724.649,
+     "end": 730.985,
+     "cap": "**Lens:** Forcing **half of high-school subjects** into **Afrikaans**! Biko taught psychological liberation, pride, and unity!",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 731.265,
+     "end": 739.948,
+     "cap": "**Mr Hall:** Contrast **Gleneagles (1977)** with **Chase Manhattan (1985)** — and link them to internal unrest!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 744.228,
+     "end": 752.228,
+     "cap": "**Mr Hall:** **Gleneagles** hit **white morale**; **Chase Manhattan** sparked a **debt crisis** — triggered by **UDF** and **COSATU** unrest!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 752.508,
+     "end": 760.081,
+     "cap": "**Meera:** When was **Mandela** freed, what is **E–U–C–L**, and how did the **TRC** differ from Nuremberg?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 764.361,
+     "end": 774.537,
+     "cap": "**Meera:** **11 February 1990** (**27 years**)! **Economy, Ungovernable, Cold War, Leadership**! The **TRC** traded **public truth for amnesty**!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 774.817,
+     "end": 783.756,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in apartheid's five pillars, Sharpeville, Soweto, sanctions, 1994, and the TRC!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 784.036,
+     "end": 798.671,
+     "cap": "**Meera:** Rebuilt Room H4 board unveiled! **P–G–P–B–B (13%)**, **PAC Sharpeville (69)**, **Soweto 76**, **1980s Pincer**, **11 Feb 1990**, and **balanced TRC**!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 798.951,
+     "end": 808.316,
+     "cap": "**Ledger:** Zero Sharpeville-Soweto mix-ups — and **Tambo, Biko, UDF, COSATU, and Tutu** credited too! Stamp that dossier: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 809.516
+}

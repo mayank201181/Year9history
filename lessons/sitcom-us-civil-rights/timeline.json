@@ -1,0 +1,591 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The US Civil Rights Movement",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.161,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.339,
+     "cap": "Room H4, Singapore. Meera unveils her draft board on the **US Civil Rights Movement (1954–68)**.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 6.619,
+     "end": 17.072,
+     "cap": "**Meera:** Ta-da! **Brown (1954)** integrated schools overnight, **Rosa Parks** was a random tired rider, **1964** gave the vote, and **Malcolm X** only wanted violence!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 17.352,
+     "end": 28.019,
+     "cap": "**Ledger:** Freeze! Ten years after **Brown**, **under 2%** of Deep South Black pupils were integrated — and **1964** ended public segregation, NOT literacy tests! That took **1965**!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 28.299,
+     "end": 37.835,
+     "cap": "**Seal:** **Rosa Parks** was a trained **NAACP** secretary, backed by **Jo Ann Robinson's WPC** — while **SNCC** and **CORE** marched far beyond **MLK Jr.** alone!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 38.115,
+     "end": 46.051,
+     "cap": "**Lens:** **Malcolm X** urged **self-defence**, evolving after his **1964 Hajj** — and racism survived **1965**, sparking **Watts (1965)** and **Detroit (1967)**!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 46.331,
+     "end": 58.213,
+     "cap": "**Mr Hall:** Nearly a century after slavery ended in **1865**, ordinary citizens challenged Jim Crow. Let's trace **courts**, **direct action**, **laws**, **Black Power**, and **1968**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 58.493,
+     "end": 62.461,
+     "cap": "**FOOTNOTE FILES** — Episode 5: The US Civil Rights Movement.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "jimcrow",
+   "title": "Jim Crow, Brown & Little Rock",
+   "short": "Courts 1896–57",
+   "card": true,
+   "start": 64.161,
+   "end": 179.416,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 65.961,
+     "end": 77.716,
+     "cap": "**Mr Hall:** A 1950 Southern state spends **4× more** per white pupil, with zero labs for the Black school. Should **NAACP** lawyers ask for bigger budgets — or attack separation itself?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "system",
+     "start": 77.996,
+     "end": 95.063,
+     "cap": "**Ledger:** From the **late 1870s**, **Jim Crow laws** enforced Southern segregation. **Plessy v. Ferguson (1896)** blessed **\"separate but equal\"** for **58 years**, while **poll taxes**, rigged **literacy tests**, and grandfather clauses bypassed the **15th Amendment** — leaving **under 10%** of Deep South Black adults registered by **1954**!",
+     "who": "ledger"
+    },
+    {
+     "id": "terror",
+     "start": 95.343,
+     "end": 106.436,
+     "cap": "**Seal:** The **KKK** and **White Citizens' Councils** used lynchings, bombings, and firings while all-white juries acquitted killers — exposed by the **1955** murder of 14-year-old **Emmett Till**.",
+     "who": "seal"
+    },
+    {
+     "id": "brown",
+     "start": 106.716,
+     "end": 121.82,
+     "cap": "**Ledger:** **NAACP** counsel **Thurgood Marshall** attacked separation directly! In **May 1954**, Chief Justice **Earl Warren's** unanimous **9–0** ruling in **Brown v. Board of Education** called segregated schools **\"inherently unequal\"** under the **14th Amendment**!",
+     "who": "ledger"
+    },
+    {
+     "id": "resist",
+     "start": 122.1,
+     "end": 133.62,
+     "cap": "**Lens:** The catch: **Brown II (1955)** set no deadline — only **\"with all deliberate speed\"**. **Massive Resistance** left **under 2%** integrated by **1964**: **de jure** law shifted, not **de facto** life!",
+     "who": "lens9"
+    },
+    {
+     "id": "littlerock",
+     "start": 133.9,
+     "end": 145.804,
+     "cap": "**Ledger:** At **Little Rock Central High (Sept 1957)**, Governor **Orval Faubus** used National Guard troops against the **Little Rock Nine**, as photos of 15-year-old **Elizabeth Eckford** shocked the world!",
+     "who": "ledger"
+    },
+    {
+     "id": "eisenhower",
+     "start": 146.084,
+     "end": 155.812,
+     "cap": "**Seal:** President **Eisenhower** sent **1,000 soldiers of the 101st Airborne Division** for two reasons: enforce federal authority over Faubus, and halt **Cold War** Soviet propaganda!",
+     "who": "seal"
+    },
+    {
+     "id": "lostyear",
+     "start": 156.092,
+     "end": 167.015,
+     "cap": "**Mr Hall:** In **1958**, Faubus closed Little Rock high schools for a **\"Lost Year\"**. Courts have no army: **Brown** supplied a legal **lever**, but grassroots protest had to make it real.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 167.295,
+     "end": 178.516,
+     "cap": "**Meera:** Locked in! **1896 Plessy** → **1954 Brown (9–0)** (Marshall became the first Black Justice in **1967**) → **1957 Little Rock Nine** — legal lever, resisted on the ground!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "directaction",
+   "title": "Montgomery, sit-ins & direct action",
+   "short": "Direct Action",
+   "card": true,
+   "start": 179.416,
+   "end": 294.308,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 181.216,
+     "end": 194.379,
+     "cap": "**Mr Hall:** Black riders were **75%** of Montgomery's bus passengers. How could they force desegregation peacefully? Withdraw their fares — **non-violent direct action**, inspired by **Gandhi's satyagraha**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "montgomery",
+     "start": 194.659,
+     "end": 212.173,
+     "cap": "**Ledger:** **1 Dec 1955**: NAACP secretary **Rosa Parks** refused her seat — building on **Claudette Colvin** and **Jo Ann Robinson's WPC**. Under **Dr. Martin Luther King Jr.** (**MIA**; **SCLC 1957**), a **300-car** pool ran the **381-day boycott** until **Browder v. Gayle (Nov 1956)**!",
+     "who": "ledger"
+    },
+    {
+     "id": "greensboro",
+     "start": 212.453,
+     "end": 226.469,
+     "cap": "**Lens:** **Greensboro Sit-Ins (Feb 1960)**: **four** North Carolina **A&T** freshmen sat at a whites-only **Woolworth's** counter, spreading to **over 55 cities in 13 states**, desegregating Woolworth's in **July** and birthing **SNCC** under **Ella Baker**!",
+     "who": "lens9"
+    },
+    {
+     "id": "freedomrides",
+     "start": 226.749,
+     "end": 239.165,
+     "cap": "**Seal:** **Freedom Rides (May 1961)**: **CORE** and **SNCC** sent integrated riders on Southern interstate buses. After an **Anniston** firebombing, **Robert F. Kennedy** sent marshals and the **ICC** enforced desegregation from **November**!",
+     "who": "seal"
+    },
+    {
+     "id": "albany",
+     "start": 239.445,
+     "end": 248.917,
+     "cap": "**Mr Hall:** Contrast **Albany (1961–62)** with **Birmingham (1963)**! Chief **Laurie Pritchett** made polite off-camera arrests in Albany, stalling protest — while Birmingham exploded live.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "birmingham",
+     "start": 249.197,
+     "end": 262.125,
+     "cap": "**Ledger:** In **Birmingham** (**\"Bombingham\"**, April–May 1963), **Bull Connor** turned **fire hoses and dogs** on **Children's Crusade** marchers — while King's **Letter from Birmingham Jail** argued protest exposed Jim Crow's hidden tension!",
+     "who": "ledger"
+    },
+    {
+     "id": "tv",
+     "start": 262.405,
+     "end": 275.141,
+     "cap": "**Lens:** Over **90%** of American homes owned a **TV** by **1963**! Evening news sparked outrage and Cold War embarrassment, pushing **JFK** in **June** to call civil rights a **\"moral issue\"** and propose a Civil Rights Bill!",
+     "who": "lens9"
+    },
+    {
+     "id": "metf",
+     "start": 275.421,
+     "end": 282.909,
+     "cap": "**Seal:** Four-stage engine **M–E–T–F**: **M**oral discipline + **E**conomic pressure + **T**elevision shock → **F**ederal intervention!",
+     "who": "seal"
+    },
+    {
+     "id": "meerafix",
+     "start": 283.189,
+     "end": 293.408,
+     "cap": "**Meera:** Credit women and youth — **Parks, Colvin, Robinson, Baker, SNCC, CORE** — alongside King, and trace **381 days** plus **M–E–T–F**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "laws",
+   "title": "March, Selma & federal laws (1964–65)",
+   "short": "Laws 1964–65",
+   "card": true,
+   "start": 294.308,
+   "end": 407.0,
+   "lines": [
+    {
+     "id": "march",
+     "start": 296.108,
+     "end": 310.209,
+     "cap": "**Ledger:** **March on Washington (28 Aug 1963)**: **A. Philip Randolph** and **Bayard Rustin** rallied ~**250,000** at the **Lincoln Memorial** for **\"Jobs and Freedom\"** — where King gave **\"I Have a Dream\"**, yet Southern **Dixiecrats** stalled the bill!",
+     "who": "ledger"
+    },
+    {
+     "id": "cra64",
+     "start": 310.489,
+     "end": 324.975,
+     "cap": "**Seal:** After JFK's murder, President **Lyndon B. Johnson (LBJ)** broke a **54-day filibuster** to sign the **Civil Rights Act (2 July 1964)**: ending **public segregation**, banning **job bias (EEOC)**, and cutting segregated school funds!",
+     "who": "seal"
+    },
+    {
+     "id": "gap",
+     "start": 325.255,
+     "end": 338.737,
+     "cap": "**Mr Hall:** Why march in **Selma** after **1964** ended **\"Whites Only\"** signs? Literacy tests stayed! Under **2%** of Selma Black adults were registered, and in **Freedom Summer (1964)** the KKK murdered **Chaney, Goodman, and Schwerner**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "selma",
+     "start": 339.017,
+     "end": 350.964,
+     "cap": "**Ledger:** In the **54-mile Selma to Montgomery** march (**March 1965**), on **\"Bloody Sunday\" (7 March)** troopers clubbed and tear-gassed ~**600** marchers — including SNCC chair **John Lewis** — on the **Edmund Pettus Bridge**!",
+     "who": "ledger"
+    },
+    {
+     "id": "vra65",
+     "start": 351.244,
+     "end": 364.023,
+     "cap": "**Seal:** TV interrupted Sunday shows! Eight days later LBJ echoed **\"We shall overcome\"**, signing the **Voting Rights Act (6 Aug 1965)** — banning **literacy tests**, sending **federal registrars**, and requiring **\"preclearance\"**!",
+     "who": "seal"
+    },
+    {
+     "id": "numbers",
+     "start": 364.303,
+     "end": 381.689,
+     "cap": "**Lens:** Over **250,000** Black voters registered in **1965**! By **1967**, registration surged in **Mississippi (6.7% → 59.8%)**, **Alabama (19.3% → 51.6%)**, and **Georgia (27.4% → 52.6%)**!",
+     "who": "lens9"
+    },
+    {
+     "id": "weigh",
+     "start": 381.969,
+     "end": 393.447,
+     "cap": "**Mr Hall:** **MLK Jr. vs LBJ**: neither succeeded alone! Grassroots courage at Birmingham and Selma created the moral crisis; LBJ's Senate skill turned urgency into federal law.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hook6465",
+     "start": 393.727,
+     "end": 406.1,
+     "cap": "**Meera:** **64 = Door** (spaces, schools, jobs), **65 = Vote Alive** (no literacy tests)! Footnote: **Shelby County v. Holder (2013)** struck down preclearance, keeping voting rights debated today!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "blackpower",
+   "title": "Malcolm X, Black Power & the Panthers",
+   "short": "Black Power",
+   "card": true,
+   "start": 407.0,
+   "end": 515.3,
+   "lines": [
+    {
+     "id": "watts",
+     "start": 408.8,
+     "end": 421.003,
+     "cap": "**Mr Hall:** Just **five days** after the **1965 Voting Rights Act**, a **six-day** uprising hit **Watts, Los Angeles** — with NO Jim Crow laws — followed by **Newark** and **Detroit (1967)**. Why?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "defacto",
+     "start": 421.283,
+     "end": 429.624,
+     "cap": "**Seal:** Southern Acts ended **de jure** law, NOT Northern **de facto** practice: chronic poverty, **twice-higher unemployment**, slums, poor schools, and routine police brutality!",
+     "who": "seal"
+    },
+    {
+     "id": "malcolm1",
+     "start": 429.904,
+     "end": 440.997,
+     "cap": "**Ledger:** **Malcolm X (1925–65)** of the **Nation of Islam** rejected integration as begging, preaching **Black pride**, self-reliance, and **self-defence \"by any means necessary\"** — calling 1963 the **\"Farce on Washington\"**.",
+     "who": "ledger"
+    },
+    {
+     "id": "malcolm2",
+     "start": 441.277,
+     "end": 455.976,
+     "cap": "**Lens:** Note his **1964 shift**! Leaving the **NOI** in **March**, he made the **Hajj** to **Mecca** in **April**, saw all races equal, founded the **Organisation of Afro-American Unity**, and welcomed multiracial alliances before his **Feb 1965** murder.",
+     "who": "lens9"
+    },
+    {
+     "id": "carmichael",
+     "start": 456.256,
+     "end": 470.507,
+     "cap": "**Ledger:** In **June 1966**, SNCC chair **Stokely Carmichael** (**Kwame Ture**) rallied crowds with **\"Black Power!\"** — independent politics and **\"Black is Beautiful\"**, symbolised by **Smith and Carlos** at the **1968 Mexico City Olympics**!",
+     "who": "ledger"
+    },
+    {
+     "id": "panthers",
+     "start": 470.787,
+     "end": 482.349,
+     "cap": "**Seal:** Founded in **Oakland (Oct 1966)** by **Huey P. Newton** and **Bobby Seale**, the **Black Panthers' Ten-Point Program** paired open-carry patrols with **\"Survival Programs\"** like **Free Breakfast for Children** and clinics.",
+     "who": "seal"
+    },
+    {
+     "id": "cointelpro",
+     "start": 482.629,
+     "end": 492.443,
+     "cap": "**Lens:** Shootouts and FBI **COINTELPRO** weakened the Panthers — while riots fuelled **white backlash** aiding Nixon's **1968 \"law and order\"** win, and SNCC lost white-donor funding.",
+     "who": "lens9"
+    },
+    {
+     "id": "flank",
+     "start": 492.723,
+     "end": 503.112,
+     "cap": "**Mr Hall:** Balanced view: Black Power lost moderate sympathy, yet tackled urban poverty, built pride, and created a **\"radical flank effect\"** pushing politicians to deal with King!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 503.392,
+     "end": 514.4,
+     "cap": "**Meera:** No stereotypes! Malcolm stood for **self-defence** and evolved in **1964** — and Panther Free Breakfast inspired the permanent **1975** federal **School Breakfast Program**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "title": "1968 verdict, sources & essay skills",
+   "short": "1968 & Skills",
+   "card": true,
+   "start": 515.3,
+   "end": 606.211,
+   "lines": [
+    {
+     "id": "converge",
+     "start": 517.1,
+     "end": 529.068,
+     "cap": "**Mr Hall:** By **1968**, King pivoted toward economic justice (**Poor People's Campaign**) and opposed Vietnam before his **4 April 1968** Memphis assassination — days before the **Fair Housing Act**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "compare",
+     "start": 529.348,
+     "end": 540.207,
+     "cap": "**Seal:** Two visions: **MLK & SCLC** built interracial Southern coalitions for 1964–65 laws; **Malcolm X & Black Power** fought urban poverty — both converging on economic justice by **1968**!",
+     "who": "seal"
+    },
+    {
+     "id": "kerner",
+     "start": 540.487,
+     "end": 549.084,
+     "cap": "**Lens:** Official source! After 1967 riots, LBJ's **Kerner Commission (1968)** warned: **\"Our nation is moving toward two societies, one black, one white—separate and unequal.\"**",
+     "who": "lens9"
+    },
+    {
+     "id": "nop",
+     "start": 549.364,
+     "end": 559.156,
+     "cap": "**Lens:** Check **NOP** — **Nature, Origin, Purpose**! A presidential inquiry reversing **Plessy** carries huge weight — unlike a Southern governor blaming **\"outside agitators\"** to deflect local blame!",
+     "who": "lens9"
+    },
+    {
+     "id": "balance",
+     "start": 559.436,
+     "end": 569.377,
+     "cap": "**Ledger:** **1968 wins**: legal Jim Crow ended (**1964**), voting enforced (**1965**), **Fair Housing Act (1968)**, more Black elected officials, a growing middle class, and **\"Black is Beautiful\"** pride!",
+     "who": "ledger"
+    },
+    {
+     "id": "limits",
+     "start": 569.657,
+     "end": 580.047,
+     "cap": "**Ledger:** **1968 limits**: Black poverty stayed ~**3× the white rate**, **\"Southern Strategy\"** backlash fought busing and housing integration, and **de facto** equality stayed incomplete!",
+     "who": "ledger"
+    },
+    {
+     "id": "chains",
+     "start": 580.327,
+     "end": 592.849,
+     "cap": "**Mr Hall:** Top essays link **causal chains** (non-violence → brutality → TV → law), add **Cold War** pressure, credit **Ella Baker** and **Fannie Lou Hamer**, and split **legal** vs **economic** gains!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerawrap",
+     "start": 593.129,
+     "end": 605.311,
+     "cap": "**Meera:** Order locked: **B–M–L–S–F–B–W–C–S–V** — **Brown, Montgomery, Little Rock, Sit-ins, Freedom Rides, Birmingham, Washington, Civil Rights Act, Selma, Voting Rights Act**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 606.211,
+   "end": 677.879,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 608.011,
+     "end": 613.429,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six Civil Rights exam traps!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 613.709,
+     "end": 625.507,
+     "cap": "**Meera:** **B–M–L–S–F–B–W–C–S–V** for order! **64 = Door, 65 = Vote Alive**! And **M–E–T–F**: **M**oral, **E**conomic, **T**elevision, **F**ederal!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 625.787,
+     "end": 635.835,
+     "cap": "**Ledger:** Trap 1: NEVER blur **1964** (spaces, schools, jobs) with **1965** (literacy tests — Mississippi **6.7% → 59.8%**).",
+     "who": "ledger"
+    },
+    {
+     "id": "t2",
+     "start": 636.115,
+     "end": 642.323,
+     "cap": "**Seal:** Trap 2: **Brown (1954)** left **under 2%** integrated by **1964** — and NEVER omit **Cold War** Soviet propaganda!",
+     "who": "seal"
+    },
+    {
+     "id": "t3",
+     "start": 642.603,
+     "end": 649.899,
+     "cap": "**Lens:** Trap 3: drop \"tired seamstress\" and **\"Great Man\"** myths — credit **Parks (NAACP)**, **Colvin**, **Robinson**, **Baker**, **Hamer**, **SNCC**, and **CORE**!",
+     "who": "lens9"
+    },
+    {
+     "id": "t4",
+     "start": 650.179,
+     "end": 657.944,
+     "cap": "**Mr Hall:** Trap 4: don't just list dates — explain **why** via **M–E–T–F**, contrasting polite **Albany** arrests with televised **Birmingham**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t5",
+     "start": 658.224,
+     "end": 666.992,
+     "cap": "**Seal:** Trap 5: never reduce **Malcolm X** or the **Panthers** to \"violence\" — cite **self-defence**, his **1964 Hajj**, **Free Breakfast**, and the **radical flank effect**!",
+     "who": "seal"
+    },
+    {
+     "id": "t6",
+     "start": 667.272,
+     "end": 676.979,
+     "cap": "**Meera:** Trap 6: equality didn't finish in **1965**! Contrast **de jure** laws with **de facto** poverty (**Watts**, **Kerner 1968**), and check source **NOP**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 677.879,
+   "end": 810.247,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 679.679,
+     "end": 684.265,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before time runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 684.545,
+     "end": 691.841,
+     "cap": "**Ledger:** Which **1896** ruling created **\"separate but equal\"**, which **1954** ruling overturned it, and who argued it?",
+     "who": "ledger"
+    },
+    {
+     "id": "a1",
+     "start": 696.121,
+     "end": 702.095,
+     "cap": "**Ledger:** **Plessy v. Ferguson (1896)**, **Brown v. Board (1954)** (9–0), argued by **Thurgood Marshall**!",
+     "who": "ledger"
+    },
+    {
+     "id": "q2",
+     "start": 702.375,
+     "end": 709.052,
+     "cap": "**Seal:** How many **days** did the **Montgomery Bus Boycott** last, what share of riders were Black, and which case ended it?",
+     "who": "seal"
+    },
+    {
+     "id": "a2",
+     "start": 713.332,
+     "end": 718.772,
+     "cap": "**Seal:** **381 days** (~**75%** of riders), backed by **Browder v. Gayle (Nov 1956)**!",
+     "who": "seal"
+    },
+    {
+     "id": "q3",
+     "start": 719.052,
+     "end": 723.724,
+     "cap": "**Lens:** Why did **Birmingham (1963)** spark JFK's Bill where **Albany (1961–62)** stalled?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 728.004,
+     "end": 735.513,
+     "cap": "**Lens:** **Bull Connor** used hoses and dogs on **national TV** (over 90% of American homes), unlike Albany's polite arrests!",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 735.793,
+     "end": 743.559,
+     "cap": "**Mr Hall:** Distinguish the **1964 Civil Rights Act** from the **1965 Voting Rights Act**, and give Mississippi's jump!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 747.839,
+     "end": 758.825,
+     "cap": "**Mr Hall:** **1964** ended public segregation and job bias; **1965** banned literacy tests — lifting Mississippi **6.7% to 59.8%**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 759.105,
+     "end": 766.316,
+     "cap": "**Meera:** Name two contrasting **Black Panther** activities and distinguish **de jure** from **de facto** segregation!",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 770.596,
+     "end": 778.34,
+     "cap": "**Meera:** Police patrols AND **Survival Programs** (Free Breakfast, clinics)! **De jure** = by law; **de facto** = in practice!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 778.62,
+     "end": 787.004,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in Jim Crow, direct action, 1964–65 laws, Black Power, and 1968!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 787.284,
+     "end": 800.959,
+     "cap": "**Meera:** Rebuilt Room H4 board unveiled! **Brown 1954**, **381-day Montgomery**, **M–E–T–F**, **64 = Door vs 65 = Vote Alive**, plus **Malcolm X & 1968 balanced**!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 801.239,
+     "end": 809.047,
+     "cap": "**Ledger:** Zero mixed-up 1964 or 1965 cards — and **Claudette Colvin** and **Ella Baker** credited! Stamp it: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 810.247
+}

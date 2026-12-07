@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Holocaust: Persecution & Memory",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.087,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.896,
+     "cap": "Room H4, Singapore. Today we study **the Holocaust** — in Hebrew, the **Shoah**, meaning catastrophe — with care and accuracy.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 8.176,
+     "end": 18.288,
+     "cap": "**Meera:** Let's audit four draft cards: instant death camps in **1933**? Did **Wannsee** start killing? Were all camps identical? Did victims never resist?",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 18.568,
+     "end": 31.347,
+     "cap": "**Ledger:** Antisemitism predated **1933** by centuries, and persecution escalated gradually. Killing began in **1941**; **January 1942 Wannsee** coordinated logistics.",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 31.627,
+     "end": 43.723,
+     "cap": "**Seal:** **Concentration camps** like **Dachau (1933)** were for terror and forced labour; **extermination camps** like **Treblinka** and **Auschwitz-Birkenau (1941–45)** were built for industrial murder.",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 44.003,
+     "end": 52.323,
+     "cap": "**Lens:** Victims resisted through **armed revolts** like the **1943 Warsaw Ghetto Uprising** and **spiritual resistance** like buried archives and diaries.",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 52.603,
+     "end": 68.965,
+     "cap": "**Mr Hall:** Between **1933 and 1945**, Nazi Germany and collaborators murdered **six million Jews**, alongside **Roma and Sinti**, disabled people, Soviet POWs, Polish civilians, political opponents, Jehovah's Witnesses, and gay men.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 69.245,
+     "end": 74.387,
+     "cap": "**FOOTNOTE FILES** — Episode 3: The Holocaust: Persecution, Resistance & Memory.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ideology",
+   "title": "Antisemitism & Nazi racial ideology",
+   "short": "Ideology",
+   "card": true,
+   "start": 76.087,
+   "end": 172.032,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 77.887,
+     "end": 90.921,
+     "cap": "**Mr Hall:** In **1933**, Jews made up **under 1%** of Germany — roughly **500,000** of **67 million**, including WWI veterans. How did Nazis turn millions against neighbours?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "religious",
+     "start": 91.201,
+     "end": 103.852,
+     "cap": "**Ledger:** **Historical antisemitism** — hatred of Jews — ran for centuries: religious hostility, land bans, expulsions, and violent **pogroms**. Under religious prejudice, conversion could alter legal status.",
+     "who": "ledger"
+    },
+    {
+     "id": "racial",
+     "start": 104.132,
+     "end": 117.657,
+     "cap": "**Seal:** The Nazis forged **racial antisemitism** from false **pseudo-scientific** biology: an **'Aryan'** master race seeking eastern **Lebensraum** (living space), calling Jews a biological 'anti-race' with **no escape** by conversion.",
+     "who": "seal"
+    },
+    {
+     "id": "scapegoat",
+     "start": 117.937,
+     "end": 129.415,
+     "cap": "**Lens:** Hitler wrote this in **Mein Kampf (1925)**, yet **1918** defeat, Versailles, **1923** hyperinflation, and the **1929 Great Depression** fuelled the false **'stab-in-the-back' myth**.",
+     "who": "lens9"
+    },
+    {
+     "id": "others",
+     "start": 129.695,
+     "end": 138.783,
+     "cap": "**Seal:** Nazi **racial hygiene** also targeted **Roma and Sinti**, people with physical or mental **disabilities**, and non-conformists as threats to national 'purity'.",
+     "who": "seal"
+    },
+    {
+     "id": "prop",
+     "start": 139.063,
+     "end": 152.012,
+     "cap": "**Ledger:** After Hitler became Chancellor (**30 January 1933**), **Joseph Goebbels's Propaganda Ministry** used **Der Stürmer**, **Der ewige Jude (1940)**, radio, Hitler Youth, and schoolbooks to dehumanise Jews.",
+     "who": "ledger"
+    },
+    {
+     "id": "source",
+     "start": 152.292,
+     "end": 162.873,
+     "cap": "**Lens:** Apply **NOP** — **Nature, Origin, Purpose**. A **1936 Nazi biology textbook** measuring skulls is false pseudo-science, yet strong evidence of youth indoctrination.",
+     "who": "lens9"
+    },
+    {
+     "id": "summary",
+     "start": 163.153,
+     "end": 171.132,
+     "cap": "**Meera:** Prejudice alone was not enough: **racial ideology**, **crisis**, and **totalitarian state power** turned hatred into law.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "escalation",
+   "title": "Step-by-step escalation (1933–1939)",
+   "short": "1933–1939",
+   "card": true,
+   "start": 172.032,
+   "end": 274.825,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 173.832,
+     "end": 185.971,
+     "cap": "**Mr Hall:** From **1933 to 1939**, the Nazis passed **over 400 laws** restricting Jewish life — testing public reaction, stripping wealth gradually, and desensitising citizens.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "april33",
+     "start": 186.251,
+     "end": 198.88,
+     "cap": "**Ledger:** On **1 April 1933**, SA guards staged a one-day **shop boycott**. On **7 April**, the **Civil Service Law** dismissed Jews and opponents from government, courts, schools, and universities.",
+     "who": "ledger"
+    },
+    {
+     "id": "nuremberg",
+     "start": 199.16,
+     "end": 210.552,
+     "cap": "**Seal:** On **15 September 1935**, the **Nuremberg Laws** stripped German Jews of citizenship — now **'subjects of the state'** — banned mixed marriage, and defined Jewishness by **grandparents' ancestry**.",
+     "who": "seal"
+    },
+    {
+     "id": "evian",
+     "start": 210.832,
+     "end": 222.779,
+     "cap": "**Lens:** Roughly **half** of German Jews emigrated by 1939, despite a **dual trap**: Nazi taxes seized savings, while at **July 1938 Évian**, **32 nations** refused higher quotas.",
+     "who": "lens9"
+    },
+    {
+     "id": "kristall",
+     "start": 223.059,
+     "end": 239.293,
+     "cap": "**Ledger:** **Kristallnacht** (**9–10 Nov 1938**) brought state-led terror while police stood aside: **1,400+ synagogues** burned, **~7,500 shops** smashed, **91+** murdered, **~30,000 men** sent to **Dachau, Buchenwald, and Sachsenhausen**.",
+     "who": "ledger"
+    },
+    {
+     "id": "aftermath",
+     "start": 239.573,
+     "end": 249.387,
+     "cap": "**Seal:** Using a Paris diplomat's shooting as pretext, the regime fined Jews **1 billion Reichsmarks** and sped up **'Aryanisation'** — forced business seizures — ending legal protection.",
+     "who": "seal"
+    },
+    {
+     "id": "kinder",
+     "start": 249.667,
+     "end": 263.384,
+     "cap": "**Mr Hall:** One humanitarian exception was the **Kindertransport (1938–39)**, bringing nearly **10,000** mostly Jewish children from Germany, Austria, and Czechoslovakia to Britain — usually without parents.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "summary",
+     "start": 263.664,
+     "end": 273.925,
+     "cap": "**Meera:** Escalation staircase: **1933** boycott and Civil Service Law → **1935** Nuremberg Laws → **July 1938** Évian → **November 1938** Kristallnacht.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "finalsolution",
+   "title": "WWII, ghettos & the 'Final Solution'",
+   "short": "1939–1945",
+   "card": true,
+   "start": 274.825,
+   "end": 401.728,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 276.625,
+     "end": 290.983,
+     "cap": "**Mr Hall:** Before 1939, policy forced Germany's **500,000** Jews to emigrate. **WWII** placed over **3 million** Polish Jews and millions in the USSR under Nazi rule, closing escape routes.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "ghettos",
+     "start": 291.263,
+     "end": 305.876,
+     "cap": "**Ledger:** After invading **Poland (1 Sept 1939)**, Nazis sealed Jews in walled **ghettos**. The **Warsaw Ghetto (Nov 1940)** packed **400,000+** people into **1.3 square miles** under starvation and typhus.",
+     "who": "ledger"
+    },
+    {
+     "id": "t4",
+     "start": 306.156,
+     "end": 317.783,
+     "cap": "**Seal:** From **1939**, **Aktion T4** secretly murdered over **250,000** disabled people, testing carbon-monoxide gas chambers and crematoria later adapted for genocide.",
+     "who": "seal"
+    },
+    {
+     "id": "einsatz",
+     "start": 318.063,
+     "end": 334.148,
+     "cap": "**Ledger:** After **Operation Barbarossa (22 June 1941)**, **Einsatzgruppen** mobile squads shot **1.5–2 million** Jews plus Soviet POWs and Roma — including **33,771** Jews in two days at **Babi Yar (Sept 1941)**.",
+     "who": "ledger"
+    },
+    {
+     "id": "wannsee",
+     "start": 334.428,
+     "end": 348.956,
+     "cap": "**Lens:** On **20 January 1942**, **Reinhard Heydrich** chaired **15 officials** at **Wannsee** (minutes by **Adolf Eichmann**). Killings — including **Chełmno** (Dec 1941) — had begun; Wannsee **coordinated** **'Final Solution'** rail logistics across Europe.",
+     "who": "lens9"
+    },
+    {
+     "id": "camps",
+     "start": 349.236,
+     "end": 365.065,
+     "cap": "**Seal:** Six **extermination camps** in Poland — **Chełmno, Bełżec, Sobibór, Treblinka**, **Majdanek**, and **Auschwitz-Birkenau** — ran industrial gas chambers. At **Auschwitz-Birkenau**, **Zyklon B** killed ~**1.1 million** (~**960,000** Jews).",
+     "who": "seal"
+    },
+    {
+     "id": "network",
+     "start": 365.345,
+     "end": 376.247,
+     "cap": "**Mr Hall:** Never blame Hitler and the SS alone — genocide relied on civil servants, railway officials, soldiers, police, industrialists, and local collaborators.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "cost",
+     "start": 376.527,
+     "end": 392.527,
+     "cap": "**Lens:** By **May 1945**, roughly **six million Jews** (two-thirds of Europe's Jewish population, including **1.5 million children**) had been murdered, alongside **Roma and Sinti**, disabled people, Soviet POWs, Poles, political prisoners, Jehovah's Witnesses, and gay men.",
+     "who": "lens9"
+    },
+    {
+     "id": "summary",
+     "start": 392.807,
+     "end": 400.828,
+     "cap": "**Meera:** Four wartime stages: **Ghettos**, **Aktion T4 & Einsatzgruppen**, **Wannsee (1942)**, and **six extermination camps**.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "resistance",
+   "title": "Choices, resistance & rescuers",
+   "short": "Resistance",
+   "card": true,
+   "start": 401.728,
+   "end": 495.732,
+   "lines": [
+    {
+     "id": "roles",
+     "start": 403.528,
+     "end": 412.275,
+     "cap": "**Mr Hall:** Historians study four overlapping roles — **P–C–B–R**: **Perpetrators**, **Collaborators**, **Bystanders**, and **Resisters and Rescuers**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "myth",
+     "start": 412.555,
+     "end": 420.875,
+     "cap": "**Lens:** Claiming victims went **'like sheep to the slaughter'** is a harmful myth — despite starvation, scarce weapons, and brutal reprisals, resistance endured.",
+     "who": "lens9"
+    },
+    {
+     "id": "armed",
+     "start": 421.155,
+     "end": 437.24,
+     "cap": "**Ledger:** **Armed resistance:** In the **Warsaw Ghetto Uprising (April–May 1943)**, ~**750** fighters under **Mordechai Anielewicz** resisted SS troops nearly a month. Revolts hit **Treblinka**, **Sobibór**, and **Auschwitz**, plus forest partisans.",
+     "who": "ledger"
+    },
+    {
+     "id": "spiritual",
+     "start": 437.52,
+     "end": 448.528,
+     "cap": "**Seal:** **Spiritual resistance** preserved truth: **Emanuel Ringelblum** founded Warsaw's **Oyneg Shabes** archive buried in milk cans; secret schools, prayers, and **Anne Frank's** diary defied erasure.",
+     "who": "seal"
+    },
+    {
+     "id": "denmark",
+     "start": 448.808,
+     "end": 461.331,
+     "cap": "**Ledger:** In **October 1943**, Danish citizens, fishermen, police, and resisters ferried ~**7,200 Jews** — over **90%** of Denmark's Jewish community — by boat to neutral Sweden.",
+     "who": "ledger"
+    },
+    {
+     "id": "rescuers",
+     "start": 461.611,
+     "end": 475.755,
+     "cap": "**Lens:** Over **28,000** rescuers from **50+** countries are **'Righteous Among the Nations'** at **Yad Vashem**: **Oskar Schindler** (~1,100–1,200), **Irena Sendler** (~2,500 children), **Raoul Wallenberg**, and **Chiune Sugihara**.",
+     "who": "lens9"
+    },
+    {
+     "id": "conditions",
+     "start": 476.035,
+     "end": 487.299,
+     "cap": "**Mr Hall:** Compare rescue conditions: **Denmark** lay beside neutral Sweden with intact institutions, whereas **occupied Poland** imposed the **death penalty on entire families**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "summary",
+     "start": 487.579,
+     "end": 494.832,
+     "cap": "**Meera:** Card four verified: armed revolts, buried **Oyneg Shabes** milk cans, and rescuers restore human agency.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "title": "Liberation, justice & memory",
+   "short": "Justice & Memory",
+   "card": true,
+   "start": 495.732,
+   "end": 585.915,
+   "lines": [
+    {
+     "id": "liberation",
+     "start": 497.532,
+     "end": 513.639,
+     "cap": "**Ledger:** Soviet forces liberated **Auschwitz-Birkenau on 27 January 1945** — the UN's **International Holocaust Remembrance Day** (2005). British and US troops liberated **Bergen-Belsen, Buchenwald, and Dachau** in **April 1945**.",
+     "who": "ledger"
+    },
+    {
+     "id": "nuremberg",
+     "start": 513.919,
+     "end": 524.628,
+     "cap": "**Seal:** At the **Nuremberg Trials (1945–46)**, an international tribunal tried **22 major Nazi leaders** for **War Crimes**, **Crimes against Peace**, and **Crimes against Humanity**.",
+     "who": "seal"
+    },
+    {
+     "id": "orders",
+     "start": 524.908,
+     "end": 535.489,
+     "cap": "**Mr Hall:** Nuremberg ruled **'just following orders' is never a valid legal defence** — shaping tribunals for Rwanda, former Yugoslavia, and the **International Criminal Court**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "genocide",
+     "start": 535.769,
+     "end": 553.369,
+     "cap": "**Lens:** **Raphael Lemkin** coined **genocide** in **1944**: intentional destruction of a national, ethnic, racial, or religious group. On **9 December 1948**, the UN adopted the **Genocide Convention** (**150+** nations), one day before the **Universal Declaration of Human Rights**.",
+     "who": "lens9"
+    },
+    {
+     "id": "signif",
+     "start": 553.649,
+     "end": 564.316,
+     "cap": "**Seal:** For **significance**, link **immediate consequences** (devastated Jewish communities, Nuremberg) with **long-term legacy**: the **1948 Genocide Convention** and human rights law.",
+     "who": "seal"
+    },
+    {
+     "id": "media",
+     "start": 564.596,
+     "end": 574.559,
+     "cap": "**Mr Hall:** Studying Nazi propaganda builds **media literacy** — spotting scapegoating, conspiracy theories, and dehumanising language before hate turns violent.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "summary",
+     "start": 574.839,
+     "end": 585.015,
+     "cap": "**Meera:** Lock in **L–N–G**: **Liberation (27 Jan 1945)**, **Nuremberg (1945–46)**, and **Genocide Convention (Dec 1948)**.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 585.915,
+   "end": 668.697,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 587.715,
+     "end": 592.493,
+     "cap": "**Mr Hall:** Room H4 recap: **three memory hooks** and **six exam traps** to avoid.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 592.773,
+     "end": 606.939,
+     "cap": "**Meera:** **B–N–K–G–E–W** (Boycott, Nuremberg, Kristallnacht, Ghettos, Einsatzgruppen, Wannsee), **P–C–B–R** (four roles), and **L–N–G** (Liberation, Nuremberg, Genocide Convention).",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 607.219,
+     "end": 618.312,
+     "cap": "**Ledger:** Trap 1: Hitler did not invent antisemitism in 1933 — centuries of prejudice became Nazi racial ideology escalating gradually to **1941–42**.",
+     "who": "ledger"
+    },
+    {
+     "id": "t2",
+     "start": 618.592,
+     "end": 628.299,
+     "cap": "**Seal:** Trap 2: separate dates — **1935 Nuremberg**, **Nov 1938 Kristallnacht**, and **Jan 1942 Wannsee** coordinating killing begun in **1941**.",
+     "who": "seal"
+    },
+    {
+     "id": "t3",
+     "start": 628.579,
+     "end": 636.493,
+     "cap": "**Lens:** Trap 3: cite the **dual emigration trap** (taxes and **1938 Évian**), and evaluate false Nazi propaganda via **NOP**.",
+     "who": "lens9"
+    },
+    {
+     "id": "t4",
+     "start": 636.773,
+     "end": 646.608,
+     "cap": "**Seal:** Trap 4: separate **concentration camps** (Dachau, **1933**) from **extermination camps** (Treblinka, Auschwitz-Birkenau, **1941–45**), driven by **WWII**.",
+     "who": "seal"
+    },
+    {
+     "id": "t5",
+     "start": 646.888,
+     "end": 658.28,
+     "cap": "**Mr Hall:** Trap 5: include other victims (**Roma and Sinti**, **Aktion T4**, Soviet POWs, political prisoners) plus civil servants, railway officials, and collaborators.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t6",
+     "start": 658.56,
+     "end": 667.797,
+     "cap": "**Meera:** Trap 6: include armed and spiritual resistance, Denmark versus Poland rescue risks, and **Nuremberg's** ruling rejecting **'following orders'**.",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 668.697,
+   "end": 793.833,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.497,
+     "end": 675.02,
+     "cap": "**Meera:** Five quick-fire checks! Say each answer out loud before the timer finishes.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 675.3,
+     "end": 681.252,
+     "cap": "**Seal:** How did Nazi **racial antisemitism** differ from earlier **religious antisemitism**?",
+     "who": "seal"
+    },
+    {
+     "id": "a1",
+     "start": 685.532,
+     "end": 694.193,
+     "cap": "**Seal:** The Nazis falsely defined Jews as an unchangeable **biological race**, so conversion offered **no escape**, enforced by totalitarian power.",
+     "who": "seal"
+    },
+    {
+     "id": "q2",
+     "start": 694.473,
+     "end": 698.697,
+     "cap": "**Ledger:** Give the exact years of the **Nuremberg Laws** and **Kristallnacht**.",
+     "who": "ledger"
+    },
+    {
+     "id": "a2",
+     "start": 702.977,
+     "end": 710.828,
+     "cap": "**Ledger:** **1935** (15 September) for the **Nuremberg Laws**, and **1938** (9–10 November) for **Kristallnacht**.",
+     "who": "ledger"
+    },
+    {
+     "id": "q3",
+     "start": 711.108,
+     "end": 716.1,
+     "cap": "**Lens:** Did **Wannsee (20 Jan 1942)** start mass murder, or what was its true role?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 720.38,
+     "end": 728.209,
+     "cap": "**Lens:** No — **Einsatzgruppen** and **Chełmno** killings began in **1941**. Wannsee **coordinated** 15 officials for deportations across Europe.",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 728.489,
+     "end": 734.996,
+     "cap": "**Mr Hall:** Name one example of **armed** and one of **spiritual resistance** in the Warsaw Ghetto.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 739.276,
+     "end": 749.879,
+     "cap": "**Mr Hall:** **Armed:** **Warsaw Ghetto Uprising (1943)** under Mordechai Anielewicz. **Spiritual:** Emanuel Ringelblum's **Oyneg Shabes** archive in milk cans.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 750.159,
+     "end": 756.836,
+     "cap": "**Meera:** Which date marks **International Holocaust Remembrance Day**, and what rule did **Nuremberg** set?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 761.116,
+     "end": 770.695,
+     "cap": "**Meera:** **27 January** (1945 liberation of Auschwitz-Birkenau), and Nuremberg ruled **'just following orders'** is never a valid defence.",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 770.975,
+     "end": 776.692,
+     "cap": "**Meera:** Thoughtful, accurate work. Head to **Practise** now to lock in every date, definition, and source skill.",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 776.972,
+     "end": 786.636,
+     "cap": "**Meera:** Room H4 archive board rebuilt: **B–N–K–G–E–W** in order, camp systems separated, resistance honoured, and **L–N–G** anchored.",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 786.916,
+     "end": 792.633,
+     "cap": "**Mr Hall:** Every date verified and every voice remembered with dignity. **Archive Verified**, Meera.",
+     "who": "mr_hall"
+    }
+   ]
+  }
+ ],
+ "total": 793.833
+}

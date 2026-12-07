@@ -1,0 +1,591 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "A Handful of Salt",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.676,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.421,
+     "cap": "Room H4, Singapore. Meera unveils her giant Indian Independence board.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 5.701,
+     "end": 18.757,
+     "cap": "**Meera:** Ta-da! **Gandhi** passively won instant freedom after **1930**, only **men** marched, the **Muslim League** wanted Partition in **1906**, and Britain spent years drawing peaceful **1947** borders!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 19.037,
+     "end": 30.131,
+     "cap": "**Ledger:** Freeze! Britain stayed **17 more years** until **August 1947** — and the **1906** Muslim League demanded **Pakistan** only in **1940 (Lahore Resolution)**!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 30.411,
+     "end": 38.773,
+     "cap": "**Seal:** **Satyagraha** meant active **non-violent civil disobedience**, NOT passive waiting — and tens of thousands of **women** marched under **Sarojini Naidu**!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 39.053,
+     "end": 48.739,
+     "cap": "**Lens:** Nor Gandhi alone! **WWII bankruptcy**, **Attlee (1945)**, and **1946 mutiny** drove Britain out — and **Radcliffe** got barely **five weeks** to draw borders!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 49.019,
+     "end": 60.517,
+     "cap": "**Mr Hall:** In **August 1947**, the world's largest colony won freedom, inspiring movements from **Ghana** to **Alabama**. Let's rebuild this board from **1919** to **Partition**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 60.797,
+     "end": 63.976,
+     "cap": "**FOOTNOTE FILES** — Episode 4: A Handful of Salt.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "raj",
+   "title": "The British Raj & Amritsar (1919)",
+   "short": "Raj & 1919",
+   "card": true,
+   "start": 65.676,
+   "end": 172.547,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 67.476,
+     "end": 78.804,
+     "cap": "**Mr Hall:** Over **1.3 million** Indians served Britain in **WWI** (~**74,000** died), hoping for self-rule. Yet by late **1919**, trust collapsed. Why?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "raj",
+     "start": 79.084,
+     "end": 92.716,
+     "cap": "**Ledger:** After **1857**, direct Crown rule — the **British Raj** — began in **1858**. As the **\"Jewel in the Crown\"**, India supplied raw cotton, tea, jute, spices, **Lancashire** cloth markets, taxes, and the **British Indian Army**!",
+     "who": "ledger"
+    },
+    {
+     "id": "parties",
+     "start": 92.996,
+     "end": 106.116,
+     "cap": "**Seal:** Two parties grew: **Indian National Congress (1885)**, later seeking complete independence (**Purna Swaraj**), and the **All-India Muslim League (1906, Dhaka)** protecting Muslim rights under **Muhammad Ali Jinnah**.",
+     "who": "seal"
+    },
+    {
+     "id": "rowlatt",
+     "start": 106.396,
+     "end": 118.684,
+     "cap": "**Ledger:** Despite **1917's Montagu Declaration**, the **1919 Act** kept real power British — and **March 1919's Rowlatt Acts** allowed **two years detention without trial** and censorship!",
+     "who": "ledger"
+    },
+    {
+     "id": "amritsar",
+     "start": 118.964,
+     "end": 133.855,
+     "cap": "**Mr Hall:** On **13 April 1919**, unarmed families gathered for **Baisakhi** inside **Jallianwala Bagh**, **Amritsar**. **Brigadier-General Reginald Dyer** blocked the exit and fired **~1,650 rounds** without warning.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "evidence",
+     "start": 134.135,
+     "end": 143.713,
+     "cap": "**Lens:** Check source bias! Britain's **Hunter Commission** counted **379 dead** and **~1,200 wounded**; **Indian Congress** estimated **over 1,000 killed**!",
+     "who": "lens9"
+    },
+    {
+     "id": "aftermath",
+     "start": 143.993,
+     "end": 152.655,
+     "cap": "**Seal:** The **House of Lords** defended Dyer and British papers fundraised for him! Poet **Rabindranath Tagore** renounced his knighthood — Britain's **\"fair play\"** claim shattered!",
+     "who": "seal"
+    },
+    {
+     "id": "chain",
+     "start": 152.935,
+     "end": 166.119,
+     "cap": "**Mr Hall:** Link the three-step chain: **WWI service (1.3M)** → **Rowlatt Acts (March 1919)** → **Amritsar (13 April 1919)** → mass resistance in **1920**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 166.399,
+     "end": 171.647,
+     "cap": "**Meera:** Locked in! Shooting at **Amritsar** — and rewarding **Dyer** — shattered British moral authority!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "satyagraha",
+   "title": "Gandhi, Satyagraha & the Salt March",
+   "short": "Salt March 1930",
+   "card": true,
+   "start": 172.547,
+   "end": 281.764,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 174.347,
+     "end": 182.688,
+     "cap": "**Mr Hall:** Britain held rifles, prisons, railways, and censorship. How could **a handful of sea salt** in **April 1930** shake an empire?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "gandhi",
+     "start": 182.968,
+     "end": 193.165,
+     "cap": "**Ledger:** After fighting discrimination in **South Africa**, **Mahatma Gandhi** returned in **1915** — turning Congress from an elite club into a mass movement of villages and women!",
+     "who": "ledger"
+    },
+    {
+     "id": "pillars",
+     "start": 193.445,
+     "end": 207.696,
+     "cap": "**Seal:** Three pillars: **Satyagraha** (**\"truth-force\"**, active civil disobedience); **Ahimsa** (non-violence — halting **1920–22** after **22 police** died at **Chauri Chaura**); and **Swadeshi** — spinning **khadi** on the **charkha** and boycotting British cloth!",
+     "who": "seal"
+    },
+    {
+     "id": "whysalt",
+     "start": 207.976,
+     "end": 220.84,
+     "cap": "**Mr Hall:** Under **Jawaharlal Nehru**, Congress declared **Purna Swaraj** (**December 1929**). Why **salt**? Vital in India's heat, taxing it united villagers, Hindus, Muslims, men, and women.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "march",
+     "start": 221.12,
+     "end": 236.437,
+     "cap": "**Ledger:** On **12 March 1930**, Gandhi left **Sabarmati Ashram** with **78 followers**, walking **240 miles (~385 km)** in **24 days** to **Dandi** (**5 April**), lifting salt on **6 April** before world press!",
+     "who": "ledger"
+    },
+    {
+     "id": "women",
+     "start": 236.717,
+     "end": 246.808,
+     "cap": "**Lens:** Millions boiled seawater and boycotted cloth — including tens of thousands of **women** led by **Sarojini Naidu** and **Kamaladevi Chattopadhyay**! Britain jailed **over 60,000**!",
+     "who": "lens9"
+    },
+    {
+     "id": "dharasana",
+     "start": 247.088,
+     "end": 259.312,
+     "cap": "**Lens:** At **Dharasana (May 1930)**, police beat unresisting marchers with steel-tipped **lathis**. **Webb Miller** wired **1,350 newspapers** — forcing **Lord Irwin** into the **1931 Gandhi–Irwin Pact**!",
+     "who": "lens9"
+    },
+    {
+     "id": "dilemma",
+     "start": 259.592,
+     "end": 270.707,
+     "cap": "**Seal:** Strategic jujitsu! A **lose–lose dilemma**: **do nothing** and authority collapses; **beat peaceful marchers** and Britain's **\"civilising\"** claim shatters — uniting **unity**, **khadi**, and **moral leverage**!",
+     "who": "seal"
+    },
+    {
+     "id": "meerafix",
+     "start": 270.987,
+     "end": 280.864,
+     "cap": "**Meera:** Active truth-force, women marching, **240 miles** in **24 days**! Yet **1930** only won talks; Britain stayed **17 more years**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "pressures",
+   "title": "Quit India, WWII & rival leaders",
+   "short": "WWII & 1942–46",
+   "card": true,
+   "start": 281.764,
+   "end": 397.147,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 283.564,
+     "end": 293.527,
+     "cap": "**Mr Hall:** If 1930 shook British rule, why did Britain leave in **1947**? Because **WWII** and rival leaders converged to break Britain's grip.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "quitindia",
+     "start": 293.807,
+     "end": 308.953,
+     "cap": "**Ledger:** In **1939**, Viceroy **Linlithgow** declared war unconsulted — though **2.5 million** Indians still fought! After **1942's Cripps Mission** failed, Gandhi launched **Quit India (8 August 1942)**, **\"Do or Die\"** (**~100,000 jailed**)!",
+     "who": "ledger"
+    },
+    {
+     "id": "unintended",
+     "start": 309.233,
+     "end": 320.711,
+     "cap": "**Seal:** **Unintended consequence!** Jailing Gandhi and **Nehru** until **1945** let **Jinnah's Muslim League** back the war and expand support for **1940's Lahore Resolution** (**Pakistan**)!",
+     "who": "seal"
+    },
+    {
+     "id": "leaders",
+     "start": 320.991,
+     "end": 336.031,
+     "cap": "**Lens:** Look beyond Gandhi! **Nehru** became India's first PM; **Jinnah** championed **Pakistan**; and **Subhas Chandra Bose** raised the **Indian National Army (INA)** with Japan — whose **1945–46 Red Fort trials** sparked nationwide fury!",
+     "who": "lens9"
+    },
+    {
+     "id": "attlee",
+     "start": 336.311,
+     "end": 351.095,
+     "cap": "**Ledger:** WWII left Britain near **bankruptcy**, owing India **~£1.3 billion** (**\"sterling balances\"**). In **July 1945**, **Clement Attlee's Labour government** replaced Churchill, backing the **NHS** and decolonisation!",
+     "who": "ledger"
+    },
+    {
+     "id": "mutiny",
+     "start": 351.375,
+     "end": 363.001,
+     "cap": "**Seal:** In **February 1946**, **20,000+** sailors launched the **Royal Indian Navy (RIN) Mutiny** in **Bombay** and **Karachi** — warning London Indian troops could no longer hold the Raj!",
+     "who": "seal"
+    },
+    {
+     "id": "swam",
+     "start": 363.281,
+     "end": 376.039,
+     "cap": "**Mr Hall:** Remember **S–W–A–M** for **1946–47**: **S**atyagraha, **W**WII debt, **A**ttlee's Labour government, and **M**ilitary unrest (**INA** trials and **RIN Mutiny**).",
+     "who": "mr_hall"
+    },
+    {
+     "id": "ww2ex",
+     "start": 376.319,
+     "end": 387.455,
+     "cap": "**Lens:** WWII shortcut: pair **£1.3 billion debt plus Attlee (1945)** with **lost army loyalty (INA trials & 1946 RIN Mutiny)**!",
+     "who": "lens9"
+    },
+    {
+     "id": "meerafix",
+     "start": 387.735,
+     "end": 396.247,
+     "cap": "**Meera:** Goodbye single-hero poster! **1947** came when Indian resistance collided with British weakness — **S–W–A–M**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "partition",
+   "title": "1947 Independence & Partition",
+   "short": "Partition 1947",
+   "card": true,
+   "start": 397.147,
+   "end": 499.513,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 398.947,
+     "end": 411.789,
+     "cap": "**Mr Hall:** Gandhi campaigned thirty years for a **united, peaceful India**. Yet on **14–15 August 1947**, India split amid terrible violence while Gandhi fasted in **Calcutta**. Why?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "deadlock",
+     "start": 412.069,
+     "end": 422.309,
+     "cap": "**Seal:** **Congress** (**Nehru** and **Gandhi**) wanted one secular united India; **Jinnah's League** feared Muslims (**~25%**) would be outvoted, demanding autonomy or **Pakistan**.",
+     "who": "seal"
+    },
+    {
+     "id": "direct",
+     "start": 422.589,
+     "end": 436.243,
+     "cap": "**Ledger:** After Britain's **1946 Cabinet Mission** failed, Jinnah called **Direct Action Day (16 August 1946)**. Riots killed **over 4,000** in **Calcutta**, spreading to **Bengal, Bihar, and Punjab**!",
+     "who": "ledger"
+    },
+    {
+     "id": "mountbatten",
+     "start": 436.523,
+     "end": 449.195,
+     "cap": "**Lens:** **Lord Mountbatten**'s **June 1947 Plan** pulled exit **10 months early** — from **June 1948** to **August 1947**! Lawyer **Sir Cyril Radcliffe**, never having visited India, got **five weeks** to slice **Punjab** and **Bengal**!",
+     "who": "lens9"
+    },
+    {
+     "id": "dates",
+     "start": 449.475,
+     "end": 463.085,
+     "cap": "**Ledger:** **Pakistan** (West & East, led by **Jinnah**) won freedom on **14 August 1947**; **India** (PM **Nehru**) on **15 August**. Mountbatten hid the **Radcliffe Line** until **17 August**, stranding millions!",
+     "who": "ledger"
+    },
+    {
+     "id": "cost",
+     "start": 463.365,
+     "end": 477.467,
+     "cap": "**Mr Hall:** **10 to 15 million** Hindus, Muslims, and Sikhs fled, and **500,000 to over 1 million** died. Gandhi fasted in Calcutta before **Nathuram Godse** assassinated him in **January 1948**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "whyviol",
+     "start": 477.747,
+     "end": 487.112,
+     "cap": "**Seal:** Two causes of violence: Mountbatten's **10-month rush** and late **five-week border** caused panic, while **1946 riots** overwhelmed **dividing police and armies**.",
+     "who": "seal"
+    },
+    {
+     "id": "cdmr",
+     "start": 487.392,
+     "end": 498.613,
+     "cap": "**Meera:** **C–D–M–R** locks in **1946–47**: **C**abinet Mission, **D**irect Action Day, **M**ountbatten Plan, **R**adcliffe Line across **Punjab and Bengal**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "title": "How far did non-violence succeed?",
+   "short": "Weighing Impact",
+   "card": true,
+   "start": 499.513,
+   "end": 593.133,
+   "lines": [
+    {
+     "id": "question",
+     "start": 501.313,
+     "end": 510.764,
+     "cap": "**Mr Hall:** Big enquiry: **how far did non-violence alone win 1947?** Never hand **100%** credit to one cause — balance both sides!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "success",
+     "start": 511.044,
+     "end": 520.665,
+     "cap": "**Seal:** **Successes:** **1920–22**, **1930**, and **1942** mobilised villagers and women, hit Lancashire cloth through **khadi**, and broke British consent!",
+     "who": "seal"
+    },
+    {
+     "id": "limits",
+     "start": 520.945,
+     "end": 535.175,
+     "cap": "**Lens:** **Limits:** non-violence did NOT force exit in **1930** or **1942**. **WWII debt**, **Attlee (1945)**, **US pressure**, and **1946 mutiny** drove **1947 timing** — and it could not stop Partition!",
+     "who": "lens9"
+    },
+    {
+     "id": "attleeq",
+     "start": 535.455,
+     "end": 544.777,
+     "cap": "**Lens:** **Attlee** later called Gandhi's impact **\"minimal\"** beside WWII and mutiny — yet historians call that incomplete, since Satyagraha had already destroyed Indian consent!",
+     "who": "lens9"
+    },
+    {
+     "id": "essay",
+     "start": 545.057,
+     "end": 556.087,
+     "cap": "**Mr Hall:** Write **\"How far…?\"** essays in **three paragraphs**: **Satyagraha's achievements**, **WWII, Attlee, Bose, RIN, and Partition**, then a **balanced judgement** linking them!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "legacy",
+     "start": 556.367,
+     "end": 570.575,
+     "cap": "**Ledger:** Global legacy: **Martin Luther King Jr.** (**1959** India visit, **Montgomery, Birmingham, Selma**), **Kwame Nkrumah** in **Ghana (1957)**, and **2 October** — the UN **International Day of Non-Violence**!",
+     "who": "ledger"
+    },
+    {
+     "id": "geopol",
+     "start": 570.855,
+     "end": 581.329,
+     "cap": "**Seal:** The **charkha** inspired India's **1947** Ashoka Chakra flag — while rushed borders shaped **India**, **Pakistan**, **Bangladesh (1971)**, and **Jammu and Kashmir**.",
+     "who": "seal"
+    },
+    {
+     "id": "meerawrap",
+     "start": 581.609,
+     "end": 592.233,
+     "cap": "**Meera:** Verdict locked! **Satyagraha** destroyed British consent, while **WWII, Attlee, and 1946 mutiny** decided **1947** — alongside Partition!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 593.133,
+   "end": 682.764,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 594.933,
+     "end": 600.288,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six exam traps to dodge!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 600.568,
+     "end": 613.901,
+     "cap": "**Meera:** **N–S–Q** (**1920, 1930, 1942**)! **S–W–A–M** for 1947 pressures! And **C–D–M–R** for **1946–47** Partition!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 614.181,
+     "end": 626.043,
+     "cap": "**Seal:** Trap 1: keep **N–S–Q** straight — **Non-Cooperation (1920–22)**, **Salt March (1930)**, **Quit India (1942)**. **Satyagraha** was active protest with thousands of **women**!",
+     "who": "seal"
+    },
+    {
+     "id": "t2",
+     "start": 626.323,
+     "end": 637.672,
+     "cap": "**Lens:** Trap 2: at **Amritsar (13 April 1919)**, contrast **379** (British) with **1,000+** (Congress) — linking **WWI**, **Rowlatt Acts**, and **Amritsar**!",
+     "who": "lens9"
+    },
+    {
+     "id": "t3",
+     "start": 637.952,
+     "end": 648.512,
+     "cap": "**Ledger:** Trap 3: on the **1930 Salt March (240 miles, 24 days)**, explain **why salt** built a **lose–lose dilemma** — Britain stayed **17 more years**!",
+     "who": "ledger"
+    },
+    {
+     "id": "t4",
+     "start": 648.792,
+     "end": 660.568,
+     "cap": "**Mr Hall:** Trap 4: skip **\"Gandhi alone\"**! Weigh **£1.3 billion WWII debt**, **Attlee (1945)**, **Bose's INA**, and the **1946 RIN Mutiny**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t5",
+     "start": 660.848,
+     "end": 670.043,
+     "cap": "**Seal:** Trap 5: the **Muslim League (1906)** demanded **Pakistan** only in **1940 (Lahore)** — and grew while Congress sat jailed after **1942**!",
+     "who": "seal"
+    },
+    {
+     "id": "t6",
+     "start": 670.323,
+     "end": 681.864,
+     "cap": "**Meera:** Trap 6: nail **Pakistan 14 August**, **India 15 August 1947**, **Mountbatten's 10-month rush**, and **Radcliffe's 5-week borders** across **Punjab and Bengal**!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 682.764,
+   "end": 813.745,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 684.564,
+     "end": 688.233,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud first.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 688.513,
+     "end": 694.7,
+     "cap": "**Lens:** Which **year** saw the **Rowlatt Acts** and **Amritsar Massacre** — and Britain's versus Congress's death tolls?",
+     "who": "lens9"
+    },
+    {
+     "id": "a1",
+     "start": 698.98,
+     "end": 706.788,
+     "cap": "**Lens:** **1919** (March & **13 April**) — **379** (Hunter Commission) versus **over 1,000** (Congress)!",
+     "who": "lens9"
+    },
+    {
+     "id": "q2",
+     "start": 707.068,
+     "end": 713.105,
+     "cap": "**Ledger:** How many **miles** and **days** was the **1930 Salt March**, and what does **Satyagraha** mean?",
+     "who": "ledger"
+    },
+    {
+     "id": "a2",
+     "start": 717.385,
+     "end": 727.135,
+     "cap": "**Ledger:** **240 miles (~385 km)** in **24 days** — **Satyagraha** means **\"truth-force\"**, active civil disobedience!",
+     "who": "ledger"
+    },
+    {
+     "id": "q3",
+     "start": 727.415,
+     "end": 732.343,
+     "cap": "**Seal:** Alongside **Satyagraha**, which **three pressures** complete **S–W–A–M**?",
+     "who": "seal"
+    },
+    {
+     "id": "a3",
+     "start": 736.623,
+     "end": 747.673,
+     "cap": "**Seal:** **WWII debt (~£1.3bn)**, **Attlee (1945)**, and **Military unrest** (**INA trials & 1946 RIN Mutiny**)!",
+     "who": "seal"
+    },
+    {
+     "id": "q4",
+     "start": 747.953,
+     "end": 754.78,
+     "cap": "**Mr Hall:** What **unintended effect** followed jailing Congress after **Quit India (1942)**?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 759.06,
+     "end": 765.887,
+     "cap": "**Mr Hall:** **Jinnah's Muslim League** organised freely until **1945**, expanding support for **Pakistan**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 766.167,
+     "end": 773.911,
+     "cap": "**Meera:** Name the dates **Pakistan** and **India** won freedom, the **two provinces** split, and Radcliffe's **weeks**!",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 778.191,
+     "end": 787.428,
+     "cap": "**Meera:** **Pakistan 14 August**, **India 15 August 1947** — splitting **Punjab and Bengal** in **five weeks** (announced **17 August**)!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 787.708,
+     "end": 794.428,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** to lock in **Satyagraha**, **WWII**, and **1947 Partition**!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 794.708,
+     "end": 806.527,
+     "cap": "**Meera:** Rebuilt Room H4 board unveiled! **1919 Amritsar**, **N–S–Q** with women, **S–W–A–M**, **C–D–M–R 1947**, and a balanced verdict!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 806.807,
+     "end": 812.545,
+     "cap": "**Ledger:** Zero 1906 Partition stickers AND zero passive myths?! Stamp it: **Archive Approved**!",
+     "who": "ledger"
+    }
+   ]
+  }
+ ],
+ "total": 813.745
+}

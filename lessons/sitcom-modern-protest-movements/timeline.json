@@ -1,0 +1,598 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Modern Protests & Source Skills",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 57.655,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.699,
+     "cap": "Room H4, Singapore. Meera unveils her board on **Modern Protests & Source Skills**.",
+     "who": "narr"
+    },
+    {
+     "id": "meera1",
+     "start": 5.979,
+     "end": 15.28,
+     "cap": "**Meera:** Easy! Hashtags beat any regime, marches alone toppled empires, biased sources go in the bin, and clashing historians mean someone lied!",
+     "who": "meera"
+    },
+    {
+     "id": "ledger1",
+     "start": 15.56,
+     "end": 24.477,
+     "cap": "**Ledger:** Freeze! Smartphones reach millions fast, yet **slacktivism** and leaderless bargaining cause a **tactical freeze** — speed won't pass laws alone!",
+     "who": "ledger"
+    },
+    {
+     "id": "seal1",
+     "start": 24.757,
+     "end": 33.611,
+     "cap": "**Seal:** Across **India**, **US Civil Rights**, and **Anti-Apartheid**, peaceful protest ALSO needed **economic leverage**, **organisation**, and **external timing**!",
+     "who": "seal"
+    },
+    {
+     "id": "lens1",
+     "start": 33.891,
+     "end": 40.696,
+     "cap": "**Lens:** Put that bin down! **Bias IS evidence**, never useless! And honest historians clash over **lenses** and **archives**, not lies!",
+     "who": "lens9"
+    },
+    {
+     "id": "hall1",
+     "start": 40.976,
+     "end": 50.789,
+     "cap": "**Mr Hall:** Five tools today: **digital protests**, **five ingredients**, **NOP source skills**, **Lord Irwin's 1930 telegram**, and **interpretations**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "title",
+     "start": 51.069,
+     "end": 55.955,
+     "cap": "**FOOTNOTE FILES** — Episode 7: Modern Protests & Historian's Source Skills.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "digital",
+   "title": "21st-century digital & youth protests",
+   "short": "Digital Protest",
+   "card": true,
+   "start": 57.655,
+   "end": 171.181,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 59.455,
+     "end": 74.004,
+     "cap": "**Mr Hall:** In **August 2018**, 15-year-old **Greta Thunberg** held **\"School strike for climate\"** outside Sweden's Parliament. Thirteen months later, **4 million+** marched across **150+ countries** — yet emissions rose. Why?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "waves1",
+     "start": 74.284,
+     "end": 88.705,
+     "cap": "**Ledger:** **Fridays for Future (2018+)** gave students voice before **UN COP** summits. **#MeToo** — founded by **Tarana Burke (2006)** — went viral in **2017**, sparking **NDA** reforms!",
+     "who": "ledger"
+    },
+    {
+     "id": "waves2",
+     "start": 88.985,
+     "end": 100.847,
+     "cap": "**Lens:** **Black Lives Matter (2013 & 2020)** surged via **citizen journalism**: smartphone video of **George Floyd's** murder sparked global rallies. **Arab Spring (2010–11)** and **Hong Kong (2014/19)** used **Telegram**, **AirDrop**, and crowd maps!",
+     "who": "lens9"
+    },
+    {
+     "id": "compare",
+     "start": 101.127,
+     "end": 116.593,
+     "cap": "**Seal:** 20th-century groups (**INC, SCLC/NAACP, ANC/UDF**) built slowly via unions and churches for lasting bargaining — risking jailed leaders. Digital networks mobilise overnight with no single leader to arrest!",
+     "who": "seal"
+    },
+    {
+     "id": "limits1",
+     "start": 116.873,
+     "end": 127.732,
+     "cap": "**Lens:** Pair every strength with its limit! Viral reach fades as algorithms shift; eyewitness video faces **misinformation and echo chambers**; **leaderless** crowds struggle to negotiate treaties!",
+     "who": "lens9"
+    },
+    {
+     "id": "limits2",
+     "start": 128.012,
+     "end": 138.828,
+     "cap": "**Ledger:** Easy sharing breeds **slacktivism** — liking a post feels active without real pressure. And states counter encrypted apps with **internet blackouts**, **facial recognition**, and **surveillance**!",
+     "who": "ledger"
+    },
+    {
+     "id": "freeze",
+     "start": 139.108,
+     "end": 151.353,
+     "cap": "**Mr Hall:** Sociologist **Zeynep Tufekci** calls this the **\"tactical freeze\"**: scaling overnight without committees, legal funds, or local branches makes pivoting hard when regimes hold firm!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "worked",
+     "start": 151.633,
+     "end": 162.129,
+     "cap": "**Seal:** Exam balance: social media excels at rapid **awareness** and video proof — yet **slacktivism**, fragile bargaining, and censorship mean new laws still need offline organisation!",
+     "who": "seal"
+    },
+    {
+     "id": "meerafix",
+     "start": 162.409,
+     "end": 170.281,
+     "cap": "**Meera:** Locked in! Hashtags spark awareness, while grassroots foundations like **Tarana Burke's 2006** work build lasting change!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "success",
+   "title": "Why do some protests succeed?",
+   "short": "5 Ingredients",
+   "card": true,
+   "start": 171.181,
+   "end": 297.849,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 172.981,
+     "end": 185.867,
+     "cap": "**Mr Hall:** **Montgomery** won in **381 days (1955–56)**; **India** took nearly **3 decades (1919–47)**; **Anti-Apartheid** lasted **46 years (1948–94)**. What shared ingredients pushed all three to victory?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "gmeot1",
+     "start": 186.147,
+     "end": 201.229,
+     "cap": "**Seal:** **Go Make Every Organisation Thrive**! **G**: focused **Goals** (Salt Tax, bus seats, Pass Laws). **M**: **Moral discipline** (**satyagraha**, sit-ins, Selma). **E**: **Economic leverage** (**khadi** cloth boycotts, **75%** bus fares, **1980s sanctions**)!",
+     "who": "seal"
+    },
+    {
+     "id": "gmeot2",
+     "start": 201.509,
+     "end": 219.216,
+     "cap": "**Ledger:** **O**: deep **Organisation** (**INC, NAACP, SNCC, ANC, UDF, COSATU** — plus **Umkhonto we Sizwe** and **Soweto 1976** after **Sharpeville 1960**). **T**: external **Timing** — **WWII** & **Attlee (1945)**, **Cold War** TV, and **1989** pushing **de Klerk**!",
+     "who": "ledger"
+    },
+    {
+     "id": "matrix1",
+     "start": 219.496,
+     "end": 231.891,
+     "cap": "**Lens:** Compare eras! **India** paired **Amritsar** and the **1930 Salt March** with cloth boycotts and **WWII** exhaustion. **US Civil Rights** paired televised **Birmingham (1963)** and **Selma (1965)** with boycotts, **LBJ**, and **Cold War** rivalry!",
+     "who": "lens9"
+    },
+    {
+     "id": "matrix2",
+     "start": 232.171,
+     "end": 245.035,
+     "cap": "**Ledger:** **Anti-Apartheid** paired **Sharpeville** and **Soweto** photos with banking sanctions, strikes, and the **1989** Cold War end. **Climate Strikes (2018+)** bring youth urgency and green divestment, yet face huge fossil-fuel reliance!",
+     "who": "ledger"
+    },
+    {
+     "id": "montvsap",
+     "start": 245.315,
+     "end": 262.168,
+     "cap": "**Mr Hall:** Why did leverage work faster in **Montgomery** than **South Africa**? Montgomery starved ONE bus firm (**~75%** of fares) while **Browder v. Gayle (1956)** overruled Alabama — apartheid controlled national courts until **1980s** bank sanctions hit!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "chenoweth",
+     "start": 262.448,
+     "end": 274.416,
+     "cap": "**Seal:** **Erica Chenoweth** studied **300+** campaigns: mass non-violent movements succeed roughly **twice as often** as violent ones via wider coalitions, state defections, and economic leverage!",
+     "who": "seal"
+    },
+    {
+     "id": "essays",
+     "start": 274.696,
+     "end": 286.6,
+     "cap": "**Mr Hall:** Organise comparative essays by **theme** (Leverage, Media, Timing), NOT country-by-country! And qualify \"success\": India suffered **Partition**; America kept **economic inequality**.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "meerafix",
+     "start": 286.88,
+     "end": 296.949,
+     "cap": "**Meera:** **Go Make Every Organisation Thrive** — **Goal, Moral discipline, Economic leverage, Organisation, Timing** — echoing into ethical consumer boycotts today!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "nop",
+   "title": "Source skills: NOP & own knowledge",
+   "short": "Source NOP",
+   "card": true,
+   "start": 297.849,
+   "end": 394.096,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 299.649,
+     "end": 313.004,
+     "cap": "**Mr Hall:** A **1963** segregationist Alabama editorial calls Birmingham marchers **\"outside troublemakers threatening public order\"**. A classmate writes: \"Biased, so useless.\" Why almost **zero** marks?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "biasevid",
+     "start": 313.284,
+     "end": 322.393,
+     "cap": "**Lens:** Because **bias IS evidence!** Unreliable for neutral Black opinion, yet **hugely useful** for showing how segregationists justified resistance to white readers!",
+     "who": "lens9"
+    },
+    {
+     "id": "formula",
+     "start": 322.673,
+     "end": 331.143,
+     "cap": "**Lens:** Use **C + NOP + OK**: **Content** (quote clues and spot **omissions**) + **Provenance (NOP)** + **Own Knowledge** → Balanced Utility Judgement!",
+     "who": "lens9"
+    },
+    {
+     "id": "nature",
+     "start": 331.423,
+     "end": 342.943,
+     "cap": "**Ledger:** **N is Nature** — **format or genre** (NOT \"natural vs man-made\"!): secret telegram, private diary, speech, cartoon, or memoir. Private formats admit doubts speeches hide!",
+     "who": "ledger"
+    },
+    {
+     "id": "origin",
+     "start": 343.223,
+     "end": 351.201,
+     "cap": "**Seal:** **O is Origin** — **who** made it, **when**, and **where**! Eyewitness or second-hand? Official, activist, or foreign press? Heat of the moment, or years later?",
+     "who": "seal"
+    },
+    {
+     "id": "purpose",
+     "start": 351.481,
+     "end": 360.719,
+     "cap": "**Lens:** **P is Purpose** — **why** it was made and for **whom** (win votes, reassure bosses, raise funds). Don't list NOP mechanically — explain **HOW** provenance shapes claims!",
+     "who": "lens9"
+    },
+    {
+     "id": "ownknow",
+     "start": 360.999,
+     "end": 370.257,
+     "cap": "**Mr Hall:** Pillar three is **Own Knowledge**: test claims against verified context to **corroborate** (back up) facts, **contradict** them, or spot exaggerations!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "relvsutil",
+     "start": 370.537,
+     "end": 382.057,
+     "cap": "**Lens:** Split **Reliability** (factual trust) from **Utility** (**useful FOR what**?). Nazi or apartheid propaganda has **low reliability** yet **high utility** for ideology — especially when **cross-referencing**!",
+     "who": "lens9"
+    },
+    {
+     "id": "modern",
+     "start": 382.337,
+     "end": 393.196,
+     "cap": "**Meera:** Fact-checking a 15-second viral clip — uploader, time, context before it started, purpose — or a photo's framing uses the exact same **NOP** skill!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "irwin",
+   "title": "Source workshop: Lord Irwin (1930)",
+   "short": "Irwin Workshop",
+   "card": true,
+   "start": 394.096,
+   "end": 482.297,
+   "lines": [
+    {
+     "id": "setup",
+     "start": 395.896,
+     "end": 406.968,
+     "cap": "**Mr Hall:** Live **C + NOP + OK** test: **How useful is Viceroy Lord Irwin's April 1930 confidential telegram for studying the Salt March's impact?**",
+     "who": "mr_hall"
+    },
+    {
+     "id": "quote",
+     "start": 407.248,
+     "end": 421.819,
+     "cap": "**Ledger:** Delhi to London, **April 1930**: **\"Gandhi's march to the sea attracts curious villagers, though our district officers expect excitement to subside once monsoon rains arrive. Arresting him prematurely would risk making him a martyr.\"**",
+     "who": "ledger"
+    },
+    {
+     "id": "content",
+     "start": 422.099,
+     "end": 430.12,
+     "cap": "**Lens:** Step 1, **Content**: confirms **\"curious villagers\"** gathered along Gandhi's route, and exposes British fear that early arrest could create a **\"martyr\"**!",
+     "who": "lens9"
+    },
+    {
+     "id": "nopnat",
+     "start": 430.4,
+     "end": 438.208,
+     "cap": "**Lens:** Step 2a, **Nature**: a **confidential telegram**, NOT public propaganda — so Irwin is far more **candid** about official fears than in a speech!",
+     "who": "lens9"
+    },
+    {
+     "id": "nopop",
+     "start": 438.488,
+     "end": 449.197,
+     "cap": "**Seal:** Step 2b, **Origin & Purpose**: Britain's top ruler **Viceroy Lord Irwin**, writing in **Delhi, April 1930** during the march to brief London and justify cautious arrests!",
+     "who": "seal"
+    },
+    {
+     "id": "ownk",
+     "start": 449.477,
+     "end": 461.04,
+     "cap": "**Ledger:** Step 3, **Own Knowledge**: Irwin miscalculated! After **Dandi (6 April 1930)**, over **60,000 Indians** were arrested nationwide and world press exposed repression!",
+     "who": "ledger"
+    },
+    {
+     "id": "verdict",
+     "start": 461.32,
+     "end": 471.496,
+     "cap": "**Mr Hall:** Step 4, **Balanced Judgement**: **highly useful** for private British fears and miscalculations, **yet limited** alone for measuring Indian protesters' determination!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "crossref",
+     "start": 471.776,
+     "end": 481.397,
+     "cap": "**Meera:** **Cross-referencing** Irwin's telegram with an Indian activist's account shows BOTH confirm big crowds, while **origin and purpose** explain why they clash!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "interpret",
+   "title": "Why historians disagree: interpretations",
+   "short": "Interpretations",
+   "card": true,
+   "start": 482.297,
+   "end": 612.293,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 484.097,
+     "end": 501.911,
+     "cap": "**Mr Hall:** Two historians explain apartheid ending in **1994**: **Historian A** credits **Mandela** and **President de Klerk's Feb 1990** speech; **Historian B** credits **township boycotts**, **COSATU** strikes, and **bank sanctions**. Zero lies — why disagree?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "primvsint",
+     "start": 502.191,
+     "end": 515.417,
+     "cap": "**Lens:** Split **Primary Source** (**Rosa Parks's 1955 record**, **1963 newsreel**, **1976 Soweto flyer**) from **Historical Interpretation** — a **later argument**: book, museum display, or **2019 Selma documentary**!",
+     "who": "lens9"
+    },
+    {
+     "id": "greatman",
+     "start": 515.697,
+     "end": 529.564,
+     "cap": "**Seal:** **\"Great Man\" (Top-Down)** history spotlights leaders (**Gandhi, MLK Jr., LBJ, Mandela, de Klerk**). Strong on strategy and talks — yet risks erasing marchers and women like **Jo Ann Robinson** and **Ella Baker**!",
+     "who": "seal"
+    },
+    {
+     "id": "grassroots",
+     "start": 529.844,
+     "end": 543.476,
+     "cap": "**Ledger:** **Grassroots (Bottom-Up)** history credits ordinary citizens — unnamed salt-boilers, **381-day** Montgomery carpoolers, **1976 Soweto** pupils! Strong on mass pressure — yet can understate national negotiators!",
+     "who": "ledger"
+    },
+    {
+     "id": "fecp1",
+     "start": 543.756,
+     "end": 556.044,
+     "cap": "**Lens:** Why honest historians disagree — **FECP**! **F is Focus** (political leaders vs social workers vs economic **GDP**). **E is Evidence** (cabinet archives vs **oral-history interviews**)!",
+     "who": "lens9"
+    },
+    {
+     "id": "fecp2",
+     "start": 556.324,
+     "end": 571.087,
+     "cap": "**Mr Hall:** **C is Context of era** — since the **1970s**, scholars recovered women's and youth voices, and **declassified files** revise old views! **P is Purpose & audience** — a hero biography differs from an academic study.",
+     "who": "mr_hall"
+    },
+    {
+     "id": "gandhiq",
+     "start": 571.367,
+     "end": 585.361,
+     "cap": "**Ledger:** Judge **Interpretation A** (**1958** biography): **\"Without Mahatma Gandhi's spiritual genius and non-violent campaigns, the British Raj would never have surrendered India in 1947.\"** How convincing?",
+     "who": "ledger"
+    },
+    {
+     "id": "gandhitest",
+     "start": 585.641,
+     "end": 601.961,
+     "cap": "**Seal:** **Support**: Gandhi built a mass **INC** via the **1930 Salt March** and cloth boycotts. **Challenge**: leaves out **WWII** bankruptcy, **Clement Attlee (1945)**, **Nehru, Jinnah, Bose**, and ordinary Indians → **Partially convincing!**",
+     "who": "seal"
+    },
+    {
+     "id": "meerafix",
+     "start": 602.241,
+     "end": 611.393,
+     "cap": "**Meera:** Never dismiss a historian as \"not there\" or just \"biased\" — explain **FECP**, weigh BOTH layers with facts, and reach a balanced verdict!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 612.293,
+   "end": 692.26,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 614.093,
+     "end": 619.512,
+     "cap": "**Mr Hall:** Final bell in Room H4 — three memory hooks and six exam traps to dodge!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "hooks",
+     "start": 619.792,
+     "end": 631.909,
+     "cap": "**Meera:** **Go Make Every Organisation Thrive** for protest success! **C + NOP + OK** for source skills! And **FECP** — **Focus, Evidence, Context, Purpose** — for interpretations!",
+     "who": "meera"
+    },
+    {
+     "id": "t1",
+     "start": 632.189,
+     "end": 638.76,
+     "cap": "**Lens:** Trap 1: NEVER write **\"biased so useless\"**! Bias IS evidence — split **reliability** from **utility** (**useful FOR what**?).",
+     "who": "lens9"
+    },
+    {
+     "id": "t2",
+     "start": 639.04,
+     "end": 648.747,
+     "cap": "**Ledger:** Trap 2: **Nature** means **format/genre** (diary, telegram, speech) — NOT \"natural vs man-made\"! Link provenance to content and add **Own Knowledge**!",
+     "who": "ledger"
+    },
+    {
+     "id": "t3",
+     "start": 649.027,
+     "end": 659.907,
+     "cap": "**Seal:** Trap 3: don't say hashtags guarantee wins — name **Fridays for Future**, **#MeToo**, **BLM (2020)**, and **Hong Kong**, balancing speed against **slacktivism** and **tactical freeze**!",
+     "who": "seal"
+    },
+    {
+     "id": "t4",
+     "start": 660.187,
+     "end": 671.152,
+     "cap": "**Mr Hall:** Trap 4: NEVER write comparative essays country-by-country! Organise by **theme** (Leverage, Media, Timing), since non-violence needed **economic pressure** and **timing**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "t5",
+     "start": 671.432,
+     "end": 680.221,
+     "cap": "**Lens:** Trap 5: NEVER attack an **interpretation** for \"not being there\", and never assume primary sources beat later histories — historians use wider archives!",
+     "who": "lens9"
+    },
+    {
+     "id": "t6",
+     "start": 680.501,
+     "end": 691.36,
+     "cap": "**Meera:** Trap 6: historians don't clash because \"one lied\" — explain **FECP**, and NEVER agree **100%** with **\"Great Man\"** history without grassroots counter-evidence!",
+     "who": "meera"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 692.26,
+   "end": 828.34,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 694.06,
+     "end": 698.881,
+     "cap": "**Meera:** Five quick-fire questions! Say each answer out loud before the timer runs out.",
+     "who": "meera"
+    },
+    {
+     "id": "q1",
+     "start": 699.161,
+     "end": 705.049,
+     "cap": "**Ledger:** What is low-effort online sharing called — and who founded **Me Too** in **2006**?",
+     "who": "ledger"
+    },
+    {
+     "id": "a1",
+     "start": 709.329,
+     "end": 715.537,
+     "cap": "**Ledger:** **Slacktivism** (or clicktivism) — and activist **Tarana Burke** founded **Me Too** in **2006**!",
+     "who": "ledger"
+    },
+    {
+     "id": "q2",
+     "start": 715.817,
+     "end": 724.692,
+     "cap": "**Seal:** Name the **five ingredients** of protest success — and which **1989** event pushed **de Klerk** to negotiate?",
+     "who": "seal"
+    },
+    {
+     "id": "a2",
+     "start": 728.972,
+     "end": 737.42,
+     "cap": "**Seal:** **Goal, Moral discipline, Economic leverage, Organisation, Timing** — and the **1989 end of the Cold War** (fall of the **Berlin Wall**)!",
+     "who": "seal"
+    },
+    {
+     "id": "q3",
+     "start": 737.7,
+     "end": 742.756,
+     "cap": "**Lens:** What does **NOP** stand for — and how does **utility** differ from **reliability**?",
+     "who": "lens9"
+    },
+    {
+     "id": "a3",
+     "start": 747.036,
+     "end": 754.588,
+     "cap": "**Lens:** **Nature, Origin, Purpose**! **Reliability** checks factual trust; **utility** asks how useful a source is for a **specific enquiry**!",
+     "who": "lens9"
+    },
+    {
+     "id": "q4",
+     "start": 754.868,
+     "end": 761.524,
+     "cap": "**Mr Hall:** Why is **Lord Irwin's 1930 telegram** candid — and what does **Own Knowledge** show he missed?",
+     "who": "mr_hall"
+    },
+    {
+     "id": "a4",
+     "start": 765.804,
+     "end": 775.809,
+     "cap": "**Mr Hall:** Its **confidential** Nature reveals fears of a \"martyr\" — yet **60,000+ Indians** were arrested after **Dandi (6 April 1930)**!",
+     "who": "mr_hall"
+    },
+    {
+     "id": "q5",
+     "start": 776.089,
+     "end": 784.345,
+     "cap": "**Meera:** Is a **2019 Selma documentary** a primary source or an **interpretation** — and what is **FECP**?",
+     "who": "meera"
+    },
+    {
+     "id": "a5",
+     "start": 788.625,
+     "end": 796.177,
+     "cap": "**Meera:** A **historical interpretation**! And **FECP** = **Focus, Evidence, Context of era, Purpose & audience**!",
+     "who": "meera"
+    },
+    {
+     "id": "outro",
+     "start": 796.457,
+     "end": 805.055,
+     "cap": "**Meera:** Brilliant work! Head to **Practise** now to lock in modern protests, **C + NOP + OK**, and historical interpretations!",
+     "who": "meera"
+    },
+    {
+     "id": "sting1",
+     "start": 805.335,
+     "end": 819.457,
+     "cap": "**Meera:** Rebuilt Room H4 Historian's Toolkit unveiled! Digital limits, **G–M–E–O–T**, **Bias IS Evidence**, **C + NOP + OK**, and **FECP** — zero sources thrown in the bin!",
+     "who": "meera"
+    },
+    {
+     "id": "sting2",
+     "start": 819.737,
+     "end": 827.14,
+     "cap": "**Lens:** Confidential verdict: high reliability AND high utility for every Year 9 exam! Stamp that dossier: **Archive Approved**!",
+     "who": "lens9"
+    }
+   ]
+  }
+ ],
+ "total": 828.34
+}
