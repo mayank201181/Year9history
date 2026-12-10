@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Powder Keg of 1914",
     "dek": "Meera dates the start of World War One to 1918, pins Italy fighting for Germany in 1914, and blames one Sarajevo bullet for instant global war — until Ledger, Seal, Lens, and Mr Hall rebuild MAIN, Europe's pre-1914 crises, the 37-day July Crisis, and the Fischer versus Sleepwalkers debate — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-OOHQAZuntc"
   },
   "causes-of-vietnam-war": {
     "href": "/lessons/sitcom-causes-of-vietnam-war.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Dominoes on the 17th Parallel",
     "dek": "Meera claims America suddenly invaded Vietnam in 1965 across a permanent 38th parallel, merges the Viet Minh and Viet Cong, and calls the Gulf of Tonkin a formal war declaration — until Ledger, Seal, Lens, and Mr Hall trace French Indochina, Containment, Diem's downfall, the 1964 blank cheque, and WWI versus Vietnam — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "I4old3sY0JY"
   },
   "the-holocaust": {
     "href": "/lessons/sitcom-the-holocaust.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Holocaust: Persecution, Resistance & Memory",
     "dek": "In a careful Room H4 study session, Meera checks four common misconceptions as Ledger, Seal, Lens, and Mr Hall trace Nazi racial ideology, 1933–1939 escalation, wartime ghettos and the Final Solution, armed and spiritual resistance, rescuers, and post-war international justice — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Zh_Ys9WeaEs"
   },
   "indian-independence": {
     "href": "/lessons/sitcom-indian-independence.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "A Handful of Salt",
     "dek": "Meera claims Gandhi passively won instant freedom after the 1930 Salt March, forgets women marchers, dates Pakistan's demand to 1906, and thinks Britain spent years planning 1947 borders — until Ledger, Seal, Lens, and Mr Hall trace Amritsar, Satyagraha, WWII pressures, Partition, and a balanced historical verdict — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "52YIrRF0gMs"
   },
   "us-civil-rights": {
     "href": "/lessons/sitcom-us-civil-rights.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The US Civil Rights Movement",
     "dek": "Meera thinks Brown v. Board integrated schools overnight, calls Rosa Parks a random tired passenger, credits 1964 with Black voting rights, and stereotypes Malcolm X as purely violent — until Ledger, Seal, Lens, and Mr Hall trace Jim Crow, direct action, Selma, federal laws, Black Power, and the 1968 verdict — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "eDgPio3xWsk"
   },
   "anti-apartheid-south-africa": {
     "href": "/lessons/sitcom-anti-apartheid-south-africa.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Anti-Apartheid in South Africa",
     "dek": "Meera thinks Nelson Mandela always backed armed revolt, credits the ANC with Sharpeville, claims sanctions alone ended apartheid, and confuses the TRC with Nuremberg — until Ledger, Seal, Lens, and Mr Hall trace the five pillar laws, Sharpeville, Soweto, global sanctions, 1994 democracy, and the TRC — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "4qhOnT4h2c0"
   },
   "modern-protest-movements": {
     "href": "/lessons/sitcom-modern-protest-movements.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Modern Protests & Historian's Source Skills",
     "dek": "Meera thinks viral hashtags win every protest automatically, non-violence alone toppled empires, biased sources belong in the bin, and disagreeing historians mean someone lied — until Ledger, Seal, Lens, and Mr Hall unpack digital activism, five ingredients of success, C + NOP + OK source evaluation, Lord Irwin's 1930 telegram, and historical interpretations — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "u3htu-w6eLE"
   },
   "singapore-and-change": {
     "href": "/lessons/sitcom-singapore-and-change.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "From Swamps to Skyline",
     "dek": "Meera dates full Singapore independence to 1959, invents a liberation war against Malaysia, credits oil and 1960 ethnic quotas, and submits a one-word Changi Airport trivia question — until Ledger, Seal, Lens, and Mr Hall rebuild 1942–1965 milestones, Jurong, HDB, Four National Taps, M-B-N-E nation-building, and the 4-lens Combined Humanities enquiry — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "uKc0twigj7w"
   }
 };
